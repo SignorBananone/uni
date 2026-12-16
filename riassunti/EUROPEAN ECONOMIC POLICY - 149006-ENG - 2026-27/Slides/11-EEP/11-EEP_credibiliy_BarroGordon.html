@@ -1,0 +1,841 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Riassunto · 11-EEP_credibiliy_BarroGordon.pdf</title><link rel="icon" href="data:,">
+<style>html,body{margin:0;height:100%}body{display:flex;flex-direction:column}iframe{flex:1;border:0;width:100%}</style>
+</head><body><nav style="font:14px/1.4 system-ui,sans-serif;padding:6px 12px;text-align:right"><a href="../../../../riassunti/EUROPEAN%20ECONOMIC%20POLICY%20-%20149006-ENG%20-%202026-27/Slides/11-EEP/11-EEP_credibiliy_BarroGordon.html" style="color:inherit;margin-right:.8em;font-weight:700">Italiano</a></nav><iframe sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" title="Riassunto · 11-EEP_credibiliy_BarroGordon.pdf"
+srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;it&quot;&gt;
+&lt;head&gt;&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; font-src &#x27;self&#x27;; img-src data:; form-action &#x27;none&#x27;; base-uri &#x27;none&#x27;&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;Credibility of monetary policy · Barro-Gordon — canvas di studio&lt;/title&gt;
+&lt;style&gt;
+@font-face{font-family:&quot;Newsreader&quot;;src:url(&quot;../../../../static/fonts/newsreader-latin-wght-normal.woff2&quot;) format(&quot;woff2&quot;);font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:&quot;IBM Plex Sans&quot;;src:url(&quot;../../../../static/fonts/ibm-plex-sans-latin-wght-normal.woff2&quot;) format(&quot;woff2&quot;);font-weight:100 700;font-style:normal;font-display:swap}
+:root{
+  --paper:oklch(97% 0.012 80);--ink:oklch(21% 0.014 60);--rule:oklch(86% 0.014 75);--accent:oklch(50% 0.15 35);
+  --muted:oklch(45% 0.014 60);--card:oklch(99% 0.006 80);--accent-bg:oklch(94% 0.035 35);
+  --salvia:oklch(48% 0.08 150);--salvia-bg:oklch(94% 0.03 150);
+  --ocra:oklch(52% 0.11 85);--ocra-bg:oklch(95% 0.04 85);
+  --ardesia:oklch(46% 0.07 250);--ardesia-bg:oklch(94% 0.025 250);
+  --mattone:oklch(48% 0.13 25);--mattone-bg:oklch(94% 0.03 25);
+  --tone:var(--accent);--tone-bg:var(--accent-bg);
+  --serif:&quot;Newsreader&quot;,Georgia,&quot;Times New Roman&quot;,serif;--sans:&quot;IBM Plex Sans&quot;,system-ui,-apple-system,&quot;Segoe UI&quot;,Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:oklch(19% 0.012 60);--ink:oklch(92% 0.012 80);--rule:oklch(34% 0.014 70);--accent:oklch(72% 0.13 35);
+  --muted:oklch(72% 0.014 70);--card:oklch(23% 0.012 60);--accent-bg:oklch(27% 0.04 35);
+  --salvia:oklch(76% 0.09 150);--salvia-bg:oklch(26% 0.03 150);
+  --ocra:oklch(80% 0.11 85);--ocra-bg:oklch(27% 0.035 85);
+  --ardesia:oklch(76% 0.07 250);--ardesia-bg:oklch(26% 0.03 250);
+  --mattone:oklch(74% 0.11 25);--mattone-bg:oklch(27% 0.04 25);
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.62}
+main{max-width:980px;margin:0 auto;padding:0 20px 40px}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;font-weight:500;margin:1.4em 0 .5em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:300;margin:.2em 0 .3em;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:400;margin-top:.3em}
+h3{font-size:1.35rem}
+h4{font-size:1.1rem;font-family:var(--sans);font-weight:600}
+p{margin:.6em 0}
+a{color:var(--accent)}
+em{font-style:italic}
+.kicker{font-family:var(--sans);text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;color:var(--tone);font-weight:600}
+.lead{font-family:var(--serif);font-size:1.3rem;line-height:1.45;font-weight:300}
+.muted{color:var(--muted)}
+hr{border:0;border-top:1px solid var(--rule);margin:2rem 0}
+/* hero */
+.hero{padding:56px 0 18px;border-bottom:1px solid var(--rule)}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.85rem;color:var(--muted)}
+/* nav */
+.toc{position:sticky;top:0;z-index:10;background:color-mix(in oklch,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+.toc ol{display:flex;gap:4px;list-style:none;margin:0 auto;padding:8px 20px;max-width:980px}
+.toc a{display:inline-block;text-decoration:none;color:var(--ink);font-size:.82rem;padding:4px 10px;border-radius:99px;border:1px solid transparent}
+.toc a:hover,.toc a:focus-visible{border-color:var(--rule);background:var(--card)}
+/* parts */
+section.part{padding:42px 0 18px;border-bottom:1px solid var(--rule);scroll-margin-top:52px}
+.part[data-tone=salvia]{--tone:var(--salvia);--tone-bg:var(--salvia-bg)}
+.part[data-tone=ocra]{--tone:var(--ocra);--tone-bg:var(--ocra-bg)}
+.part[data-tone=ardesia]{--tone:var(--ardesia);--tone-bg:var(--ardesia-bg)}
+.part[data-tone=mattone]{--tone:var(--mattone);--tone-bg:var(--mattone-bg)}
+.part h2 .n{font-family:var(--sans);font-size:.9rem;font-weight:600;color:var(--tone);border:1.5px solid var(--tone);border-radius:99px;padding:1px 9px;vertical-align:middle;margin-right:10px}
+.src{display:inline-block;font-size:.74rem;color:var(--muted);border:1px dashed var(--rule);border-radius:4px;padding:1px 7px;margin-left:4px;font-family:var(--sans);font-weight:400;vertical-align:middle}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:1rem 0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:1rem 0}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.card h4{margin:.1em 0 .4em}
+.tint{background:var(--tone-bg);border-color:transparent}
+.def{border-left:4px solid var(--tone);background:var(--tone-bg);padding:12px 16px;border-radius:0 8px 8px 0;margin:1rem 0}
+.def b:first-child{font-family:var(--serif);font-size:1.08rem}
+.term{font-style:normal;font-weight:600;color:var(--tone)}
+.formula{font-family:var(--serif);font-size:1.3rem;text-align:center;padding:14px 10px;margin:1rem 0;background:var(--card);border:1px solid var(--rule);border-radius:10px;overflow-x:auto}
+.formula small{display:block;font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:4px}
+.note{font-size:.92rem;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 14px;margin:1rem 0}
+.note::before{content:&quot;Nota · &quot;;font-weight:600;color:var(--tone)}
+.link{font-size:.92rem;border:1px solid var(--rule);border-radius:8px;padding:10px 14px;margin:1rem 0;background:var(--card)}
+.link::before{content:&quot;↔ Collegamento · &quot;;font-weight:600;color:var(--accent)}
+/* figures */
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px}
+figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
+svg{max-width:100%;height:auto;display:block;margin:0 auto}
+svg text{font-family:var(--sans);fill:var(--ink)}
+.ax{stroke:var(--ink);stroke-width:1.4;fill:none}
+.lr{stroke:var(--ink);stroke-width:1.6}
+.pc{stroke:var(--ardesia);stroke-width:2;fill:none}
+.pc.faint{opacity:.35;stroke-width:1.3}
+.rc{stroke:var(--accent);stroke-width:2.2;stroke-dasharray:7 5;fill:none}
+.ic{stroke:var(--ocra);stroke-width:1.6;fill:none}
+.ic.b{stroke:var(--salvia)}.ic.e{stroke:var(--mattone)}
+.pt{stroke:var(--paper);stroke-width:2}
+.lbl{font-size:13px}.lbl.big{font-size:15px;font-weight:600}
+.grid-l{stroke:var(--rule);stroke-width:1}
+/* controls */
+.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 20px;margin:10px 0}
+.ctrl label{font-size:.85rem;display:flex;flex-direction:column;gap:2px}
+.ctrl output{font-weight:600;color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button{font:inherit;font-size:.86rem;cursor:pointer;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:99px;padding:5px 14px}
+button:hover{border-color:var(--accent)}
+button[aria-pressed=true],button[aria-selected=true]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.readout{font-variant-numeric:tabular-nums;font-size:.9rem;width:100%;border-collapse:collapse;margin-top:8px}
+.readout th,.readout td{border-bottom:1px solid var(--rule);padding:4px 8px;text-align:right}
+.readout th:first-child,.readout td:first-child{text-align:left}
+.big-num{font-family:var(--serif);font-size:2rem;color:var(--accent);line-height:1}
+/* tabs */
+[role=tablist]{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+[role=tabpanel]{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;margin-top:10px;background:var(--card)}
+/* details */
+details{border:1px solid var(--rule);border-radius:10px;background:var(--card);margin:8px 0;padding:0 14px}
+details&gt;summary{cursor:pointer;padding:10px 0;font-weight:600;list-style:none;display:flex;gap:10px;align-items:baseline}
+details&gt;summary::-webkit-details-marker{display:none}
+details&gt;summary::before{content:&quot;+&quot;;color:var(--tone);font-weight:700;width:1em;flex:none}
+details[open]&gt;summary::before{content:&quot;–&quot;}
+details&gt;div{padding:0 0 12px 1.6em}
+.quiz{background:var(--tone-bg);border-radius:12px;padding:14px 18px 10px;margin:1.6rem 0 .5rem}
+.quiz h3{margin:.2em 0 .4em;font-size:1.15rem}
+.quiz details{background:var(--card)}
+.quiz summary{font-weight:500}
+.quiz summary::before{content:&quot;?&quot;}
+.quiz details[open]&gt;summary::before{content:&quot;✓&quot;}
+/* steps */
+.log{font-size:.88rem;min-height:3.2em;border-left:3px solid var(--accent);padding:6px 12px;margin:8px 0;background:var(--accent-bg);border-radius:0 8px 8px 0}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;counter-reset:t;margin:1rem 0}
+.timeline&gt;div{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px;position:relative}
+.timeline&gt;div::before{counter-increment:t;content:counter(t);position:absolute;top:-10px;left:12px;background:var(--tone);color:var(--paper);border-radius:99px;width:22px;height:22px;font-size:.8rem;display:grid;place-items:center;font-weight:600}
+.timeline h4{margin:.4em 0 .2em}
+/* compare table */
+table.cmp{width:100%;border-collapse:collapse;font-size:.92rem;margin:1rem 0}
+table.cmp th,table.cmp td{border-bottom:1px solid var(--rule);padding:8px;text-align:left;vertical-align:top}
+table.cmp th{font-family:var(--serif);font-weight:500;font-size:1.02rem}
+.scroll{overflow-x:auto}
+/* map */
+.map a{cursor:pointer}
+.map a rect{transition:transform .15s,filter .15s}
+.map a:hover rect,.map a:focus rect{filter:brightness(.95);stroke-width:2.5}
+.map text{pointer-events:none}
+.edge{stroke:var(--muted);stroke-width:1.3;fill:none}
+.elbl{font-size:11px;fill:var(--muted)}
+/* refs */
+.ref{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;background:var(--card);margin:12px 0}
+.ref h4{margin:.1em 0 .3em;font-family:var(--serif);font-weight:500;font-size:1.12rem}
+.badge{display:inline-block;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;padding:2px 8px;border-radius:99px;margin-right:6px;vertical-align:middle}
+.badge.ext{background:var(--ardesia-bg);color:var(--ardesia);border:1px solid var(--ardesia)}
+.badge.sl{background:var(--accent-bg);color:var(--accent);border:1px solid var(--accent)}
+.ref .why{font-size:.92rem}
+.ref .lnk{font-size:.85rem;word-break:break-word}
+footer{text-align:center;font-size:.85rem;color:var(--muted);padding:30px 20px 40px;border-top:1px solid var(--rule)}
+@media (max-width:600px){body{font-size:16px}.formula{font-size:1.1rem}figure{padding:8px}.hero{padding-top:32px}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;svg width=&quot;0&quot; height=&quot;0&quot; style=&quot;position:absolute&quot; aria-hidden=&quot;true&quot;&gt;&lt;defs&gt;
+&lt;marker id=&quot;arr&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;7&quot; markerHeight=&quot;7&quot; orient=&quot;auto-start-reverse&quot;&gt;&lt;path d=&quot;M0,0L10,5L0,10z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/marker&gt;
+&lt;/defs&gt;&lt;/svg&gt;
+
+&lt;nav class=&quot;toc&quot; aria-label=&quot;Indice&quot;&gt;&lt;ol&gt;
+&lt;li&gt;&lt;a href=&quot;#mappa&quot;&gt;Mappa&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s1&quot;&gt;1 · Credibilità e UEM&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s2&quot;&gt;2 · Time inconsistency&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s3&quot;&gt;3 · Phillips curve&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s4&quot;&gt;4 · Surprise inflation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s5&quot;&gt;5 · Loss function&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s6&quot;&gt;6 · Equilibrio BG&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s7&quot;&gt;7 · Aspettative&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s8&quot;&gt;8 · Rules vs discretion&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s9&quot;&gt;9 · Economia aperta&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s10&quot;&gt;10 · Tying hands&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#s11&quot;&gt;11 · Conclusioni&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#refs&quot;&gt;Per approfondire&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;&lt;/nav&gt;
+
+&lt;main&gt;
+&lt;header class=&quot;hero&quot; id=&quot;top&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;European Economic Policy 2026-27 · Lezione 11&lt;/div&gt;
+  &lt;h1&gt;Credibility of monetary policy&lt;/h1&gt;
+  &lt;p class=&quot;lead&quot;&gt;Perché una banca centrale che &lt;em&gt;promette&lt;/em&gt; bassa inflazione può non essere creduta, come il modello di Barro e Gordon spiega l&#x27;&lt;em&gt;inflation bias&lt;/em&gt; e perché entrare nell&#x27;Unione monetaria ha permesso ad alcuni paesi di “prendere in prestito” credibilità.&lt;/p&gt;
+  &lt;div class=&quot;meta&quot;&gt;&lt;span&gt;Fonte: &lt;code&gt;11-EEP_credibiliy_BarroGordon.pdf&lt;/code&gt; (29 slide)&lt;/span&gt;&lt;span&gt;Riferimenti chiave: Kydland &amp;amp; Prescott 1977 · Barro &amp;amp; Gordon 1983 · Rogoff 1985 · Giavazzi &amp;amp; Pagano&lt;/span&gt;&lt;/div&gt;
+&lt;/header&gt;
+
+&lt;section id=&quot;mappa&quot; style=&quot;padding:30px 0 10px;scroll-margin-top:52px&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Mappa concettuale&lt;/div&gt;
+  &lt;h2 style=&quot;margin-top:.2em&quot;&gt;Come si legano gli argomenti&lt;/h2&gt;
+  &lt;p class=&quot;muted&quot; style=&quot;font-size:.92rem&quot;&gt;Clicca un riquadro per saltare alla sezione. Le frecce indicano “porta a / serve per”.&lt;/p&gt;
+  &lt;figure class=&quot;map&quot;&gt;
+  &lt;svg viewBox=&quot;0 0 960 470&quot; role=&quot;img&quot; aria-label=&quot;Mappa concettuale della lezione&quot;&gt;
+    &lt;g style=&quot;color:var(--muted)&quot;&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M480,88 C480,110 145,110 145,140&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M145,198 C145,230 375,230 375,258&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M460,169 L520,169&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M605,198 C605,232 420,230 400,258&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M835,198 C835,240 470,240 445,258&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M230,289 L290,289&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M460,289 L520,289&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M375,318 L375,370&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M460,399 L520,399&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M605,318 L605,370&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M690,399 L750,399&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+      &lt;path class=&quot;edge&quot; d=&quot;M920,399 C955,399 955,59 920,59 L567,59&quot; marker-end=&quot;url(#arr)&quot;/&gt;
+    &lt;/g&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;300&quot; y=&quot;106&quot;&gt;perché si perde?&lt;/text&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;466&quot; y=&quot;160&quot;&gt;tentazione&lt;/text&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;236&quot; y=&quot;280&quot;&gt;dinamica&lt;/text&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;466&quot; y=&quot;280&quot;&gt;rimedi&lt;/text&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;383&quot; y=&quot;350&quot;&gt;due paesi&lt;/text&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;613&quot; y=&quot;350&quot;&gt;regola = cambio fisso&lt;/text&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;694&quot; y=&quot;390&quot;&gt;ma…&lt;/text&gt;
+    &lt;text class=&quot;elbl&quot; x=&quot;700&quot; y=&quot;52&quot;&gt;credibilità recuperata&lt;/text&gt;
+    &lt;g id=&quot;mapnodes&quot;&gt;&lt;/g&gt;
+  &lt;/svg&gt;
+  &lt;figcaption&gt;Le parti sono colorate per famiglia: salvia = contesto e preferenze, ocra = problema di coerenza temporale e rimedi, ardesia = strumenti analitici, mattone = applicazione europea, terracotta = cuore del modello.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 1 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s1&quot; data-tone=&quot;salvia&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Il punto di partenza&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;1&lt;/span&gt;Unione monetaria e credibilità &lt;span class=&quot;src&quot;&gt;slide 2–3&lt;/span&gt;&lt;/h2&gt;
+  &lt;p&gt;La lezione parte da un risultato visto in precedenza nel corso e richiamato a slide 2: un paese indipendente può rispondere a un &lt;span class=&quot;term&quot;&gt;asymmetric permanent shock&lt;/span&gt; (uno shock che colpisce &lt;em&gt;solo&lt;/em&gt; quel paese, e in modo duraturo: ad esempio un calo permanente della domanda per i suoi prodotti) con &lt;span class=&quot;term&quot;&gt;recurrent devaluations&lt;/span&gt;, cioè svalutando ripetutamente il cambio per recuperare competitività.&lt;/p&gt;
+  &lt;div class=&quot;grid3&quot;&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;① Svalutazioni ricorrenti&lt;/h4&gt;&lt;p&gt;Ogni svalutazione rende più care le importazioni e alimenta i prezzi interni.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;② Loss of control of inflation&lt;/h4&gt;&lt;p&gt;Si perde il controllo dell&#x27;inflazione, che è l&#x27;&lt;b&gt;obiettivo primario&lt;/b&gt; della politica monetaria.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;③ Perdita di credibilità&lt;/h4&gt;&lt;p&gt;Senza stabilità dei prezzi, gli annunci della banca centrale (CB) non vengono più creduti.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Credibility of monetary policy&lt;/b&gt; — la fiducia del pubblico che la banca centrale farà davvero ciò che annuncia (es. mantenere bassa l&#x27;inflazione). Conta perché le persone fissano salari, prezzi e tassi d&#x27;interesse in base a ciò che &lt;em&gt;si aspettano&lt;/em&gt;. Strettamente legata è la &lt;span class=&quot;term&quot;&gt;CB reputation&lt;/span&gt;: la credibilità accumulata nel tempo con il comportamento passato.&lt;/div&gt;
+  &lt;p&gt;La tesi della lezione: &lt;b&gt;uno dei vantaggi dell&#x27;ingresso nell&#x27;EMU&lt;/b&gt; (&lt;em&gt;Economic and Monetary Union&lt;/em&gt;, l&#x27;Unione economica e monetaria europea) per molti paesi è stato proprio il &lt;b&gt;recupero di credibilità della politica monetaria&lt;/b&gt;. Le due domande guida (slide 3):&lt;/p&gt;
+  &lt;ol&gt;
+    &lt;li&gt;Perché contano la credibilità della politica monetaria e la reputazione della CB?&lt;/li&gt;
+    &lt;li&gt;Come si guadagna credibilità entrando nell&#x27;EMU?&lt;/li&gt;
+  &lt;/ol&gt;
+  &lt;div class=&quot;link&quot;&gt;Il ragionamento si innesta sulla teoria delle &lt;span class=&quot;term&quot;&gt;optimum currency areas&lt;/span&gt; (OCA, “aree valutarie ottimali”: quando conviene a più paesi condividere una moneta) vista prima nel corso: lì la svalutazione era il &lt;em&gt;beneficio&lt;/em&gt; di tenersi la propria moneta. Qui si mostra il suo &lt;em&gt;costo nascosto&lt;/em&gt;: chi svaluta spesso perde credibilità. Il collegamento è indicato dalla slide 2 stessa.&lt;/div&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Perché svalutare ripetutamente fa perdere credibilità alla politica monetaria?&lt;/summary&gt;&lt;div&gt;Perché le svalutazioni alimentano l&#x27;inflazione (importazioni più care, rincorsa salari-prezzi). Se la CB non garantisce la stabilità dei prezzi — il suo obiettivo primario — il pubblico smette di credere ai suoi annunci anti-inflazione.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Qual è, secondo le slide, un vantaggio dell&#x27;EMU che la teoria OCA “classica” non considera?&lt;/summary&gt;&lt;div&gt;Il recupero di credibilità: aderendo, un paese con storia di alta inflazione delega la politica monetaria a un&#x27;istituzione più credibile.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 2 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s2&quot; data-tone=&quot;ocra&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Il problema&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;2&lt;/span&gt;Time inconsistency &lt;span class=&quot;src&quot;&gt;slide 4–6&lt;/span&gt;&lt;/h2&gt;
+  &lt;p&gt;Molte interazioni sociali ed economiche hanno una struttura temporale in cui c&#x27;è un problema di &lt;span class=&quot;term&quot;&gt;temporal (in)coherence&lt;/span&gt;: ciò che conviene promettere &lt;em&gt;oggi&lt;/em&gt; non conviene più mantenerlo &lt;em&gt;domani&lt;/em&gt;.&lt;/p&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Time inconsistency&lt;/b&gt; (incoerenza temporale) — un policy maker trova ottimale &lt;em&gt;annunciare&lt;/em&gt; un impegno su una certa politica e poi &lt;em&gt;deviarne&lt;/em&gt; &lt;b&gt;dopo&lt;/b&gt; che le persone hanno preso le loro decisioni basandosi sull&#x27;annuncio. Il piano ottimo ex ante non è più ottimo ex post.&lt;/div&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Credibility problem&lt;/b&gt; — il governo annuncia una mossa; se poi ha l&#x27;occasione di ottenere un risultato migliore nel breve periodo, ci prova anche se significa “ingannare” il pubblico. Gli agenti razionali lo sanno, &lt;b&gt;anticipano&lt;/b&gt; l&#x27;inganno e adattano le proprie &lt;span class=&quot;term&quot;&gt;response functions&lt;/span&gt; (il modo in cui reagiscono alla politica).&lt;/div&gt;
+  &lt;h3&gt;La sequenza tipica&lt;/h3&gt;
+  &lt;div class=&quot;timeline&quot;&gt;
+    &lt;div&gt;&lt;h4&gt;Annuncio&lt;/h4&gt;&lt;p&gt;Il policy maker promette una politica “virtuosa”.&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Decisioni private&lt;/h4&gt;&lt;p&gt;Il pubblico sceglie (compra titoli, investe, studia) contando sulla promessa.&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Tentazione&lt;/h4&gt;&lt;p&gt;A decisioni prese, deviare dà un guadagno di breve periodo.&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Anticipazione&lt;/h4&gt;&lt;p&gt;Agenti razionali lo prevedono → l&#x27;annuncio non è creduto e non funziona.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Quattro esempi dalle slide&lt;/h3&gt;
+  &lt;div data-tabs&gt;
+    &lt;div role=&quot;tablist&quot; aria-label=&quot;Esempi di time inconsistency&quot;&gt;
+      &lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot; aria-controls=&quot;ex1&quot; id=&quot;t-ex1&quot;&gt;Debito pubblico&lt;/button&gt;
+      &lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot; aria-controls=&quot;ex2&quot; id=&quot;t-ex2&quot;&gt;Cambio fisso&lt;/button&gt;
+      &lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot; aria-controls=&quot;ex3&quot; id=&quot;t-ex3&quot;&gt;Zero-tax per innovare&lt;/button&gt;
+      &lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot; aria-controls=&quot;ex4&quot; id=&quot;t-ex4&quot;&gt;Esami&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div role=&quot;tabpanel&quot; id=&quot;ex1&quot; aria-labelledby=&quot;t-ex1&quot;&gt;&lt;p&gt;&lt;b&gt;Annuncio:&lt;/b&gt; il governo emette titoli per spendere più delle entrate e promette di ripagare.&lt;br&gt;&lt;b&gt;Tentazione:&lt;/b&gt; in una crisi grave, fare &lt;span class=&quot;term&quot;&gt;default&lt;/span&gt; (non ripagare).&lt;br&gt;&lt;b&gt;Se non è credibile:&lt;/b&gt; gli investitori non comprano i titoli (o chiedono tassi altissimi).&lt;/p&gt;&lt;/div&gt;
+    &lt;div role=&quot;tabpanel&quot; id=&quot;ex2&quot; aria-labelledby=&quot;t-ex2&quot; hidden&gt;&lt;p&gt;&lt;b&gt;Annuncio:&lt;/b&gt; un paese entra in un regime di &lt;span class=&quot;term&quot;&gt;fixed exchange rate&lt;/span&gt; (cambio fisso).&lt;br&gt;&lt;b&gt;Tentazione:&lt;/b&gt; svalutare se arriva un grave shock di bilancia dei pagamenti.&lt;br&gt;&lt;b&gt;Se non è credibile:&lt;/b&gt; i mercati scommettono sulla svalutazione: il cambio fisso non dà la stabilità sperata. (È il caso che ritroveremo per l&#x27;Italia nella sezione 10.)&lt;/p&gt;&lt;/div&gt;
+    &lt;div role=&quot;tabpanel&quot; id=&quot;ex3&quot; aria-labelledby=&quot;t-ex3&quot; hidden&gt;&lt;p&gt;&lt;b&gt;Annuncio:&lt;/b&gt; regime a tasse zero per un settore innovativo.&lt;br&gt;&lt;b&gt;Tentazione:&lt;/b&gt; tassare il settore una volta che è fiorito.&lt;br&gt;&lt;b&gt;Se non è credibile:&lt;/b&gt; le imprese non investono in R&amp;amp;D fin dall&#x27;inizio.&lt;/p&gt;&lt;/div&gt;
+    &lt;div role=&quot;tabpanel&quot; id=&quot;ex4&quot; aria-labelledby=&quot;t-ex4&quot; hidden&gt;&lt;p&gt;&lt;b&gt;Annuncio:&lt;/b&gt; ci sarà un esame, così gli studenti studiano.&lt;br&gt;&lt;b&gt;Tentazione:&lt;/b&gt; a studio fatto, la soluzione “migliore” sarebbe non farlo (risparmio di tempo ed energie).&lt;br&gt;&lt;b&gt;Se non è credibile:&lt;/b&gt; gli studenti non studiano. Per questo l&#x27;esame si fa davvero!&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;p&gt;&lt;b&gt;Morale comune:&lt;/b&gt; se un annuncio non è credibile per il futuro, non è efficace &lt;em&gt;già oggi&lt;/em&gt;: scoraggia gli investitori dal comprare titoli, le imprese dal fare R&amp;amp;D, gli studenti dallo studiare.&lt;/p&gt;
+  &lt;div class=&quot;note&quot;&gt;I riferimenti principali (slide 5) sono Kydland e Prescott (1977), premio Nobel 2004 “for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles”, e i due articoli di Barro e Gordon del 1983. Dettagli nella sezione &lt;a href=&quot;#refs&quot;&gt;Per approfondire&lt;/a&gt;.&lt;/div&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Definisci la time inconsistency in una frase.&lt;/summary&gt;&lt;div&gt;È ottimale annunciare una politica e poi deviarne dopo che il pubblico ha deciso in base all&#x27;annuncio: il piano ottimo ex ante non è ottimo ex post.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Perché, con agenti razionali, la tentazione di deviare danneggia il policy maker anche se poi non devia?&lt;/summary&gt;&lt;div&gt;Perché gli agenti anticipano la deviazione e non credono all&#x27;annuncio: le loro scelte (prezzi, salari, investimenti) incorporano già la deviazione attesa, e l&#x27;annuncio perde efficacia.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Nell&#x27;esempio degli esami, chi sono il “policy maker” e il “pubblico”, e qual è la decisione privata?&lt;/summary&gt;&lt;div&gt;Il docente è il policy maker, gli studenti sono il pubblico, la decisione privata è quanto studiare. L&#x27;annuncio “ci sarà l&#x27;esame” funziona solo se è credibile che l&#x27;esame si farà.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 3 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s3&quot; data-tone=&quot;ardesia&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Lo strumento&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;3&lt;/span&gt;Expectations-augmented Phillips curve e natural rate &lt;span class=&quot;src&quot;&gt;slide 7–8, 13&lt;/span&gt;&lt;/h2&gt;
+  &lt;p&gt;Perché una banca centrale dovrebbe voler “ingannare” il pubblico? Perché nel breve periodo esiste un legame &lt;b&gt;positivo&lt;/b&gt; tra inflazione e attività economica (output, occupazione), cioè un legame &lt;b&gt;negativo&lt;/b&gt; tra inflazione e disoccupazione: la &lt;span class=&quot;term&quot;&gt;Phillips curve&lt;/span&gt; (PC). Se la CB può influenzare l&#x27;inflazione e ha a cuore obiettivi reali (occupazione), può essere tentata di sfruttarla.&lt;/p&gt;
+  &lt;p class=&quot;muted&quot; style=&quot;font-size:.92rem&quot;&gt;Notazione: nelle slide l&#x27;inflazione è &lt;b&gt;ṗ&lt;/b&gt; (“p punto”, tasso di variazione dei prezzi). Qui per leggibilità la scrivo &lt;b&gt;π&lt;/b&gt;: π = ṗ, π&lt;sup&gt;e&lt;/sup&gt; = ṗ&lt;sup&gt;e&lt;/sup&gt; (inflazione attesa), u = tasso di disoccupazione, ε = shock casuale.&lt;/p&gt;
+  &lt;div class=&quot;formula&quot;&gt;π = c − b·u + π&lt;sup&gt;e&lt;/sup&gt; + ε&lt;small&gt;Phillips curve “aumentata” dalle aspettative (b &amp;gt; 0 misura quanto l&#x27;inflazione reagisce alla disoccupazione)&lt;/small&gt;&lt;/div&gt;
+  &lt;p&gt;Nell&#x27;&lt;span class=&quot;term&quot;&gt;equilibrio stazionario di lungo periodo&lt;/span&gt; le aspettative sono corrette, π = π&lt;sup&gt;e&lt;/sup&gt;, e (senza shock) resta 0 = c − b·u, quindi:&lt;/p&gt;
+  &lt;div class=&quot;formula&quot;&gt;u = c / b = u&lt;sub&gt;N&lt;/sub&gt;&lt;small&gt;&lt;span class=&quot;term&quot;&gt;natural rate of unemployment&lt;/span&gt;: il tasso di disoccupazione compatibile con aspettative corrette&lt;/small&gt;&lt;/div&gt;
+  &lt;p&gt;Sostituendo c = b·u&lt;sub&gt;N&lt;/sub&gt; si ottengono due forme equivalenti della PC di breve periodo:&lt;/p&gt;
+  &lt;div class=&quot;formula&quot;&gt;π − π&lt;sup&gt;e&lt;/sup&gt; = b (u&lt;sub&gt;N&lt;/sub&gt; − u) + ε &amp;nbsp;&amp;nbsp;⇔&amp;nbsp;&amp;nbsp; u = u&lt;sub&gt;N&lt;/sub&gt; − (1/b)(π − π&lt;sup&gt;e&lt;/sup&gt;)&lt;small&gt;(la seconda “ignorando i problemi di causalità”, come dice la slide)&lt;/small&gt;&lt;/div&gt;
+  &lt;p&gt;Lettura: &lt;b&gt;solo l&#x27;inflazione a sorpresa&lt;/b&gt; (π − π&lt;sup&gt;e&lt;/sup&gt; &amp;gt; 0) porta la disoccupazione sotto u&lt;sub&gt;N&lt;/sub&gt;. Se l&#x27;inflazione è anticipata, l&#x27;effetto reale è nullo.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;svg id=&quot;pc&quot; viewBox=&quot;0 0 560 380&quot; role=&quot;img&quot; aria-label=&quot;Grafico interattivo della Phillips curve&quot;&gt;&lt;/svg&gt;
+    &lt;div class=&quot;ctrl&quot;&gt;
+      &lt;label&gt;Inflazione attesa π&lt;sup&gt;e&lt;/sup&gt;: &lt;output id=&quot;pc-pe-o&quot;&gt;2&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;pc-pe&quot; min=&quot;0&quot; max=&quot;8&quot; step=&quot;0.5&quot; value=&quot;2&quot;&gt;&lt;/label&gt;
+      &lt;label&gt;Inflazione effettiva π scelta dalla CB: &lt;output id=&quot;pc-pi-o&quot;&gt;4&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;pc-pi&quot; min=&quot;0&quot; max=&quot;11&quot; step=&quot;0.5&quot; value=&quot;4&quot;&gt;&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;log&quot; id=&quot;pc-log&quot;&gt;&lt;/div&gt;
+    &lt;figcaption&gt;Le rette inclinate sono PC di breve periodo, una per ogni livello di π&lt;sup&gt;e&lt;/sup&gt; (b = 1, u&lt;sub&gt;N&lt;/sub&gt; = 5). La verticale in u&lt;sub&gt;N&lt;/sub&gt; è la PC di lungo periodo: l&#x27;insieme dei punti con u = u&lt;sub&gt;N&lt;/sub&gt;. Esempio numerico mio, non dalle slide.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;div class=&quot;grid2&quot;&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Breve periodo&lt;/h4&gt;&lt;p&gt;C&#x27;è un &lt;span class=&quot;term&quot;&gt;trade-off&lt;/span&gt; tra inflazione e disoccupazione &lt;b&gt;per ogni dato livello&lt;/b&gt; di inflazione attesa: ci si muove lungo una retta inclinata.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Lungo periodo&lt;/h4&gt;&lt;p&gt;Le aspettative si adeguano, la retta si sposta: la PC diventa &lt;b&gt;verticale&lt;/b&gt; in u&lt;sub&gt;N&lt;/sub&gt;. Più inflazione non compra meno disoccupazione.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;note&quot;&gt;Il &lt;span class=&quot;term&quot;&gt;natural rate&lt;/span&gt; non è necessariamente &lt;em&gt;ottimale&lt;/em&gt; (slide 8). I benefici dell&#x27;inflazione a sorpresa nascono proprio perché il policy maker considera u&lt;sub&gt;N&lt;/sub&gt; &lt;b&gt;troppo alto&lt;/b&gt; (per rigidità del mercato del lavoro, tasse, sindacati…) e vorrebbe un u* &amp;lt; u&lt;sub&gt;N&lt;/sub&gt;. È l&#x27;ingrediente chiave del modello.&lt;/div&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Da π = c − bu + π&lt;sup&gt;e&lt;/sup&gt;, ricava u&lt;sub&gt;N&lt;/sub&gt;.&lt;/summary&gt;&lt;div&gt;Nel lungo periodo π = π&lt;sup&gt;e&lt;/sup&gt; (e ε = 0), quindi 0 = c − bu ⇒ u&lt;sub&gt;N&lt;/sub&gt; = c/b.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Con b = 2, u&lt;sub&gt;N&lt;/sub&gt; = 6 %, π&lt;sup&gt;e&lt;/sup&gt; = 2 % e π = 3 %, quanto vale u?&lt;/summary&gt;&lt;div&gt;u = u&lt;sub&gt;N&lt;/sub&gt; − (1/b)(π − π&lt;sup&gt;e&lt;/sup&gt;) = 6 − ½·1 = 5,5 %.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Perché la PC di lungo periodo è verticale?&lt;/summary&gt;&lt;div&gt;Perché nel lungo periodo π = π&lt;sup&gt;e&lt;/sup&gt;: la sorpresa è nulla e u = u&lt;sub&gt;N&lt;/sub&gt; per qualunque livello di inflazione.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 4 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s4&quot; data-tone=&quot;mattone&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;La tentazione&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;4&lt;/span&gt;I benefici (temporanei) della surprise inflation &lt;span class=&quot;src&quot;&gt;slide 9–10&lt;/span&gt;&lt;/h2&gt;
+  &lt;div class=&quot;grid2&quot;&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;Canale 1 · Output / occupazione&lt;/h4&gt;&lt;p&gt;Come visto: π &amp;gt; π&lt;sup&gt;e&lt;/sup&gt; ⇒ u &amp;lt; u&lt;sub&gt;N&lt;/sub&gt;. Se u&lt;sub&gt;N&lt;/sub&gt; è giudicato eccessivo, la sorpresa “paga”.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;Canale 2 · Revenue incentive&lt;/h4&gt;&lt;p&gt;Le passività pubbliche sono fisse in termini &lt;b&gt;nominali&lt;/b&gt;: l&#x27;inflazione inattesa ne erode il valore reale.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Il revenue incentive, passo per passo&lt;/h3&gt;
+  &lt;ol&gt;
+    &lt;li&gt;Il pubblico detiene titoli di Stato per un valore reale B&lt;sub&gt;t−1&lt;/sub&gt;/P&lt;sub&gt;t−1&lt;/sub&gt; (stock nominale B diviso livello dei prezzi P).&lt;/li&gt;
+    &lt;li&gt;I titoli pagano un rendimento nominale R&lt;sub&gt;t−1&lt;/sub&gt; giudicato soddisfacente &lt;em&gt;date le aspettative d&#x27;inflazione&lt;/em&gt; sull&#x27;orizzonte rilevante.&lt;/li&gt;
+    &lt;li&gt;Un&#x27;inflazione a sorpresa riduce il valore reale dei titoli: lo Stato spende meno, in termini reali, per interessi e rimborso del capitale. È un trasferimento dai creditori allo Stato.&lt;/li&gt;
+    &lt;li&gt;Il canale è quantitativamente rilevante quando il &lt;b&gt;debito pubblico è alto&lt;/b&gt;.&lt;/li&gt;
+  &lt;/ol&gt;
+  &lt;figure&gt;
+    &lt;div class=&quot;ctrl&quot;&gt;
+      &lt;label&gt;Debito pubblico (miliardi di €): &lt;output id=&quot;rv-d-o&quot;&gt;2000&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;rv-d&quot; min=&quot;200&quot; max=&quot;3200&quot; step=&quot;100&quot; value=&quot;2000&quot;&gt;&lt;/label&gt;
+      &lt;label&gt;Inflazione a sorpresa (%): &lt;output id=&quot;rv-s-o&quot;&gt;1&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;rv-s&quot; min=&quot;0&quot; max=&quot;10&quot; step=&quot;0.5&quot; value=&quot;1&quot;&gt;&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;grid2&quot; style=&quot;align-items:center&quot;&gt;
+      &lt;div&gt;&lt;div class=&quot;big-num&quot; id=&quot;rv-out&quot;&gt;≈ 20 mld&lt;/div&gt;&lt;p class=&quot;muted&quot; style=&quot;font-size:.88rem;margin:.3em 0 0&quot;&gt;riduzione del valore reale del debito = D·(1 − 1/(1+s)) ≈ D·s&lt;/p&gt;&lt;/div&gt;
+      &lt;svg id=&quot;rv-bar&quot; viewBox=&quot;0 0 300 70&quot; aria-hidden=&quot;true&quot;&gt;&lt;/svg&gt;
+    &lt;/div&gt;
+    &lt;figcaption&gt;Esempio della slide 9: con debito di 2000 miliardi, 1 % di inflazione a sorpresa riduce il valore reale del debito di circa 20 miliardi (il calcolo esatto dà 19,8).&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;h3&gt;Ma gli agenti non si lasciano ingannare per sempre &lt;span class=&quot;src&quot;&gt;slide 10&lt;/span&gt;&lt;/h3&gt;
+  &lt;div class=&quot;grid3&quot;&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Imparano&lt;/h4&gt;&lt;p&gt;Consumatori e imprese aggiornano nel tempo le aspettative d&#x27;inflazione.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Capiscono “il trucco”&lt;/h4&gt;&lt;p&gt;Comprendono che il policy maker cercherà la sorpresa per aumentare l&#x27;output.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Il guadagno sparisce&lt;/h4&gt;&lt;p&gt;Con aspettative adeguate, nessun guadagno di output (o di entrate) nemmeno nel breve periodo.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;p&gt;E l&#x27;inflazione ha anche &lt;b&gt;costi&lt;/b&gt; (legati al cambiare dei prezzi: costi di aggiustamento, distorsioni, incertezza). Il modello li mette insieme in una &lt;span class=&quot;term&quot;&gt;loss function&lt;/span&gt; da minimizzare sotto il vincolo della Phillips curve → sezione 5.&lt;/p&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Perché il revenue incentive è più forte nei paesi molto indebitati?&lt;/summary&gt;&lt;div&gt;Perché la perdita reale per i creditori (e il guadagno per lo Stato) è proporzionale allo stock di debito nominale: a parità di sorpresa, più debito = più “entrata” implicita.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Con debito di 1500 miliardi e inflazione a sorpresa del 2 %, quanto si riduce circa il valore reale del debito?&lt;/summary&gt;&lt;div&gt;≈ 1500 × 0,02 = 30 miliardi (esatto: 1500·(1 − 1/1,02) ≈ 29,4).&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Perché serve che l&#x27;inflazione sia “a sorpresa” anche per il canale del debito?&lt;/summary&gt;&lt;div&gt;Perché se è attesa, il tasso nominale R incorpora già l&#x27;inflazione prevista: i creditori sono compensati e lo Stato non guadagna nulla.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 5 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s5&quot; data-tone=&quot;salvia&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Gli obiettivi&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;5&lt;/span&gt;Preferences of authorities: la loss function &lt;span class=&quot;src&quot;&gt;slide 11–12, 18&lt;/span&gt;&lt;/h2&gt;
+  &lt;p&gt;Le autorità hanno una &lt;span class=&quot;term&quot;&gt;loss function&lt;/span&gt; (funzione di perdita: misura quanto “stanno male” in ogni situazione) che dipende dagli scostamenti di inflazione e disoccupazione dai loro &lt;span class=&quot;term&quot;&gt;target&lt;/span&gt;, entrambi &lt;b&gt;al quadrato&lt;/b&gt;.&lt;/p&gt;
+  &lt;div class=&quot;formula&quot;&gt;L = a&lt;sub&gt;1&lt;/sub&gt;(π − π*)&lt;sup&gt;2&lt;/sup&gt; + a&lt;sub&gt;2&lt;/sub&gt;(u − u*)&lt;sup&gt;2&lt;/sup&gt;&lt;small&gt;π*, u* = obiettivi · a&lt;sub&gt;1&lt;/sub&gt;, a&lt;sub&gt;2&lt;/sub&gt; = pesi: quanto conta combattere l&#x27;inflazione vs la disoccupazione&lt;/small&gt;&lt;/div&gt;
+  &lt;div class=&quot;grid3&quot;&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Perché al quadrato?&lt;/h4&gt;&lt;p&gt;Scostamenti in su e in giù pesano allo stesso modo, e quelli grandi pesano più che proporzionalmente.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Perché i pesi?&lt;/h4&gt;&lt;p&gt;Autorità diverse hanno preferenze diverse: i pesi a&lt;sub&gt;1&lt;/sub&gt;, a&lt;sub&gt;2&lt;/sub&gt; le rappresentano.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Il punto ideale&lt;/h4&gt;&lt;p&gt;(u*, π*) è l&#x27;origine dei grafici: lì L = 0. Il modello assume u* &amp;lt; u&lt;sub&gt;N&lt;/sub&gt;.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Indifference curves&lt;/h3&gt;
+  &lt;p&gt;Le &lt;span class=&quot;term&quot;&gt;indifference curves&lt;/span&gt; sono i punti (u, π) con la stessa perdita. Sono archi di ellisse centrati in (u*, π*), &lt;b&gt;concavi&lt;/b&gt; rispetto all&#x27;origine; più lontane = perdita maggiore (I&lt;sub&gt;1&lt;/sub&gt; &amp;lt; I&lt;sub&gt;2&lt;/sub&gt; &amp;lt; I&lt;sub&gt;3&lt;/sub&gt;). La loro pendenza esprime l&#x27;importanza relativa data alla lotta all&#x27;inflazione rispetto a quella alla disoccupazione.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;svg id=&quot;ic&quot; viewBox=&quot;0 0 560 360&quot; role=&quot;img&quot; aria-label=&quot;Curve di indifferenza interattive&quot;&gt;&lt;/svg&gt;
+    &lt;div class=&quot;ctrl&quot;&gt;&lt;label&gt;Peso sulla disoccupazione w = a&lt;sub&gt;2&lt;/sub&gt; (con a&lt;sub&gt;1&lt;/sub&gt; = 1 − w): &lt;output id=&quot;ic-w-o&quot;&gt;0,5&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;ic-w&quot; min=&quot;0.1&quot; max=&quot;0.9&quot; step=&quot;0.05&quot; value=&quot;0.5&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+    &lt;div class=&quot;btns&quot;&gt;&lt;button type=&quot;button&quot; data-icw=&quot;0.2&quot;&gt;‘Hard-nosed’ CB&lt;/button&gt;&lt;button type=&quot;button&quot; data-icw=&quot;0.5&quot;&gt;Neutrale&lt;/button&gt;&lt;button type=&quot;button&quot; data-icw=&quot;0.8&quot;&gt;‘Wet’ CB&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&quot;log&quot; id=&quot;ic-log&quot;&gt;&lt;/div&gt;
+    &lt;figcaption&gt;Tre curve di livello della stessa loss function. Pesi normalizzati a&lt;sub&gt;1&lt;/sub&gt; + a&lt;sub&gt;2&lt;/sub&gt; = 1 (scelta mia per il grafico).&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;table class=&quot;cmp&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;‘Hard-nosed’ CB&lt;/th&gt;&lt;th&gt;‘Wet’ CB&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Priorità&lt;/td&gt;&lt;td&gt;molto peso alla lotta all&#x27;&lt;b&gt;inflazione&lt;/b&gt; (a&lt;sub&gt;1&lt;/sub&gt; alto)&lt;/td&gt;&lt;td&gt;molto peso alla lotta alla &lt;b&gt;disoccupazione&lt;/b&gt; (a&lt;sub&gt;2&lt;/sub&gt; alto)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Indifference curves&lt;/td&gt;&lt;td&gt;piatte e larghe: accetta molta disoccupazione pur di non avere inflazione&lt;/td&gt;&lt;td&gt;ripide e alte: accetta molta inflazione pur di ridurre la disoccupazione&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Esempio nel corso&lt;/td&gt;&lt;td&gt;Bundesbank (Germania)&lt;/td&gt;&lt;td&gt;Banca d&#x27;Italia pre-UEM (secondo la stilizzazione delle slide)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;&lt;/table&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Cosa rappresenta un punto sulla curva I&lt;sub&gt;3&lt;/sub&gt; rispetto a uno su I&lt;sub&gt;1&lt;/sub&gt;?&lt;/summary&gt;&lt;div&gt;Una perdita maggiore: I&lt;sub&gt;3&lt;/sub&gt; è più lontana dal punto ideale (u*, π*).&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Una CB ‘wet’ ha curve di indifferenza più ripide o più piatte? Perché?&lt;/summary&gt;&lt;div&gt;Più ripide: poiché pesa molto la disoccupazione, per ridurla di un po&#x27; è disposta ad accettare molta più inflazione.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 6 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s6&quot; data-tone=&quot;accent&quot; style=&quot;--tone:var(--accent);--tone-bg:var(--accent-bg)&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Il cuore del modello&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;6&lt;/span&gt;Barro-Gordon: equilibrio e inflation bias &lt;span class=&quot;src&quot;&gt;slide 14–20&lt;/span&gt;&lt;/h2&gt;
+  &lt;p&gt;Mettiamo insieme i pezzi: la CB minimizza la loss function (sezione 5) sotto il vincolo della Phillips curve (sezione 3), &lt;b&gt;prendendo come date le aspettative&lt;/b&gt; π&lt;sup&gt;e&lt;/sup&gt;. Il pubblico, razionale, lo sa.&lt;/p&gt;
+  &lt;h3&gt;La storia dei tre punti&lt;/h3&gt;
+  &lt;div class=&quot;timeline&quot;&gt;
+    &lt;div&gt;&lt;h4&gt;A · l&#x27;annuncio&lt;/h4&gt;&lt;p&gt;La CB annuncia π = π*. Se creduta, π&lt;sup&gt;e&lt;/sup&gt; = π* e l&#x27;economia è in A = (u&lt;sub&gt;N&lt;/sub&gt;, π*).&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;B · la tentazione&lt;/h4&gt;&lt;p&gt;Con π&lt;sup&gt;e&lt;/sup&gt; = π* fissato, la CB preferisce B: un po&#x27; di inflazione a sorpresa, meno disoccupazione, perdita minore. L&#x27;annuncio &lt;b&gt;non è credibile&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Anticipazione&lt;/h4&gt;&lt;p&gt;Gli agenti razionali lo sanno e alzano π&lt;sup&gt;e&lt;/sup&gt; finché la CB non ha più incentivo a sorprendere.&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;E · l&#x27;equilibrio&lt;/h4&gt;&lt;p&gt;In E la PC di breve è tangente a una curva di indifferenza proprio su u&lt;sub&gt;N&lt;/sub&gt;: è il &lt;span class=&quot;term&quot;&gt;time consistent equilibrium&lt;/span&gt; con aspettative razionali.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;figure&gt;
+    &lt;svg id=&quot;bg&quot; viewBox=&quot;0 0 600 430&quot; role=&quot;img&quot; aria-label=&quot;Grafico interattivo del modello di Barro-Gordon&quot;&gt;&lt;/svg&gt;
+    &lt;div class=&quot;ctrl&quot;&gt;
+      &lt;label&gt;Peso sulla disoccupazione w = a&lt;sub&gt;2&lt;/sub&gt; (a&lt;sub&gt;1&lt;/sub&gt; = 1 − w): &lt;output id=&quot;bg-w-o&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;bg-w&quot; min=&quot;0&quot; max=&quot;0.8&quot; step=&quot;0.05&quot; value=&quot;0.5&quot;&gt;&lt;/label&gt;
+      &lt;label&gt;Pendenza della PC b: &lt;output id=&quot;bg-b-o&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;bg-b&quot; min=&quot;0.6&quot; max=&quot;2&quot; step=&quot;0.1&quot; value=&quot;1&quot;&gt;&lt;/label&gt;
+      &lt;label&gt;Gap u&lt;sub&gt;N&lt;/sub&gt; − u*: &lt;output id=&quot;bg-g-o&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;bg-g&quot; min=&quot;0&quot; max=&quot;6&quot; step=&quot;0.5&quot; value=&quot;4&quot;&gt;&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;btns&quot; aria-label=&quot;Scenari&quot;&gt;
+      &lt;button type=&quot;button&quot; data-bg=&#x27;{&quot;w&quot;:0.25}&#x27;&gt;‘Hard-nosed’&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bg=&#x27;{&quot;w&quot;:0.7}&#x27;&gt;‘Wet’&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bg=&#x27;{&quot;w&quot;:0}&#x27;&gt;Super conservative (a&lt;sub&gt;2&lt;/sub&gt; = 0)&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bg=&#x27;{&quot;g&quot;:0}&#x27;&gt;Target conservative (u* = u&lt;sub&gt;N&lt;/sub&gt;)&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bg=&#x27;{&quot;w&quot;:0.5,&quot;b&quot;:1,&quot;g&quot;:4}&#x27;&gt;Reset&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;scroll&quot;&gt;&lt;table class=&quot;readout&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Punto&lt;/th&gt;&lt;th&gt;u&lt;/th&gt;&lt;th&gt;π&lt;/th&gt;&lt;th&gt;Perdita L&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody id=&quot;bg-tab&quot;&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+    &lt;div class=&quot;log&quot; id=&quot;bg-log&quot;&gt;&lt;/div&gt;
+    &lt;figcaption&gt;Origine = (u*, π*) con u* = 0 e π* = 0, come nelle slide. Rette blu = PC di breve (per π&lt;sup&gt;e&lt;/sup&gt; = π* e per π&lt;sup&gt;e&lt;/sup&gt; = π&lt;sub&gt;E&lt;/sub&gt;); tratteggio terracotta = reaction curve; archi = curve di indifferenza per A (ocra), B (salvia), E (mattone). Valori numerici illustrativi.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;details&gt;&lt;summary&gt;Derivazione formale (la slide 15 rimanda a un pdf a parte: questa è la derivazione standard, nella notazione delle slide)&lt;/summary&gt;&lt;div&gt;
+    &lt;p&gt;&lt;b&gt;Problema della CB&lt;/b&gt; (π&lt;sup&gt;e&lt;/sup&gt; dato): min L = a&lt;sub&gt;1&lt;/sub&gt;(π − π*)² + a&lt;sub&gt;2&lt;/sub&gt;(u − u*)² con u = u&lt;sub&gt;N&lt;/sub&gt; − (1/b)(π − π&lt;sup&gt;e&lt;/sup&gt;).&lt;/p&gt;
+    &lt;p&gt;&lt;b&gt;Condizione del primo ordine&lt;/b&gt;: ∂L/∂π = 2a&lt;sub&gt;1&lt;/sub&gt;(π − π*) + 2a&lt;sub&gt;2&lt;/sub&gt;(u − u*)·(−1/b) = 0, cioè&lt;/p&gt;
+    &lt;div class=&quot;formula&quot;&gt;π − π* = &lt;span style=&quot;white-space:nowrap&quot;&gt;(a&lt;sub&gt;2&lt;/sub&gt; / a&lt;sub&gt;1&lt;/sub&gt;b)&lt;/span&gt; · (u − u*)&lt;small&gt;&lt;span class=&quot;term&quot;&gt;reaction curve&lt;/span&gt;: retta che parte da (u*, π*), luogo delle scelte ottime per ogni π&lt;sup&gt;e&lt;/sup&gt;&lt;/small&gt;&lt;/div&gt;
+    &lt;p&gt;&lt;b&gt;Aspettative razionali&lt;/b&gt;: π&lt;sup&gt;e&lt;/sup&gt; = π ⇒ u = u&lt;sub&gt;N&lt;/sub&gt;. Sostituendo nella reaction curve:&lt;/p&gt;
+    &lt;div class=&quot;formula&quot;&gt;π&lt;sub&gt;E&lt;/sub&gt; = π* + (a&lt;sub&gt;2&lt;/sub&gt; / a&lt;sub&gt;1&lt;/sub&gt;b)(u&lt;sub&gt;N&lt;/sub&gt; − u*)&lt;small&gt;inflation bias = (a&lt;sub&gt;2&lt;/sub&gt;/a&lt;sub&gt;1&lt;/sub&gt;b)(u&lt;sub&gt;N&lt;/sub&gt; − u*) &amp;gt; 0&lt;/small&gt;&lt;/div&gt;
+    &lt;p&gt;&lt;b&gt;Il bias è maggiore&lt;/b&gt; se: la CB è più ‘wet’ (a&lt;sub&gt;2&lt;/sub&gt;/a&lt;sub&gt;1&lt;/sub&gt; alto); il gap u&lt;sub&gt;N&lt;/sub&gt; − u* è grande; b è piccolo (una sorpresa “compra” molta disoccupazione in meno, 1/b, quindi la tentazione è forte). &lt;b&gt;È nullo&lt;/b&gt; se a&lt;sub&gt;2&lt;/sub&gt; = 0 o u* = u&lt;sub&gt;N&lt;/sub&gt;.&lt;/p&gt;
+    &lt;p&gt;&lt;b&gt;Punto B&lt;/b&gt; (π&lt;sup&gt;e&lt;/sup&gt; = π* = 0, u* = 0): u&lt;sub&gt;B&lt;/sub&gt; = b·u&lt;sub&gt;N&lt;/sub&gt;/(b + k), π&lt;sub&gt;B&lt;/sub&gt; = k·u&lt;sub&gt;B&lt;/sub&gt;, con k = a&lt;sub&gt;2&lt;/sub&gt;/(a&lt;sub&gt;1&lt;/sub&gt;b).&lt;/p&gt;
+  &lt;/div&gt;&lt;/details&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Inflation bias&lt;/b&gt; — in equilibrio E la disoccupazione è la stessa di A (u&lt;sub&gt;N&lt;/sub&gt;) ma l&#x27;inflazione è più alta: E è &lt;b&gt;sub-ottimale&lt;/b&gt; rispetto ad A. La discrezionalità produce solo inflazione in più, senza guadagni reali.&lt;/div&gt;
+  &lt;h3&gt;Hard-nosed vs wet: chi sta meglio? &lt;span class=&quot;src&quot;&gt;slide 19–20&lt;/span&gt;&lt;/h3&gt;
+  &lt;p&gt;Le linee tratteggiate (le &lt;span class=&quot;term&quot;&gt;reaction curves&lt;/span&gt;) sono i luoghi delle politiche ottime per tutti i possibili valori del vincolo; la loro pendenza dipende dalle preferenze. La CB ‘wet’ ha una reaction curve più ripida, quindi un E più alto.&lt;/p&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Risultato chiave&lt;/b&gt; — Le autorità ‘hard-nosed’ ottengono un&#x27;inflazione più bassa delle ‘wet’ &lt;b&gt;senza imporre più disoccupazione nel lungo periodo&lt;/b&gt;: entrambe finiscono su u&lt;sub&gt;N&lt;/sub&gt;.&lt;/div&gt;
+  &lt;div class=&quot;note&quot;&gt;Il modello presuppone &lt;b&gt;agenti razionali con comportamento strategico&lt;/b&gt; (slide 18): il pubblico ragiona sugli incentivi della CB.&lt;/div&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Perché l&#x27;annuncio di π* (punto A) non è credibile?&lt;/summary&gt;&lt;div&gt;Perché, se il pubblico ci credesse (π&lt;sup&gt;e&lt;/sup&gt; = π*), la CB preferirebbe B ad A: avrebbe l&#x27;incentivo a creare inflazione a sorpresa. Il pubblico razionale lo anticipa.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Che cosa caratterizza graficamente il punto E?&lt;/summary&gt;&lt;div&gt;È sulla verticale u = u&lt;sub&gt;N&lt;/sub&gt; e lì la PC di breve (con π&lt;sup&gt;e&lt;/sup&gt; = π&lt;sub&gt;E&lt;/sub&gt;) è tangente a una curva di indifferenza: la CB non ha incentivo a deviare. Sta anche sulla reaction curve.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Con a&lt;sub&gt;1&lt;/sub&gt; = a&lt;sub&gt;2&lt;/sub&gt;, b = 1, u&lt;sub&gt;N&lt;/sub&gt; − u* = 4 e π* = 0, quanto vale l&#x27;inflation bias? E se la CB diventa più conservatrice con a&lt;sub&gt;2&lt;/sub&gt;/a&lt;sub&gt;1&lt;/sub&gt; = 1/3?&lt;/summary&gt;&lt;div&gt;Bias = (1/1)·4 = 4 punti. Con a&lt;sub&gt;2&lt;/sub&gt;/a&lt;sub&gt;1&lt;/sub&gt; = 1/3: bias = 4/3 ≈ 1,33 punti. Disoccupazione di equilibrio invariata (u&lt;sub&gt;N&lt;/sub&gt;).&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Perché si dice che E è “sub-ottimale” rispetto ad A?&lt;/summary&gt;&lt;div&gt;Perché in E la disoccupazione è uguale a quella di A ma l&#x27;inflazione è più alta: la perdita è maggiore senza alcun vantaggio.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 7 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s7&quot; data-tone=&quot;ardesia&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;La dinamica&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;7&lt;/span&gt;Come si arriva all&#x27;equilibrio discrezionale? Il ruolo delle aspettative &lt;span class=&quot;src&quot;&gt;slide 16&lt;/span&gt;&lt;/h2&gt;
+  &lt;div class=&quot;grid3&quot;&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;&lt;span class=&quot;term&quot;&gt;Naïve&lt;/span&gt; → B&lt;/h4&gt;&lt;p&gt;Il pubblico crede sempre all&#x27;annuncio (π&lt;sup&gt;e&lt;/sup&gt; = π*). La CB può restare in B: inflazione sopra l&#x27;annuncio, disoccupazione sotto u&lt;sub&gt;N&lt;/sub&gt;.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;&lt;span class=&quot;term&quot;&gt;Rational&lt;/span&gt; → E&lt;/h4&gt;&lt;p&gt;Il pubblico conosce il modello e gli incentivi della CB: fissa subito π&lt;sup&gt;e&lt;/sup&gt; = π&lt;sub&gt;E&lt;/sub&gt;. Si salta direttamente in E.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;&lt;span class=&quot;term&quot;&gt;Adaptive&lt;/span&gt; → A, B, C … E&lt;/h4&gt;&lt;p&gt;Il pubblico si aspetta l&#x27;inflazione osservata nel periodo prima (π&lt;sup&gt;e&lt;/sup&gt;&lt;sub&gt;t&lt;/sub&gt; = π&lt;sub&gt;t−1&lt;/sub&gt;): si converge a E per tappe.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;figure&gt;
+    &lt;div role=&quot;tablist&quot; aria-label=&quot;Tipo di aspettative&quot; id=&quot;ad-modes&quot;&gt;
+      &lt;button type=&quot;button&quot; role=&quot;tab&quot; aria-selected=&quot;false&quot; data-mode=&quot;naive&quot;&gt;Naïve&lt;/button&gt;
+      &lt;button type=&quot;button&quot; role=&quot;tab&quot; aria-selected=&quot;false&quot; data-mode=&quot;rational&quot;&gt;Rational&lt;/button&gt;
+      &lt;button type=&quot;button&quot; role=&quot;tab&quot; aria-selected=&quot;true&quot; data-mode=&quot;adaptive&quot;&gt;Adaptive&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;svg id=&quot;ad&quot; viewBox=&quot;0 0 560 380&quot; role=&quot;img&quot; aria-label=&quot;Percorso verso l&#x27;equilibrio secondo il tipo di aspettative&quot; style=&quot;margin-top:10px&quot;&gt;&lt;/svg&gt;
+    &lt;div class=&quot;btns&quot;&gt;&lt;button type=&quot;button&quot; id=&quot;ad-prev&quot;&gt;← Indietro&lt;/button&gt;&lt;button type=&quot;button&quot; id=&quot;ad-next&quot;&gt;Periodo successivo →&lt;/button&gt;&lt;button type=&quot;button&quot; id=&quot;ad-reset&quot;&gt;Ricomincia&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&quot;log&quot; id=&quot;ad-log&quot;&gt;&lt;/div&gt;
+    &lt;figcaption&gt;Parametri fissi: a&lt;sub&gt;1&lt;/sub&gt; = a&lt;sub&gt;2&lt;/sub&gt;, b = 1, u&lt;sub&gt;N&lt;/sub&gt; = 4. Allora A = (4; 0), B = (2; 2), C = (3; 3), … E = (4; 4). Esempio numerico mio, costruito per riprodurre il grafico della slide 14.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Con aspettative adattive, perché l&#x27;economia passa da B a C?&lt;/summary&gt;&lt;div&gt;In B l&#x27;inflazione è stata π&lt;sub&gt;B&lt;/sub&gt; &amp;gt; π*. Nel periodo successivo il pubblico si aspetta π&lt;sub&gt;B&lt;/sub&gt;: la PC di breve si sposta verso l&#x27;alto e il nuovo ottimo della CB (sulla reaction curve) è C, con più inflazione e disoccupazione più vicina a u&lt;sub&gt;N&lt;/sub&gt;.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;In quale caso la CB riesce a tenere u &amp;lt; u&lt;sub&gt;N&lt;/sub&gt; in modo permanente? È realistico?&lt;/summary&gt;&lt;div&gt;Solo con aspettative naïve (resta in B). Non è realistico: gli agenti imparano “il trucco” (slide 10).&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 8 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s8&quot; data-tone=&quot;ocra&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;I rimedi&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;8&lt;/span&gt;Rules vs discretion, reputation e delegation &lt;span class=&quot;src&quot;&gt;slide 17, 21–22&lt;/span&gt;&lt;/h2&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Conclusione del modello BG&lt;/b&gt; — la politica discrezionale può far stare &lt;b&gt;tutti peggio&lt;/b&gt; rispetto a una situazione in cui il governo potesse impegnarsi (&lt;span class=&quot;term&quot;&gt;commit&lt;/span&gt;) su un sentiero di politica.&lt;/div&gt;
+  &lt;table class=&quot;cmp&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;span class=&quot;term&quot;&gt;Discretion&lt;/span&gt;&lt;/th&gt;&lt;th&gt;&lt;span class=&quot;term&quot;&gt;Rules&lt;/span&gt; / commitment&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Cosa significa&lt;/td&gt;&lt;td&gt;La CB sceglie di volta in volta la politica ottimale data la situazione&lt;/td&gt;&lt;td&gt;La CB è vincolata in anticipo a una regola (es. un target di inflazione)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Esito nel modello&lt;/td&gt;&lt;td&gt;Punto E: inflation bias&lt;/td&gt;&lt;td&gt;Punto A: π = π*, stesso u&lt;sub&gt;N&lt;/sub&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Problema&lt;/td&gt;&lt;td&gt;Time inconsistency&lt;/td&gt;&lt;td&gt;La regola deve essere credibile/vincolante, e riduce la flessibilità&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;&lt;/table&gt;
+  &lt;h3&gt;Chi ha detto cosa&lt;/h3&gt;
+  &lt;div class=&quot;grid3&quot;&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Kydland &amp;amp; Prescott (1977)&lt;/h4&gt;&lt;p&gt;Il problema riguarda &lt;b&gt;ogni&lt;/b&gt; tipo di politica pubblica, non solo quella monetaria.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Barro &amp;amp; Gordon (1983)&lt;/h4&gt;&lt;p&gt;Applicano l&#x27;idea alla politica monetaria; propongono le &lt;b&gt;monetary rules&lt;/b&gt; come rimedio. Il secondo articolo studia anche la &lt;b&gt;reputation&lt;/b&gt; nei giochi ripetuti.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Rogoff (1985)&lt;/h4&gt;&lt;p&gt;Soluzione per &lt;span class=&quot;term&quot;&gt;delegation&lt;/span&gt;: affidare la politica monetaria a un banchiere centrale indipendente e più avverso all&#x27;inflazione della società.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Due modi di essere “conservatori” &lt;span class=&quot;src&quot;&gt;slide 22&lt;/span&gt;&lt;/h3&gt;
+  &lt;div class=&quot;grid2&quot;&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;Super conservative&lt;/h4&gt;&lt;p&gt;Peso nullo sulla disoccupazione nella loss function (la slide scrive “b = 0”: qui va letto come il &lt;b&gt;peso&lt;/b&gt; a&lt;sub&gt;2&lt;/sub&gt; sul termine di disoccupazione, non la pendenza della PC). La reaction curve diventa orizzontale: π&lt;sub&gt;E&lt;/sub&gt; = π*.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;Target conservative&lt;/h4&gt;&lt;p&gt;Il target di disoccupazione coincide con il tasso naturale: u* = u&lt;sub&gt;N&lt;/sub&gt;. Nessun motivo per cercare sorprese: il bias sparisce.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;p&gt;Prova entrambi i casi con i pulsanti nel &lt;a href=&quot;#bg&quot;&gt;grafico della sezione 6&lt;/a&gt;.&lt;/p&gt;
+  &lt;div class=&quot;note&quot;&gt;Il caso “super conservative” elimina il bias ma ha un costo che le slide non sviluppano: se ci sono shock ε, una CB che pesa zero la disoccupazione non li stabilizza affatto. È il compromesso studiato da Rogoff (1985): conviene un banchiere conservatore, ma con peso sull&#x27;inflazione grande e &lt;em&gt;finito&lt;/em&gt; (vedi &lt;a href=&quot;#refs&quot;&gt;fonte esterna&lt;/a&gt;).&lt;/div&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Perché una regola può migliorare il benessere anche se toglie libertà al policy maker?&lt;/summary&gt;&lt;div&gt;Perché rende credibile l&#x27;annuncio: le aspettative si ancorano a π*, l&#x27;economia sta in A invece che in E, con la stessa disoccupazione e meno inflazione.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Che differenza c&#x27;è tra una CB super conservative e una target conservative?&lt;/summary&gt;&lt;div&gt;La prima non dà alcun peso alla disoccupazione (a&lt;sub&gt;2&lt;/sub&gt; = 0); la seconda le dà peso ma con un obiettivo pari al tasso naturale (u* = u&lt;sub&gt;N&lt;/sub&gt;). In entrambi i casi l&#x27;inflation bias è zero.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Cosa aggiunge l&#x27;idea di Rogoff rispetto a Barro-Gordon?&lt;/summary&gt;&lt;div&gt;Invece di una regola rigida, la delega a un banchiere centrale indipendente con preferenze più anti-inflazione di quelle della società: riduce il bias pur mantenendo un po&#x27; di flessibilità.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 9 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s9&quot; data-tone=&quot;ardesia&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Due paesi&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;9&lt;/span&gt;Barro-Gordon in economia aperta: Germania vs Italia &lt;span class=&quot;src&quot;&gt;slide 23–24&lt;/span&gt;&lt;/h2&gt;
+  &lt;p&gt;Due paesi con lo stesso modello ma preferenze diverse: la Germania con una CB &lt;b&gt;hard-nosed&lt;/b&gt; (equilibrio a bassa inflazione), l&#x27;Italia con una CB &lt;b&gt;wet&lt;/b&gt; (equilibrio ad alta inflazione). Nasce un &lt;span class=&quot;term&quot;&gt;inflation differential&lt;/span&gt;.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;svg id=&quot;open&quot; viewBox=&quot;0 0 660 360&quot; role=&quot;img&quot; aria-label=&quot;Equilibri di Germania e Italia e differenziale d&#x27;inflazione&quot;&gt;&lt;/svg&gt;
+    &lt;figcaption&gt;Stesso u&lt;sub&gt;N&lt;/sub&gt;, stessa PC; cambia solo la reaction curve (tratteggio ocra). Valori illustrativi: Germania a&lt;sub&gt;2&lt;/sub&gt;/a&lt;sub&gt;1&lt;/sub&gt; = 1/3, Italia = 7/3.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;h3&gt;Perché servono le svalutazioni&lt;/h3&gt;
+  &lt;p&gt;La competitività di prezzo dipende dal &lt;span class=&quot;term&quot;&gt;real exchange rate&lt;/span&gt; (cambio reale: prezzi italiani confrontati con quelli tedeschi, espressi nella stessa valuta). Se i prezzi italiani crescono più in fretta, i prodotti italiani diventano relativamente più cari. Per restare competitiva, l&#x27;Italia deve svalutare la lira di circa il differenziale d&#x27;inflazione &lt;b&gt;ogni anno&lt;/b&gt;: ecco le &lt;em&gt;recurrent devaluations&lt;/em&gt; della slide 2, e il cerchio si chiude.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;div class=&quot;ctrl&quot;&gt;
+      &lt;label&gt;Inflazione Italia (%): &lt;output id=&quot;dv-i-o&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;dv-i&quot; min=&quot;0&quot; max=&quot;20&quot; step=&quot;0.5&quot; value=&quot;9&quot;&gt;&lt;/label&gt;
+      &lt;label&gt;Inflazione Germania (%): &lt;output id=&quot;dv-g-o&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;dv-g&quot; min=&quot;0&quot; max=&quot;6&quot; step=&quot;0.5&quot; value=&quot;2&quot;&gt;&lt;/label&gt;
+      &lt;label&gt;Anni: &lt;output id=&quot;dv-n-o&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;dv-n&quot; min=&quot;1&quot; max=&quot;15&quot; step=&quot;1&quot; value=&quot;10&quot;&gt;&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;svg id=&quot;dv&quot; viewBox=&quot;0 0 560 230&quot; role=&quot;img&quot; aria-label=&quot;Livelli dei prezzi in Italia e Germania&quot;&gt;&lt;/svg&gt;
+    &lt;div class=&quot;log&quot; id=&quot;dv-log&quot;&gt;&lt;/div&gt;
+    &lt;figcaption&gt;Svalutazione annua necessaria = (1+π&lt;sub&gt;I&lt;/sub&gt;)/(1+π&lt;sub&gt;G&lt;/sub&gt;) − 1 ≈ π&lt;sub&gt;I&lt;/sub&gt; − π&lt;sub&gt;G&lt;/sub&gt; (parità relativa dei poteri d&#x27;acquisto). Calcolatore illustrativo, non dalle slide.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Da dove nasce il differenziale d&#x27;inflazione tra Germania e Italia nel modello?&lt;/summary&gt;&lt;div&gt;Solo dalle preferenze delle CB: la reaction curve italiana è più ripida (più peso alla disoccupazione), quindi l&#x27;equilibrio E italiano ha più inflazione. La disoccupazione di lungo periodo è u&lt;sub&gt;N&lt;/sub&gt; in entrambi.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Inflazione 8 % in Italia e 2 % in Germania: di quanto deve svalutare la lira ogni anno, circa, per mantenere la competitività?&lt;/summary&gt;&lt;div&gt;Circa 6 % (esatto: 1,08/1,02 − 1 ≈ 5,9 %).&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 10 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s10&quot; data-tone=&quot;mattone&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Importare credibilità&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;10&lt;/span&gt;Tying hands: come rendere credibile il punto F &lt;span class=&quot;src&quot;&gt;slide 24–28&lt;/span&gt;&lt;/h2&gt;
+  &lt;p&gt;L&#x27;Italia vorrebbe annunciare F: la propria disoccupazione naturale ma l&#x27;&lt;b&gt;inflazione tedesca&lt;/b&gt;. Da sola non è credibile: con π&lt;sup&gt;e&lt;/sup&gt; = π&lt;sub&gt;G&lt;/sub&gt;, la sua CB wet preferirebbe G (sulla propria reaction curve) e il pubblico lo sa. Senza credibilità l&#x27;inflazione italiana resta alta e servono svalutazioni ricorrenti.&lt;/p&gt;
+  &lt;h3&gt;Le opzioni, dalla più debole alla più forte&lt;/h3&gt;
+  &lt;div data-tabs&gt;
+    &lt;div role=&quot;tablist&quot; aria-label=&quot;Opzioni per rendere credibile F&quot;&gt;
+      &lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot; aria-controls=&quot;op1&quot; id=&quot;t-op1&quot;&gt;Cambio fisso&lt;/button&gt;
+      &lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot; aria-controls=&quot;op2&quot; id=&quot;t-op2&quot;&gt;Adottare il DM&lt;/button&gt;
+      &lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot; aria-controls=&quot;op3&quot; id=&quot;t-op3&quot;&gt;Unione monetaria&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div role=&quot;tabpanel&quot; id=&quot;op1&quot; aria-labelledby=&quot;t-op1&quot;&gt;&lt;p&gt;&lt;b&gt;Passare al &lt;span class=&quot;term&quot;&gt;fixed exchange rate&lt;/span&gt;&lt;/b&gt; con la Germania: non si può più guadagnare competitività con il deprezzamento.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Limite:&lt;/b&gt; più credibile del semplice annuncio di un&#x27;inflazione bassa, ma non del tutto. Resta la tentazione di fare inflazione a sorpresa, o di &lt;b&gt;svalutare cambiando la parità&lt;/b&gt; annunciata (è il secondo esempio di time inconsistency della sezione 2).&lt;/p&gt;&lt;/div&gt;
+    &lt;div role=&quot;tabpanel&quot; id=&quot;op2&quot; aria-labelledby=&quot;t-op2&quot; hidden&gt;&lt;p&gt;&lt;b&gt;Abbandonare la lira per il marco tedesco (DM).&lt;/b&gt; L&#x27;Italia godrebbe dell&#x27;inflazione bassa tedesca “prendendo in prestito” preferenze e credibilità della &lt;span class=&quot;term&quot;&gt;Bundesbank&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Analogie:&lt;/b&gt; la &lt;span class=&quot;term&quot;&gt;dollarization&lt;/span&gt; (adottare unilateralmente il dollaro USA) di piccole economie dell&#x27;America Latina; l&#x27;uso unilaterale dell&#x27;euro in Kosovo e Montenegro.&lt;/p&gt;&lt;/div&gt;
+    &lt;div role=&quot;tabpanel&quot; id=&quot;op3&quot; aria-labelledby=&quot;t-op3&quot; hidden&gt;&lt;p&gt;&lt;b&gt;Creare un&#x27;Unione monetaria tra Germania e Italia.&lt;/b&gt; È più complesso: l&#x27;unione ha una &lt;b&gt;nuova&lt;/b&gt; banca centrale, che deve costruirsi una propria reputazione da zero.&lt;/p&gt;&lt;p&gt;In ogni caso le autorità italiane &lt;span class=&quot;term&quot;&gt;tie their hands&lt;/span&gt; (“si legano le mani”, Giavazzi e Pagano) in materia di politica monetaria: rinunciano alla discrezionalità per rendere credibile la bassa inflazione.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Com&#x27;è avvenuto davvero il passaggio da E a F? &lt;span class=&quot;src&quot;&gt;slide 27–28&lt;/span&gt;&lt;/h3&gt;
+  &lt;div class=&quot;grid3&quot;&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;Né indolore né rapido&lt;/h4&gt;&lt;p&gt;La discesa da E a F ha richiesto tempo e costi in termini di disoccupazione.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;Criterio di Maastricht&lt;/h4&gt;&lt;p&gt;Inflazione non oltre &lt;b&gt;1,5 punti&lt;/b&gt; sopra la media dei tre paesi con l&#x27;inflazione più bassa.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;~10 anni e un segnale&lt;/h4&gt;&lt;p&gt;I paesi hanno avuto quasi 10 anni per convergere; le politiche adottate segnalavano che le &lt;b&gt;preferenze&lt;/b&gt; dei policy maker stavano cambiando.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;figure&gt;
+    &lt;svg id=&quot;dis&quot; viewBox=&quot;0 0 560 380&quot; role=&quot;img&quot; aria-label=&quot;Disinflazione italiana da E a F&quot;&gt;&lt;/svg&gt;
+    &lt;div class=&quot;btns&quot;&gt;&lt;button type=&quot;button&quot; id=&quot;dis-prev&quot;&gt;← Indietro&lt;/button&gt;&lt;button type=&quot;button&quot; id=&quot;dis-next&quot;&gt;Anno successivo →&lt;/button&gt;&lt;button type=&quot;button&quot; id=&quot;dis-reset&quot;&gt;Ricomincia&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&quot;log&quot; id=&quot;dis-log&quot;&gt;&lt;/div&gt;
+    &lt;figcaption&gt;Percorso stilizzato della slide 28 con numeri miei: u&lt;sub&gt;N&lt;/sub&gt; = 4, E = (4; 4), F = (4; 1). Le rette rosse sono PC di breve che scendono man mano che cala π&lt;sup&gt;e&lt;/sup&gt;.&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Perché un cambio fisso non basta a rendere F pienamente credibile?&lt;/summary&gt;&lt;div&gt;Perché la parità può essere cambiata: resta la tentazione di svalutare o di creare inflazione a sorpresa. È a sua volta un annuncio soggetto a time inconsistency.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Perché adottare il DM è diverso dall&#x27;entrare in un&#x27;unione monetaria con la Germania?&lt;/summary&gt;&lt;div&gt;Adottando il DM si usa la reputazione già consolidata della Bundesbank. In un&#x27;unione nasce una nuova CB che deve costruire la propria reputazione.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Perché durante la convergenza la disoccupazione è salita?&lt;/summary&gt;&lt;div&gt;Perché l&#x27;inflazione è scesa prima delle aspettative: con π &amp;lt; π&lt;sup&gt;e&lt;/sup&gt; la PC di breve dà u &amp;gt; u&lt;sub&gt;N&lt;/sub&gt;. Solo man mano che π&lt;sup&gt;e&lt;/sup&gt; calava l&#x27;economia si è spostata verso F.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Enuncia il criterio di convergenza di Maastricht sull&#x27;inflazione.&lt;/summary&gt;&lt;div&gt;Inflazione non superiore di più di 1,5 punti percentuali alla media dei tre Stati membri con l&#x27;inflazione più bassa.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ 11 ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;s11&quot; data-tone=&quot;salvia&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Tirando le fila&lt;/div&gt;
+  &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;11&lt;/span&gt;Conclusioni e prossimo argomento &lt;span class=&quot;src&quot;&gt;slide 21, 29&lt;/span&gt;&lt;/h2&gt;
+  &lt;div class=&quot;grid2&quot;&gt;
+    &lt;div class=&quot;card tint&quot;&gt;&lt;h4&gt;Il guadagno&lt;/h4&gt;&lt;p&gt;Entrare in un&#x27;unione monetaria porta un vantaggio se la &lt;b&gt;nuova CB è più credibile&lt;/b&gt;: aiuta a ridurre l&#x27;inflazione. È stato il caso di alcuni paesi europei.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Il rovescio&lt;/h4&gt;&lt;p&gt;In un&#x27;unione monetaria &lt;b&gt;senza unione di bilancio&lt;/b&gt; o altre protezioni, l&#x27;indipendenza della CB dai governi può avere effetti negativi: rende possibili &lt;span class=&quot;term&quot;&gt;self-fulfilling debt crises&lt;/span&gt;.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;Prossimo argomento del corso (slide 29): le crisi del debito che si autoavverano. In breve, se i mercati temono il default di uno Stato chiedono tassi più alti, che rendono il debito davvero insostenibile; uno Stato con una propria CB può fermare la spirale, uno Stato dell&#x27;unione monetaria no.&lt;/div&gt;
+  &lt;h3&gt;La lezione in sei frasi&lt;/h3&gt;
+  &lt;ol&gt;
+    &lt;li&gt;Le promesse di bassa inflazione sono soggette a &lt;b&gt;time inconsistency&lt;/b&gt;: dopo che il pubblico ha deciso, conviene sorprenderlo.&lt;/li&gt;
+    &lt;li&gt;La sorpresa funziona per la &lt;b&gt;Phillips curve aumentata dalle aspettative&lt;/b&gt;: solo π − π&lt;sup&gt;e&lt;/sup&gt; sposta u da u&lt;sub&gt;N&lt;/sub&gt;.&lt;/li&gt;
+    &lt;li&gt;La tentazione nasce perché la CB vuole u* &amp;lt; u&lt;sub&gt;N&lt;/sub&gt; (e, con debito alto, per il revenue incentive).&lt;/li&gt;
+    &lt;li&gt;Con aspettative razionali l&#x27;equilibrio è E: &lt;b&gt;stessa disoccupazione, più inflazione&lt;/b&gt; (inflation bias).&lt;/li&gt;
+    &lt;li&gt;Rimedi: &lt;b&gt;regole&lt;/b&gt;, &lt;b&gt;reputazione&lt;/b&gt;, &lt;b&gt;delega&lt;/b&gt; a un banchiere conservatore (Rogoff).&lt;/li&gt;
+    &lt;li&gt;Per un paese “wet” come l&#x27;Italia, cambio fisso, adozione del DM o UEM sono modi di &lt;b&gt;legarsi le mani&lt;/b&gt; e importare credibilità, al prezzo di una disinflazione costosa.&lt;/li&gt;
+  &lt;/ol&gt;
+  &lt;div class=&quot;quiz&quot;&gt;&lt;h3&gt;Autoverifica finale&lt;/h3&gt;
+    &lt;details&gt;&lt;summary&gt;Spiega in tre passaggi perché l&#x27;EMU ha aiutato l&#x27;Italia sul piano della credibilità.&lt;/summary&gt;&lt;div&gt;(1) Con una CB nazionale percepita come ‘wet’, gli annunci anti-inflazione non erano credibili → equilibrio E ad alta inflazione e svalutazioni ricorrenti. (2) Aderire all&#x27;EMU significa delegare la politica monetaria a una CB comune indipendente e orientata alla stabilità dei prezzi: la discrezionalità nazionale sparisce. (3) Le aspettative si ancorano a un&#x27;inflazione più bassa e l&#x27;economia si sposta verso F, con costi transitori in termini di disoccupazione.&lt;/div&gt;&lt;/details&gt;
+    &lt;details&gt;&lt;summary&gt;Qual è il possibile lato negativo di una CB comune indipendente, secondo l&#x27;ultima slide?&lt;/summary&gt;&lt;div&gt;Senza unione di bilancio o altre protezioni, gli Stati non hanno una CB pronta a sostenerli: possono emergere crisi del debito che si autoavverano.&lt;/div&gt;&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ REFS ============ --&gt;
+&lt;section class=&quot;part&quot; id=&quot;refs&quot; data-tone=&quot;ardesia&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;Oltre le slide&lt;/div&gt;
+  &lt;h2&gt;Per approfondire&lt;/h2&gt;
+  &lt;p&gt;Opere e norme citate nelle slide (più due complementi), con dati verificati tramite ricerca web. Ogni scheda è una &lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;: il testo descrittivo viene dalle pagine linkate, non dalle slide. Il badge &lt;span class=&quot;badge sl&quot;&gt;slide&lt;/span&gt; indica dove l&#x27;opera è citata nella lezione.&lt;/p&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 5, 21&lt;/span&gt;
+    &lt;h4&gt;Kydland, F. E. &amp;amp; Prescott, E. C. (1977), “Rules Rather than Discretion: The Inconsistency of Optimal Plans”, &lt;em&gt;Journal of Political Economy&lt;/em&gt; 85(3), pp. 473–492&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; mostra che le regole possono migliorare i risultati della politica economica anche quando il policy maker ha obiettivi sociali corretti e conosce bene l&#x27;economia, perché il pubblico forma le aspettative sulle azioni future del policy maker. Introduce la distinzione tra politiche time-consistent e time-inconsistent.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è l&#x27;origine del concetto di time inconsistency su cui si basa tutta la lezione, e riguarda ogni tipo di politica, non solo quella monetaria.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;Copia del testo ospitata da PUC-Rio: &lt;a href=&quot;https://www.econ.puc-rio.br/mgarcia/Macro%20II%20-%20Mestrado/KydlandPrescott1977.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;econ.puc-rio.br (PDF)&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 5&lt;/span&gt;
+    &lt;h4&gt;Premio Nobel per l&#x27;economia 2004 a Kydland e Prescott&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; comunicato e scheda divulgativa dell&#x27;Accademia svedese. Il premio va “for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles”. Spiega che, se non possono impegnarsi in anticipo, i policy maker spesso non attuano la politica migliore, e usa come esempio la politica monetaria a bassa inflazione e la difficoltà di frenare l&#x27;inflazione negli anni &#x27;70.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è una spiegazione chiara e autorevole del problema; il comunicato ricorda anche che quel lavoro ha orientato il dibattito verso il disegno istituzionale, come le riforme delle banche centrali.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;nobelprize.org · Press release&lt;/a&gt; · &lt;a href=&quot;https://www.nobelprize.org/prizes/economic-sciences/2004/popular-information/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Popular information&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 5, 21&lt;/span&gt;
+    &lt;h4&gt;Barro, R. J. &amp;amp; Gordon, D. B. (1983), “A Positive Theory of Monetary Policy in a Natural Rate Model”, &lt;em&gt;Journal of Political Economy&lt;/em&gt; 91(4), pp. 589–610&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; il policy maker sceglie la politica ogni periodo prendendo come date le aspettative d&#x27;inflazione, che però incorporano questa stessa situazione. In equilibrio l&#x27;inflazione media è più alta dell&#x27;ottimo; una regola che vincoli la politica futura, se applicabile senza costi, migliorerebbe i risultati. Esiste una versione NBER del 1981.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è il modello “BG” della lezione: reaction curve, equilibrio E e inflation bias.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://ideas.repec.org/a/ucp/jpolec/v91y1983i4p589-610.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;IDEAS/RePEc&lt;/a&gt; · &lt;a href=&quot;https://www.nber.org/papers/w0807&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;NBER Working Paper 807&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 5, 21&lt;/span&gt;
+    &lt;h4&gt;Barro, R. J. &amp;amp; Gordon, D. B. (1983), “Rules, Discretion and Reputation in a Model of Monetary Policy”, &lt;em&gt;Journal of Monetary Economics&lt;/em&gt; 12(1), pp. 101–121&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; con discrezionalità la CB può generare sorprese inflazionistiche, ma queste non possono ripetersi sistematicamente in equilibrio se il pubblico ne capisce gli incentivi. Nell&#x27;interazione ripetuta la &lt;b&gt;reputazione&lt;/b&gt; può sostituire, in parte, le regole formali; se il futuro conta poco (tasso di sconto alto) i risultati si avvicinano a quelli della discrezionalità.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; spiega la dimensione “reputation” della lezione: perché la CB tedesca era credibile e come una nuova CB debba costruirsi una reputazione.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://www.nber.org/papers/w1079&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;NBER Working Paper 1079&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 21&lt;/span&gt;
+    &lt;h4&gt;Rogoff, K. (1985), “The Optimal Degree of Commitment to an Intermediate Monetary Target”, &lt;em&gt;Quarterly Journal of Economics&lt;/em&gt; 100(4), pp. 1169–1189&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; nominare un banchiere centrale che pesa l&#x27;inflazione più della società riduce l&#x27;inflazione time-consistent, ma aumenta la variabilità dell&#x27;occupazione quando gli shock d&#x27;offerta sono grandi. Il banchiere ideale dà all&#x27;inflazione un peso grande ma finito.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è la soluzione per “delegation” citata nelle slide, base teorica della CB indipendente e conservatrice (il “conservative central banker”).&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://rogoff.scholars.harvard.edu/publications/optimal-degree-commitment-intermediate-monetary-target&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Pagina della pubblicazione (Harvard)&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 26&lt;/span&gt;
+    &lt;h4&gt;Giavazzi, F. &amp;amp; Pagano, M. (1988), “The Advantage of Tying One&#x27;s Hands: EMS Discipline and Central Bank Credibility”, &lt;em&gt;European Economic Review&lt;/em&gt; 32(5), pp. 1055–1075&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; l&#x27;adesione al Sistema monetario europeo (SME/EMS) può dare ai policy maker dei paesi ad alta inflazione guadagni di credibilità potenzialmente grandi, non solo “disciplina”. Il bilancio dipende da quanto il governo tiene al finanziamento tramite inflazione (seigniorage) e da quanto è stretta la disciplina dello SME. Versione precedente: CEPR Discussion Paper 135 (1986).&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; da qui l&#x27;espressione “tie their hands” delle slide, ed è l&#x27;applicazione diretta di Barro-Gordon al caso italiano.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://ideas.repec.org/a/eee/eecrev/v32y1988i5p1055-1075.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;IDEAS/RePEc&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 27&lt;/span&gt;
+    &lt;h4&gt;Criteri di convergenza di Maastricht: art. 140 TFUE e Protocollo n. 13&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; il criterio di stabilità dei prezzi richiede un&#x27;inflazione media (indice HICP, su un anno) non superiore di oltre 1,5 punti a quella degli al massimo tre Stati membri con i risultati migliori; il valore di riferimento è la media aritmetica semplice dei tre. Lo stesso gruppo di paesi è usato per il criterio sui tassi a lungo termine (margine di 2 punti).&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è la norma che ha guidato concretamente il passaggio da E a F dei paesi candidati all&#x27;euro.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;BCE · Convergence criteria&lt;/a&gt; · &lt;a href=&quot;https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_13/oj/eng&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;EUR-Lex · Protocollo n. 13&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 26&lt;/span&gt;
+    &lt;h4&gt;Euroizzazione unilaterale: Kosovo e Montenegro — Working Paper BCE n. 3293 (2026)&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; usa l&#x27;euroizzazione unilaterale dei due paesi come esperimento naturale. Sono esposti direttamente alla politica monetaria dell&#x27;area euro, senza influenzarla; le loro banche centrali, non potendo fare una politica monetaria propria, si concentrano sulla stabilità finanziaria. Le istituzioni UE ribadiscono che l&#x27;uso unilaterale dell&#x27;euro è cosa diversa dall&#x27;appartenere all&#x27;area euro.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è l&#x27;esempio concreto, citato nelle slide, di come si possa “prendere in prestito” la credibilità di una banca centrale altrui.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3293~a7c6243bcc.en.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;BCE · Working Paper 3293 (PDF)&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 26&lt;/span&gt;
+    &lt;h4&gt;Dollarizzazione come commitment device — Ocampo, Hoover Institution (2024)&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; presenta la dollarizzazione come scelta tra flessibilità e credibilità: può eliminare un&#x27;inflazione alta e persistente, ma deve generare abbastanza credibilità per funzionare. Casi tipici: l&#x27;Ecuador (2000) e El Salvador (2001). Le evidenze sui risultati complessivi della dollarizzazione restano miste.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è l&#x27;analogia latino-americana della slide 26, letta proprio come strumento di commitment.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://www.hoover.org/sites/default/files/2024-04/Ocampo%20-%20Dollarization%20as%20an%20Effective%20Commitment%20Device%20Hoover%20April%202024.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;hoover.org (PDF)&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;slide 7 (la curva)&lt;/span&gt;
+    &lt;h4&gt;Phillips, A. W. (1958), “The Relation Between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861–1957”, &lt;em&gt;Economica&lt;/em&gt; 25(100), pp. 283–299&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; verifica statisticamente se nel Regno Unito la variazione dei salari monetari si spiega con il livello di disoccupazione, su tre sottoperiodi, e trova una relazione negativa e non lineare.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; è l&#x27;articolo che dà il nome alla Phillips curve; le slide ne usano la versione moderna, con inflazione dei prezzi e aspettative.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://econpapers.repec.org/RePEc:bla:econom:v:25:y:1958:i:100:p:283-299&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;EconPapers&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;ref&quot;&gt;&lt;span class=&quot;badge ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;span class=&quot;badge sl&quot;&gt;complemento · non citato&lt;/span&gt;
+    &lt;h4&gt;Friedman, M. (1968), “The Role of Monetary Policy”, &lt;em&gt;American Economic Review&lt;/em&gt; 58(1), pp. 1–17 — e la rilettura di E. Nelson (Federal Reserve, 2018)&lt;/h4&gt;
+    &lt;p&gt;&lt;b&gt;Cosa contiene:&lt;/b&gt; introduce il “natural rate of unemployment”: la politica monetaria può allontanare la disoccupazione dal tasso naturale solo temporaneamente, attraverso errori di aspettativa; tenerla sotto stabilmente produce un&#x27;inflazione crescente. Il paper FEDS di Nelson discute sette letture sbagliate dell&#x27;articolo.&lt;/p&gt;
+    &lt;p class=&quot;why&quot;&gt;&lt;b&gt;Perché conta:&lt;/b&gt; spiega l&#x27;origine di u&lt;sub&gt;N&lt;/sub&gt; e della PC verticale nel lungo periodo, che le slide danno per scontate.&lt;/p&gt;
+    &lt;p class=&quot;lnk&quot;&gt;&lt;a href=&quot;https://www.federalreserve.gov/econres/feds/seven-fallacies-concerning-milton-friedmans-quotthe-role-of-monetary-policyquot.htm&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;federalreserve.gov · Nelson (2018)&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;/main&gt;
+&lt;footer&gt;
+  &lt;p&gt;Riassunto scritto da Claude a partire dalle slide: controlla sempre sul materiale.&lt;/p&gt;
+  &lt;p&gt;&lt;a href=&quot;#top&quot;&gt;↑ torna su&lt;/a&gt;&lt;/p&gt;
+&lt;/footer&gt;
+
+&lt;script&gt;
+(function(){
+&quot;use strict&quot;;
+const $=(s,r=document)=&gt;r.querySelector(s);
+const $$=(s,r=document)=&gt;Array.prototype.slice.call(r.querySelectorAll(s));
+const fmt=(v,d=1)=&gt;(Math.round(v*Math.pow(10,d))/Math.pow(10,d)).toFixed(d).replace(&#x27;.&#x27;,&#x27;,&#x27;);
+
+/* ---------- concept map ---------- */
+const nodes=[
+ [&quot;s1&quot;,395,30,&quot;1 · Credibilità&quot;,&quot;e Unione monetaria&quot;,&quot;salvia&quot;],
+ [&quot;s2&quot;,60,140,&quot;2 · Time&quot;,&quot;inconsistency&quot;,&quot;ocra&quot;],
+ [&quot;s3&quot;,290,140,&quot;3 · Phillips curve&quot;,&quot;e natural rate&quot;,&quot;ardesia&quot;],
+ [&quot;s4&quot;,520,140,&quot;4 · Surprise&quot;,&quot;inflation (benefici)&quot;,&quot;mattone&quot;],
+ [&quot;s5&quot;,750,140,&quot;5 · Loss function&quot;,&quot;hard-nosed vs wet&quot;,&quot;salvia&quot;],
+ [&quot;s7&quot;,60,260,&quot;7 · Aspettative&quot;,&quot;naïve, rational, adaptive&quot;,&quot;ardesia&quot;],
+ [&quot;s6&quot;,290,260,&quot;6 · Equilibrio BG&quot;,&quot;inflation bias&quot;,&quot;accent&quot;],
+ [&quot;s8&quot;,520,260,&quot;8 · Rules vs&quot;,&quot;discretion, Rogoff&quot;,&quot;ocra&quot;],
+ [&quot;s9&quot;,290,370,&quot;9 · Economia aperta&quot;,&quot;Germania vs Italia&quot;,&quot;ardesia&quot;],
+ [&quot;s10&quot;,520,370,&quot;10 · Tying hands&quot;,&quot;cambio fisso, UEM&quot;,&quot;mattone&quot;],
+ [&quot;s11&quot;,750,370,&quot;11 · Conclusioni&quot;,&quot;→ crisi del debito&quot;,&quot;salvia&quot;]
+];
+const mg=$(&quot;#mapnodes&quot;);
+if(mg){let h=&quot;&quot;;nodes.forEach(n=&gt;{const c=n[5]===&quot;accent&quot;?&quot;var(--accent)&quot;:&quot;var(--&quot;+n[5]+&quot;)&quot;;const bg=n[5]===&quot;accent&quot;?&quot;var(--accent-bg)&quot;:&quot;var(--&quot;+n[5]+&quot;-bg)&quot;;
+ h+=`&lt;a href=&quot;#${n[0]}&quot; aria-label=&quot;${n[3]} ${n[4]}&quot;&gt;&lt;rect x=&quot;${n[1]}&quot; y=&quot;${n[2]}&quot; width=&quot;170&quot; height=&quot;58&quot; rx=&quot;10&quot; fill=&quot;${bg}&quot; stroke=&quot;${c}&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;${n[1]+85}&quot; y=&quot;${n[2]+25}&quot; text-anchor=&quot;middle&quot; style=&quot;font-family:var(--serif);font-size:16px;font-weight:600&quot;&gt;${n[3]}&lt;/text&gt;&lt;text x=&quot;${n[1]+85}&quot; y=&quot;${n[2]+44}&quot; text-anchor=&quot;middle&quot; style=&quot;font-size:12px&quot;&gt;${n[4]}&lt;/text&gt;&lt;/a&gt;`;});mg.innerHTML=h;}
+
+/* ---------- tabs ---------- */
+$$(&quot;[data-tabs]&quot;).forEach(box=&gt;{const btns=$$(&quot;[role=tab]&quot;,box);btns.forEach(b=&gt;b.addEventListener(&quot;click&quot;,()=&gt;{btns.forEach(x=&gt;{const on=x===b;x.setAttribute(&quot;aria-selected&quot;,on);const p=document.getElementById(x.getAttribute(&quot;aria-controls&quot;));if(p)p.hidden=!on;});}));});
+
+/* ---------- chart helpers ---------- */
+function frame(W,H,m,umax,pmax){const pw=W-m.l-m.r,ph=H-m.t-m.b;return{W,H,m,pw,ph,umax,pmax,x:u=&gt;m.l+u/umax*pw,y:p=&gt;m.t+ph-p/pmax*ph};}
+function axes(f,xl,yl,id){const x0=f.m.l,y0=f.m.t+f.ph;
+ return `&lt;defs&gt;&lt;clipPath id=&quot;${id}&quot;&gt;&lt;rect x=&quot;${x0}&quot; y=&quot;${f.m.t}&quot; width=&quot;${f.pw}&quot; height=&quot;${f.ph}&quot;/&gt;&lt;/clipPath&gt;&lt;/defs&gt;`+
+ `&lt;g style=&quot;color:var(--ink)&quot;&gt;&lt;line class=&quot;ax&quot; x1=&quot;${x0}&quot; y1=&quot;${y0}&quot; x2=&quot;${x0+f.pw+8}&quot; y2=&quot;${y0}&quot; marker-end=&quot;url(#arr)&quot;/&gt;&lt;line class=&quot;ax&quot; x1=&quot;${x0}&quot; y1=&quot;${y0}&quot; x2=&quot;${x0}&quot; y2=&quot;${f.m.t-8}&quot; marker-end=&quot;url(#arr)&quot;/&gt;&lt;/g&gt;`+
+ `&lt;text class=&quot;lbl&quot; x=&quot;${x0+f.pw}&quot; y=&quot;${y0+30}&quot; text-anchor=&quot;end&quot;&gt;${xl}&lt;/text&gt;&lt;text class=&quot;lbl&quot; x=&quot;${x0-10}&quot; y=&quot;${f.m.t+4}&quot; text-anchor=&quot;end&quot;&gt;${yl}&lt;/text&gt;`;}
+function line(f,u1,p1,u2,p2,cls,clip){return `&lt;line class=&quot;${cls}&quot; clip-path=&quot;url(#${clip})&quot; x1=&quot;${f.x(u1).toFixed(1)}&quot; y1=&quot;${f.y(p1).toFixed(1)}&quot; x2=&quot;${f.x(u2).toFixed(1)}&quot; y2=&quot;${f.y(p2).toFixed(1)}&quot;/&gt;`;}
+function dot(f,u,p,col,lab,dx,dy){return `&lt;circle class=&quot;pt&quot; cx=&quot;${f.x(u).toFixed(1)}&quot; cy=&quot;${f.y(p).toFixed(1)}&quot; r=&quot;6&quot; fill=&quot;${col}&quot;/&gt;`+(lab?`&lt;text class=&quot;lbl big&quot; x=&quot;${(f.x(u)+(dx||8)).toFixed(1)}&quot; y=&quot;${(f.y(p)+(dy||-8)).toFixed(1)}&quot;&gt;${lab}&lt;/text&gt;`:&quot;&quot;);}
+function ell(f,a1,a2,L,cls,clip){ if(L&lt;=1e-9)return &quot;&quot;;
+ if(a2&lt;1e-6){const p=Math.sqrt(L/a1);return `&lt;path class=&quot;${cls}&quot; clip-path=&quot;url(#${clip})&quot; d=&quot;M${f.x(0)},${f.y(p).toFixed(1)}L${f.x(f.umax*1.2)},${f.y(p).toFixed(1)}&quot;/&gt;`;}
+ const au=Math.sqrt(L/a2),ap=Math.sqrt(L/a1);let d=&quot;&quot;;for(let i=0;i&lt;=60;i++){const t=i/60*Math.PI/2;d+=(i?&quot;L&quot;:&quot;M&quot;)+f.x(au*Math.cos(t)).toFixed(1)+&quot;,&quot;+f.y(ap*Math.sin(t)).toFixed(1);}
+ return `&lt;path class=&quot;${cls}&quot; clip-path=&quot;url(#${clip})&quot; d=&quot;${d}&quot;/&gt;`;}
+function bind(ids,fn){ids.forEach(id=&gt;{const el=document.getElementById(id);if(el)el.addEventListener(&quot;input&quot;,fn);});fn();}
+
+/* ---------- 3 · Phillips curve ---------- */
+function drawPC(){const svg=$(&quot;#pc&quot;);if(!svg)return;const pe=+$(&quot;#pc-pe&quot;).value,pi=+$(&quot;#pc-pi&quot;).value,b=1,uN=5;
+ $(&quot;#pc-pe-o&quot;).textContent=fmt(pe);$(&quot;#pc-pi-o&quot;).textContent=fmt(pi);
+ const f=frame(560,380,{l:50,r:20,t:20,b:44},10,12);let h=axes(f,&quot;u (disoccupazione %)&quot;,&quot;π&quot;,&quot;cl-pc&quot;);
+ [0,3,6,9].forEach(e=&gt;{h+=line(f,0,e+b*uN,10,e+b*(uN-10),&quot;pc faint&quot;,&quot;cl-pc&quot;);});
+ h+=line(f,uN,0,uN,12,&quot;lr&quot;,&quot;cl-pc&quot;)+`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(uN)}&quot; y=&quot;${f.y(0)+18}&quot; text-anchor=&quot;middle&quot;&gt;u&lt;tspan baseline-shift=&quot;sub&quot; font-size=&quot;10&quot;&gt;N&lt;/tspan&gt;&lt;/text&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(uN)+6}&quot; y=&quot;${f.y(11.6)}&quot;&gt;PC di lungo periodo&lt;/text&gt;`;
+ h+=line(f,0,pe+b*uN,10,pe+b*(uN-10),&quot;pc&quot;,&quot;cl-pc&quot;);
+ h+=`&lt;line class=&quot;grid-l&quot; stroke-dasharray=&quot;3 3&quot; x1=&quot;${f.x(0)}&quot; y1=&quot;${f.y(pe)}&quot; x2=&quot;${f.x(uN)}&quot; y2=&quot;${f.y(pe)}&quot;/&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)-6}&quot; y=&quot;${f.y(pe)+4}&quot; text-anchor=&quot;end&quot;&gt;π&lt;tspan baseline-shift=&quot;super&quot; font-size=&quot;9&quot;&gt;e&lt;/tspan&gt;&lt;/text&gt;`;
+ let u=uN-(pi-pe)/b;const uc=Math.max(0,Math.min(10,u));
+ h+=dot(f,uN,pe,&quot;var(--muted)&quot;,&quot;&quot;,0,0)+dot(f,uc,Math.max(0,Math.min(12,pi)),&quot;var(--accent)&quot;,&quot;&quot;,0,0);
+ svg.innerHTML=h;
+ const s=pi-pe;let msg;
+ if(Math.abs(s)&lt;1e-9)msg=`Nessuna sorpresa (π = π&lt;sup&gt;e&lt;/sup&gt; = ${fmt(pi)} %): la disoccupazione resta al tasso naturale u = u&lt;sub&gt;N&lt;/sub&gt; = 5 %. Qualunque livello d&#x27;inflazione, se atteso, è compatibile con u&lt;sub&gt;N&lt;/sub&gt;.`;
+ else if(s&gt;0)msg=`Sorpresa positiva di ${fmt(s)} punti: u = 5 − ${fmt(s)} = &lt;b&gt;${fmt(u)} %&lt;/b&gt;, sotto il tasso naturale. È il guadagno che tenta la CB… finché il pubblico non alza π&lt;sup&gt;e&lt;/sup&gt;.`;
+ else msg=`Inflazione inferiore alle attese di ${fmt(-s)} punti: u = &lt;b&gt;${fmt(u)} %&lt;/b&gt;, sopra il tasso naturale. È il costo di una disinflazione non creduta (lo rivedremo nella sezione 10).`;
+ if(u&lt;0||u&gt;10)msg+=&quot; (punto fuori scala)&quot;;
+ $(&quot;#pc-log&quot;).innerHTML=msg;}
+bind([&quot;pc-pe&quot;,&quot;pc-pi&quot;],drawPC);
+
+/* ---------- 4 · revenue ---------- */
+function drawRV(){const d=$(&quot;#rv-d&quot;);if(!d)return;const D=+d.value,s=+$(&quot;#rv-s&quot;).value/100;
+ $(&quot;#rv-d-o&quot;).textContent=D;$(&quot;#rv-s-o&quot;).textContent=fmt(s*100);
+ const loss=D*(1-1/(1+s));$(&quot;#rv-out&quot;).textContent=&quot;≈ &quot;+fmt(loss,1)+&quot; mld&quot;;
+ const W=280,share=loss/D;$(&quot;#rv-bar&quot;).innerHTML=`&lt;rect x=&quot;10&quot; y=&quot;20&quot; width=&quot;${W}&quot; height=&quot;26&quot; rx=&quot;4&quot; fill=&quot;var(--ardesia-bg)&quot; stroke=&quot;var(--ardesia)&quot;/&gt;&lt;rect x=&quot;${10+W*(1-share)}&quot; y=&quot;20&quot; width=&quot;${Math.max(1,W*share)}&quot; height=&quot;26&quot; rx=&quot;4&quot; fill=&quot;var(--mattone)&quot;/&gt;&lt;text x=&quot;10&quot; y=&quot;14&quot; style=&quot;font-size:11px&quot;&gt;valore reale del debito&lt;/text&gt;&lt;text x=&quot;290&quot; y=&quot;62&quot; text-anchor=&quot;end&quot; style=&quot;font-size:11px&quot;&gt;quota erosa: ${fmt(share*100,2)} %&lt;/text&gt;`;}
+bind([&quot;rv-d&quot;,&quot;rv-s&quot;],drawRV);
+
+/* ---------- 5 · indifference curves ---------- */
+function drawIC(){const svg=$(&quot;#ic&quot;);if(!svg)return;const w=+$(&quot;#ic-w&quot;).value,a1=1-w,a2=w;$(&quot;#ic-w-o&quot;).textContent=fmt(w,2);
+ const f=frame(560,360,{l:50,r:20,t:20,b:44},7,7);let h=axes(f,&quot;u&quot;,&quot;π&quot;,&quot;cl-ic&quot;);
+ h+=`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)-6}&quot; y=&quot;${f.y(0)+18}&quot; text-anchor=&quot;end&quot;&gt;π*, u*&lt;/text&gt;`;
+ [0.8,1.8,3.2].forEach((L,i)=&gt;{h+=ell(f,a1,a2,L,&quot;ic&quot;,&quot;cl-ic&quot;);const p=Math.sqrt(L/a1);h+=`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)+8}&quot; y=&quot;${f.y(p)-6}&quot;&gt;I${i+1}&lt;/text&gt;`;});
+ svg.innerHTML=h;
+ $$(&quot;[data-icw]&quot;).forEach(b=&gt;b.setAttribute(&quot;aria-pressed&quot;,Math.abs(+b.dataset.icw-w)&lt;1e-6));
+ const r=a2/a1;$(&quot;#ic-log&quot;).innerHTML=`a&lt;sub&gt;2&lt;/sub&gt;/a&lt;sub&gt;1&lt;/sub&gt; = &lt;b&gt;${fmt(r,2)}&lt;/b&gt;. `+(r&lt;0.7?&quot;Profilo &lt;b&gt;hard-nosed&lt;/b&gt;: curve larghe e basse, l&#x27;inflazione “costa” molto più della disoccupazione.&quot;:r&gt;1.4?&quot;Profilo &lt;b&gt;wet&lt;/b&gt;: curve alte e strette, la disoccupazione “costa” molto più dell&#x27;inflazione.&quot;:&quot;Profilo intermedio: i due obiettivi pesano in modo simile.&quot;);}
+$$(&quot;[data-icw]&quot;).forEach(b=&gt;b.addEventListener(&quot;click&quot;,()=&gt;{$(&quot;#ic-w&quot;).value=b.dataset.icw;drawIC();}));
+bind([&quot;ic-w&quot;],drawIC);
+
+/* ---------- 6 · Barro-Gordon ---------- */
+function drawBG(){const svg=$(&quot;#bg&quot;);if(!svg)return;const w=+$(&quot;#bg-w&quot;).value,b=+$(&quot;#bg-b&quot;).value,g=+$(&quot;#bg-g&quot;).value;
+ $(&quot;#bg-w-o&quot;).textContent=fmt(w,2);$(&quot;#bg-b-o&quot;).textContent=fmt(b,1);$(&quot;#bg-g-o&quot;).textContent=fmt(g,1);
+ const a1=1-w,a2=w,k=a2/(a1*b),piE=k*g,uB=g&gt;0?b*g/(b+k):0,piB=k*uB;
+ const umax=8,pmax=Math.max(6,Math.ceil(piE*1.25));
+ const f=frame(600,430,{l:54,r:24,t:24,b:46},umax,pmax),c=&quot;cl-bg&quot;;let h=axes(f,&quot;u&quot;,&quot;π&quot;,c);
+ h+=`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)-6}&quot; y=&quot;${f.y(0)+18}&quot; text-anchor=&quot;end&quot;&gt;π*, u*&lt;/text&gt;`;
+ h+=line(f,g,0,g,pmax,&quot;lr&quot;,c)+`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(g)}&quot; y=&quot;${f.y(0)+20}&quot; text-anchor=&quot;middle&quot;&gt;u&lt;tspan baseline-shift=&quot;sub&quot; font-size=&quot;10&quot;&gt;N&lt;/tspan&gt;&lt;/text&gt;`;
+ const pcl=(pe,txt)=&gt;{h+=line(f,0,pe+b*g,umax,pe+b*(g-umax),&quot;pc&quot;,c);const du=Math.min(g,1.6),ul=g-du,pl=pe+b*du;if(g&gt;0&amp;&amp;pl&lt;pmax)h+=`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(ul)-4}&quot; y=&quot;${f.y(pl)-8}&quot; text-anchor=&quot;end&quot; style=&quot;fill:var(--ardesia);font-size:12px&quot;&gt;${txt}&lt;/text&gt;`;};
+ pcl(0,&quot;π&lt;tspan baseline-shift=&#x27;super&#x27; font-size=&#x27;9&#x27;&gt;e&lt;/tspan&gt; = π*&quot;);if(piE&gt;0.05)pcl(piE,&quot;π&lt;tspan baseline-shift=&#x27;super&#x27; font-size=&#x27;9&#x27;&gt;e&lt;/tspan&gt; = π&lt;tspan baseline-shift=&#x27;sub&#x27; font-size=&#x27;9&#x27;&gt;E&lt;/tspan&gt;&quot;);
+ h+=line(f,0,0,umax,k*umax,&quot;rc&quot;,c);
+ {const ul=k&gt;0?Math.min(umax*0.8,pmax*0.85/k):umax*0.8;h+=`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(ul)-4}&quot; y=&quot;${f.y(k*ul)-10}&quot; text-anchor=&quot;end&quot; style=&quot;fill:var(--accent)&quot;&gt;reaction curve&lt;/text&gt;`;}
+ const LA=a2*g*g,LB=a1*piB*piB+a2*uB*uB,LE=a1*piE*piE+a2*g*g;
+ h+=ell(f,a1,a2,LA,&quot;ic&quot;,c)+ell(f,a1,a2,LB,&quot;ic b&quot;,c)+ell(f,a1,a2,LE,&quot;ic e&quot;,c);
+ if(piE&gt;0.05){h+=`&lt;line class=&quot;grid-l&quot; stroke-dasharray=&quot;3 3&quot; x1=&quot;${f.x(0)}&quot; y1=&quot;${f.y(piE)}&quot; x2=&quot;${f.x(g)}&quot; y2=&quot;${f.y(piE)}&quot;/&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)-6}&quot; y=&quot;${f.y(piE)+4}&quot; text-anchor=&quot;end&quot;&gt;π&lt;tspan baseline-shift=&quot;sub&quot; font-size=&quot;9&quot;&gt;E&lt;/tspan&gt;&lt;/text&gt;`;
+  h+=`&lt;path d=&quot;M${f.x(g)+30},${f.y(0)} h6 V${f.y(piE)} h-6&quot; fill=&quot;none&quot; stroke=&quot;var(--mattone)&quot; stroke-width=&quot;2&quot;/&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(g)+42}&quot;y=&quot;${(f.y(0)+f.y(piE))/2}&quot; style=&quot;fill:var(--mattone);font-weight:600&quot;&gt;bias&lt;/text&gt;`;}
+ if(g&gt;0){h+=dot(f,g,0,&quot;var(--ocra)&quot;,&quot;A&quot;,8,-8)+dot(f,uB,piB,&quot;var(--salvia)&quot;,&quot;B&quot;,-20,-6)+dot(f,g,piE,&quot;var(--mattone)&quot;,&quot;E&quot;,10,-8);}
+ else h+=dot(f,0,0,&quot;var(--accent)&quot;,&quot;A = B = E&quot;,8,-10);
+ svg.innerHTML=h;
+ const row=(n,u,p,L)=&gt;`&lt;tr&gt;&lt;td&gt;${n}&lt;/td&gt;&lt;td&gt;${fmt(u,2)}&lt;/td&gt;&lt;td&gt;${fmt(p,2)}&lt;/td&gt;&lt;td&gt;${fmt(L,2)}&lt;/td&gt;&lt;/tr&gt;`;
+ $(&quot;#bg-tab&quot;).innerHTML=row(&quot;A · annuncio π*&quot;,g,0,LA)+row(&quot;B · sorpresa&quot;,uB,piB,LB)+row(&quot;E · equilibrio&quot;,g,piE,LE);
+ let m=`Inflation bias = (a&lt;sub&gt;2&lt;/sub&gt;/a&lt;sub&gt;1&lt;/sub&gt;b)(u&lt;sub&gt;N&lt;/sub&gt; − u*) = &lt;b&gt;${fmt(piE,2)}&lt;/b&gt; punti. `;
+ if(g===0)m+=&quot;Con u* = u&lt;sub&gt;N&lt;/sub&gt; (target conservative) la CB non ha nulla da guadagnare dalle sorprese: A, B ed E coincidono.&quot;;
+ else if(w===0)m+=&quot;Con a&lt;sub&gt;2&lt;/sub&gt; = 0 (super conservative) la reaction curve è orizzontale: l&#x27;annuncio π* è credibile, E coincide con A.&quot;;
+ else m+=`Perdite: L&lt;sub&gt;B&lt;/sub&gt; &amp;lt; L&lt;sub&gt;A&lt;/sub&gt; &amp;lt; L&lt;sub&gt;E&lt;/sub&gt; (${fmt(LB,1)} &amp;lt; ${fmt(LA,1)} &amp;lt; ${fmt(LE,1)}). Da A la CB vorrebbe andare in B; il pubblico lo anticipa e si finisce in E, che è peggio di A per tutti.`;
+ $(&quot;#bg-log&quot;).innerHTML=m;}
+$$(&quot;[data-bg]&quot;).forEach(btn=&gt;btn.addEventListener(&quot;click&quot;,()=&gt;{const o=JSON.parse(btn.dataset.bg);if(&quot;w&quot;in o)$(&quot;#bg-w&quot;).value=o.w;if(&quot;b&quot;in o)$(&quot;#bg-b&quot;).value=o.b;if(&quot;g&quot;in o)$(&quot;#bg-g&quot;).value=o.g;drawBG();}));
+bind([&quot;bg-w&quot;,&quot;bg-b&quot;,&quot;bg-g&quot;],drawBG);
+
+/* ---------- 7 · expectations stepper ---------- */
+const AD={mode:&quot;adaptive&quot;,i:0};
+function adSeq(mode){const g=4,b=1,k=1,s=[{u:4,p:0,pe:0,lab:&quot;A&quot;,t:&quot;Periodo 0 · La CB annuncia π* = 0. Se l&#x27;annuncio fosse creduto (π&lt;sup&gt;e&lt;/sup&gt; = 0) l&#x27;economia sarebbe in A: u = u&lt;sub&gt;N&lt;/sub&gt; = 4, π = 0.&quot;}];
+ const opt=pe=&gt;{const u=(pe+b*g)/(b+k);return{u,p:k*u};};
+ if(mode===&quot;rational&quot;){s.push({u:4,p:4,pe:4,lab:&quot;E&quot;,t:&quot;Periodo 1 · Il pubblico razionale capisce che la CB vorrebbe sorprendere e fissa subito π&lt;sup&gt;e&lt;/sup&gt; = 4. Data questa aspettativa, alla CB conviene proprio π = 4: si salta in &lt;b&gt;E&lt;/b&gt;. Nessun guadagno di occupazione, solo inflation bias.&quot;});}
+ else if(mode===&quot;naive&quot;){for(let t=1;t&lt;=4;t++){const o=opt(0);s.push({u:o.u,p:o.p,pe:0,lab:t===1?&quot;B&quot;:&quot;&quot;,t:t===1?&quot;Periodo 1 · Il pubblico naïve crede all&#x27;annuncio (π&lt;sup&gt;e&lt;/sup&gt; = 0). La CB sorprende: va in &lt;b&gt;B&lt;/b&gt; (u = 2, π = 2), con perdita minore che in A.&quot;:`Periodo ${t} · Gli agenti naïve continuano ad aspettarsi π&lt;sup&gt;e&lt;/sup&gt; = 0, nonostante π sia stata 2: l&#x27;economia resta in B. È l&#x27;unico caso in cui la sorpresa dura, ed è poco realistico.`});}}
+ else{let pe=0;const names=[&quot;B&quot;,&quot;C&quot;];for(let t=1;t&lt;=6;t++){const o=opt(pe);s.push({u:o.u,p:o.p,pe,lab:names[t-1]||&quot;&quot;,t:`Periodo ${t} · π&lt;sup&gt;e&lt;/sup&gt; = π&lt;sub&gt;t−1&lt;/sub&gt; = ${fmt(pe,2)}. Data questa PC, la CB sceglie sulla reaction curve: u = ${fmt(o.u,2)}, π = ${fmt(o.p,2)}`+(t===1?&quot; → punto &lt;b&gt;B&lt;/b&gt;.&quot;:t===2?&quot; → punto &lt;b&gt;C&lt;/b&gt;: la PC è salita.&quot;:&quot;. Ci si avvicina a E.&quot;)});pe=o.p;}
+  s.push({u:4,p:4,pe:4,lab:&quot;E&quot;,t:&quot;Al limite · π&lt;sup&gt;e&lt;/sup&gt; → 4: la sorpresa si annulla, u torna a u&lt;sub&gt;N&lt;/sub&gt; e l&#x27;economia converge in &lt;b&gt;E&lt;/b&gt; (4; 4).&quot;});}
+ return s;}
+function drawAD(){const svg=$(&quot;#ad&quot;);if(!svg)return;const s=adSeq(AD.mode);AD.i=Math.max(0,Math.min(AD.i,s.length-1));
+ const f=frame(560,380,{l:50,r:20,t:20,b:44},7,6),c=&quot;cl-ad&quot;;let h=axes(f,&quot;u&quot;,&quot;π&quot;,c);
+ h+=line(f,4,0,4,6,&quot;lr&quot;,c)+`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(4)}&quot; y=&quot;${f.y(0)+20}&quot; text-anchor=&quot;middle&quot;&gt;u&lt;tspan baseline-shift=&quot;sub&quot; font-size=&quot;10&quot;&gt;N&lt;/tspan&gt;&lt;/text&gt;`;
+ h+=line(f,0,0,7,7,&quot;rc&quot;,c);
+ h+=`&lt;circle cx=&quot;${f.x(4)}&quot; cy=&quot;${f.y(4)}&quot; r=&quot;7&quot; fill=&quot;none&quot; stroke=&quot;var(--mattone)&quot; stroke-dasharray=&quot;2 2&quot;/&gt;`;
+ const cur=s[AD.i];for(let j=0;j&lt;=AD.i;j++){if(j&lt;AD.i)h+=line(f,0,s[j].pe+4,7,s[j].pe-3,&quot;pc faint&quot;,c);}
+ h+=line(f,0,cur.pe+4,7,cur.pe-3,&quot;pc&quot;,c);
+ let pts=&quot;&quot;;for(let j=0;j&lt;=AD.i;j++)pts+=f.x(s[j].u).toFixed(1)+&quot;,&quot;+f.y(s[j].p).toFixed(1)+&quot; &quot;;
+ h+=`&lt;polyline points=&quot;${pts}&quot; fill=&quot;none&quot; stroke=&quot;var(--muted)&quot; stroke-width=&quot;1.2&quot; stroke-dasharray=&quot;2 3&quot;/&gt;`;
+ for(let j=0;j&lt;=AD.i;j++){const last=j===AD.i;h+=`&lt;circle class=&quot;pt&quot; cx=&quot;${f.x(s[j].u).toFixed(1)}&quot; cy=&quot;${f.y(s[j].p).toFixed(1)}&quot; r=&quot;${last?7:4.5}&quot; fill=&quot;${last?&quot;var(--accent)&quot;:&quot;var(--muted)&quot;}&quot;/&gt;`;if(s[j].lab)h+=`&lt;text class=&quot;lbl big&quot; x=&quot;${f.x(s[j].u)+(s[j].lab===&quot;B&quot;||s[j].lab===&quot;C&quot;?-20:9)}&quot; y=&quot;${f.y(s[j].p)-8}&quot;&gt;${s[j].lab}&lt;/text&gt;`;}
+ svg.innerHTML=h;$(&quot;#ad-log&quot;).innerHTML=cur.t+`&lt;br&gt;&lt;span class=&quot;muted&quot;&gt;Passo ${AD.i} di ${s.length-1}&lt;/span&gt;`;
+ $$(&quot;#ad-modes [data-mode]&quot;).forEach(b=&gt;b.setAttribute(&quot;aria-selected&quot;,b.dataset.mode===AD.mode));
+ $(&quot;#ad-prev&quot;).disabled=AD.i===0;$(&quot;#ad-next&quot;).disabled=AD.i===s.length-1;}
+$$(&quot;#ad-modes [data-mode]&quot;).forEach(b=&gt;b.addEventListener(&quot;click&quot;,()=&gt;{AD.mode=b.dataset.mode;AD.i=0;drawAD();}));
+if($(&quot;#ad&quot;)){$(&quot;#ad-next&quot;).addEventListener(&quot;click&quot;,()=&gt;{AD.i++;drawAD();});$(&quot;#ad-prev&quot;).addEventListener(&quot;click&quot;,()=&gt;{AD.i--;drawAD();});$(&quot;#ad-reset&quot;).addEventListener(&quot;click&quot;,()=&gt;{AD.i=0;drawAD();});drawAD();}
+
+/* ---------- 9 · open economy (static) ---------- */
+(function(){const svg=$(&quot;#open&quot;);if(!svg)return;let h=&quot;&quot;;const g=4,b=1;
+ const panel=(ox,k,name,col,id)=&gt;{const f=frame(300,340,{l:ox+44,r:300-ox&lt;0?0:10,t:40,b:40},6,11);
+  const f2={...f,x:u=&gt;ox+44+u/6*246,pw:246};let s=axes(f2,&quot;u&quot;,&quot;π&quot;,id);
+  s+=`&lt;text x=&quot;${ox+150}&quot; y=&quot;20&quot; text-anchor=&quot;middle&quot; style=&quot;font-family:var(--serif);font-size:17px;font-weight:600&quot;&gt;${name}&lt;/text&gt;`;
+  const pE=k*g;s+=line(f2,g,0,g,11,&quot;lr&quot;,id)+line(f2,0,0,6,6*k,&quot;rc&quot;,id).replace(&#x27;class=&quot;rc&quot;&#x27;,`class=&quot;rc&quot; style=&quot;stroke:var(--ocra)&quot;`);
+  s+=line(f2,0,pE+b*g,6,pE+b*(g-6),&quot;pc&quot;,id)+ell(f2,1,k*b,pE*pE+k*b*g*g,&quot;ic e&quot;,id);
+  s+=dot(f2,g,pE,col,&quot;E&quot;,9,-8);return{s,f:f2,pE};};
+ const G=panel(0,1/3,&quot;Germania · hard-nosed&quot;,&quot;var(--ardesia)&quot;,&quot;cl-o1&quot;),I=panel(340,7/3,&quot;Italia · wet&quot;,&quot;var(--mattone)&quot;,&quot;cl-o2&quot;);
+ h=G.s+I.s;const yG=G.f.y(G.pE),yI=I.f.y(I.pE);
+ h+=`&lt;line x1=&quot;${G.f.x(0)}&quot; y1=&quot;${yG}&quot; x2=&quot;${I.f.x(4)}&quot; y2=&quot;${yG}&quot; stroke=&quot;var(--ardesia)&quot; stroke-dasharray=&quot;4 4&quot;/&gt;&lt;line x1=&quot;${I.f.x(0)}&quot; y1=&quot;${yI}&quot; x2=&quot;${I.f.x(4)}&quot; y2=&quot;${yI}&quot; stroke=&quot;var(--mattone)&quot; stroke-dasharray=&quot;4 4&quot;/&gt;`;
+ h+=`&lt;path d=&quot;M${I.f.x(0)-14},${yG} h-6 V${yI} h6&quot; fill=&quot;none&quot; stroke=&quot;var(--accent)&quot; stroke-width=&quot;2.4&quot;/&gt;&lt;text x=&quot;${I.f.x(0)-26}&quot; y=&quot;${(yG+yI)/2-6}&quot; text-anchor=&quot;end&quot; style=&quot;font-size:12px;fill:var(--accent);font-weight:600&quot;&gt;inflation&lt;/text&gt;&lt;text x=&quot;${I.f.x(0)-26}&quot; y=&quot;${(yG+yI)/2+10}&quot; text-anchor=&quot;end&quot; style=&quot;font-size:12px;fill:var(--accent);font-weight:600&quot;&gt;differential&lt;/text&gt;`;
+ svg.innerHTML=h;})();
+/* note: the ellipse above uses a1=1, a2=k·b so that the reaction-curve slope a2/(a1 b) equals k */
+
+/* ---------- 9 · devaluation calculator ---------- */
+function drawDV(){const el=$(&quot;#dv&quot;);if(!el)return;const pi=+$(&quot;#dv-i&quot;).value/100,pg=+$(&quot;#dv-g&quot;).value/100,n=+$(&quot;#dv-n&quot;).value;
+ $(&quot;#dv-i-o&quot;).textContent=fmt(pi*100);$(&quot;#dv-g-o&quot;).textContent=fmt(pg*100);$(&quot;#dv-n-o&quot;).textContent=n;
+ const annual=(1+pi)/(1+pg)-1,cum=Math.pow((1+pi)/(1+pg),n)-1;const PI=Math.pow(1+pi,n)*100,PG=Math.pow(1+pg,n)*100;
+ const ymax=Math.max(PI,PG)*1.08;const f=frame(560,230,{l:50,r:90,t:16,b:30},n,ymax);
+ let h=`&lt;line class=&quot;ax&quot; x1=&quot;${f.x(0)}&quot; y1=&quot;${f.y(0)}&quot; x2=&quot;${f.x(n)}&quot; y2=&quot;${f.y(0)}&quot;/&gt;&lt;line class=&quot;ax&quot; x1=&quot;${f.x(0)}&quot; y1=&quot;${f.y(0)}&quot; x2=&quot;${f.x(0)}&quot; y2=&quot;${f.y(ymax)}&quot;/&gt;`;
+ let a=&quot;&quot;,bb=&quot;&quot;;for(let t=0;t&lt;=n;t++){a+=f.x(t).toFixed(1)+&quot;,&quot;+f.y(100*Math.pow(1+pi,t)).toFixed(1)+&quot; &quot;;bb+=f.x(t).toFixed(1)+&quot;,&quot;+f.y(100*Math.pow(1+pg,t)).toFixed(1)+&quot; &quot;;}
+ h+=`&lt;line class=&quot;grid-l&quot; x1=&quot;${f.x(0)}&quot; y1=&quot;${f.y(100)}&quot; x2=&quot;${f.x(n)}&quot; y2=&quot;${f.y(100)}&quot; stroke-dasharray=&quot;3 3&quot;/&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)-6}&quot; y=&quot;${f.y(100)+4}&quot; text-anchor=&quot;end&quot;&gt;100&lt;/text&gt;`;
+ h+=`&lt;polyline points=&quot;${a}&quot; fill=&quot;none&quot; stroke=&quot;var(--mattone)&quot; stroke-width=&quot;2.4&quot;/&gt;&lt;polyline points=&quot;${bb}&quot; fill=&quot;none&quot; stroke=&quot;var(--ardesia)&quot; stroke-width=&quot;2.4&quot;/&gt;`;
+ h+=`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(n)+6}&quot; y=&quot;${f.y(PI)+4}&quot; style=&quot;fill:var(--mattone)&quot;&gt;Italia ${fmt(PI,0)}&lt;/text&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(n)+6}&quot; y=&quot;${f.y(PG)+4}&quot; style=&quot;fill:var(--ardesia)&quot;&gt;Germ. ${fmt(PG,0)}&lt;/text&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(n)}&quot; y=&quot;${f.y(0)+20}&quot; text-anchor=&quot;end&quot;&gt;anni&lt;/text&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)+6}&quot; y=&quot;${f.y(ymax)+10}&quot;&gt;livello dei prezzi&lt;/text&gt;`;
+ el.innerHTML=h;
+ $(&quot;#dv-log&quot;).innerHTML=annual&gt;0?`Per mantenere costante il cambio reale la lira deve svalutare di circa &lt;b&gt;${fmt(annual*100,1)} % l&#x27;anno&lt;/b&gt;; dopo ${n} anni il deprezzamento cumulato del marco in lire è di &lt;b&gt;${fmt(cum*100,0)} %&lt;/b&gt;. Senza svalutare, l&#x27;Italia perderebbe competitività di prezzo nella stessa misura.`:annual&lt;0?`Qui è l&#x27;Italia ad avere meno inflazione: la lira potrebbe &lt;b&gt;apprezzarsi&lt;/b&gt; di circa ${fmt(-annual*100,1)} % l&#x27;anno senza perdere competitività.`:&quot;Inflazioni uguali: nessuna svalutazione necessaria, il cambio fisso è sostenibile.&quot;;}
+bind([&quot;dv-i&quot;,&quot;dv-g&quot;,&quot;dv-n&quot;],drawDV);
+
+/* ---------- 10 · disinflation E -&gt; F ---------- */
+const DIS={i:0,s:[
+ {pe:4,pi:4,t:&quot;Partenza: l&#x27;Italia è in &lt;b&gt;E&lt;/b&gt; (u = u&lt;sub&gt;N&lt;/sub&gt; = 4, π = 4). La Germania ha π = 1: l&#x27;obiettivo è &lt;b&gt;F&lt;/b&gt; (4; 1). Nota G: con π&lt;sup&gt;e&lt;/sup&gt; = 1 la CB italiana ‘wet’ preferirebbe G, per questo il semplice annuncio di F non è credibile.&quot;},
+ {pe:4,pi:2.5,t:&quot;Anno 1 · La politica diventa restrittiva (aggancio al marco, poi percorso verso l&#x27;UEM), ma il pubblico si aspetta ancora π&lt;sup&gt;e&lt;/sup&gt; = 4. L&#x27;economia scende &lt;b&gt;lungo la PC di breve&lt;/b&gt;: π = 2,5 e u sale a &lt;b&gt;5,5&lt;/b&gt;.&quot;},
+ {pe:2.5,pi:1.5,t:&quot;Anno 2 · Le aspettative iniziano a calare (π&lt;sup&gt;e&lt;/sup&gt; = 2,5): la PC si sposta in basso. π = 1,5, u = &lt;b&gt;5&lt;/b&gt;: ancora sopra il tasso naturale.&quot;},
+ {pe:1.8,pi:1.2,t:&quot;Anno 3 · π&lt;sup&gt;e&lt;/sup&gt; = 1,8; π = 1,2; u = &lt;b&gt;4,6&lt;/b&gt;. La credibilità si costruisce lentamente: le politiche adottate segnalano che le preferenze stanno cambiando.&quot;},
+ {pe:1.3,pi:1.05,t:&quot;Anno 4 · π&lt;sup&gt;e&lt;/sup&gt; = 1,3; π ≈ 1,05; u ≈ &lt;b&gt;4,25&lt;/b&gt;.&quot;},
+ {pe:1,pi:1,t:&quot;Arrivo in &lt;b&gt;F&lt;/b&gt;: π = π&lt;sup&gt;e&lt;/sup&gt; = 1 (inflazione tedesca), u = u&lt;sub&gt;N&lt;/sub&gt;. Il percorso non è stato né indolore né rapido: nel frattempo la disoccupazione è salita, diventando un serio problema in Europa (slide 28).&quot;}]};
+function drawDIS(){const svg=$(&quot;#dis&quot;);if(!svg)return;const g=4,b=1;const f=frame(560,380,{l:50,r:20,t:20,b:44},8,6),c=&quot;cl-dis&quot;;let h=axes(f,&quot;u (Italia)&quot;,&quot;π (Italia)&quot;,c);
+ h+=line(f,g,0,g,6,&quot;lr&quot;,c)+`&lt;text class=&quot;lbl&quot; x=&quot;${f.x(g)}&quot; y=&quot;${f.y(0)+20}&quot; text-anchor=&quot;middle&quot;&gt;u&lt;tspan baseline-shift=&quot;sub&quot; font-size=&quot;10&quot;&gt;N&lt;/tspan&gt;&lt;/text&gt;`;
+ h+=line(f,0,0,8,8,&quot;rc&quot;,c)+ell(f,1,1,32,&quot;ic e&quot;,c)+ell(f,1,1,12.5,&quot;ic b&quot;,c);
+ h+=`&lt;line class=&quot;grid-l&quot; stroke-dasharray=&quot;3 3&quot; x1=&quot;${f.x(0)}&quot; y1=&quot;${f.y(1)}&quot; x2=&quot;${f.x(g)}&quot; y2=&quot;${f.y(1)}&quot;/&gt;&lt;text class=&quot;lbl&quot; x=&quot;${f.x(0)-6}&quot; y=&quot;${f.y(1)+4}&quot; text-anchor=&quot;end&quot;&gt;π&lt;tspan baseline-shift=&quot;sub&quot; font-size=&quot;9&quot;&gt;G&lt;/tspan&gt;&lt;/text&gt;`;
+ h+=`&lt;circle cx=&quot;${f.x(2.5)}&quot; cy=&quot;${f.y(2.5)}&quot; r=&quot;5&quot; fill=&quot;var(--paper)&quot; stroke=&quot;var(--salvia)&quot; stroke-width=&quot;2&quot;/&gt;&lt;text class=&quot;lbl big&quot; x=&quot;${f.x(2.5)-20}&quot; y=&quot;${f.y(2.5)-6}&quot;&gt;G&lt;/text&gt;`;
+ h+=dot(f,g,0,&quot;var(--muted)&quot;,&quot;A&quot;,8,-6)+`&lt;circle cx=&quot;${f.x(g)}&quot; cy=&quot;${f.y(1)}&quot; r=&quot;6&quot; fill=&quot;var(--paper)&quot; stroke=&quot;var(--ardesia)&quot; stroke-width=&quot;2&quot;/&gt;&lt;text class=&quot;lbl big&quot; x=&quot;${f.x(g)+9}&quot; y=&quot;${f.y(1)+16}&quot;&gt;F&lt;/text&gt;`;
+ const s=DIS.s;let pts=&quot;&quot;;
+ for(let j=0;j&lt;=DIS.i;j++){const st=s[j];const col=j===DIS.i?&quot;var(--mattone)&quot;:&quot;var(--mattone)&quot;;h+=`&lt;line clip-path=&quot;url(#${c})&quot; x1=&quot;${f.x(0)}&quot; y1=&quot;${f.y(st.pe+b*g)}&quot; x2=&quot;${f.x(8)}&quot; y2=&quot;${f.y(st.pe+b*(g-8))}&quot; stroke=&quot;${col}&quot; stroke-width=&quot;${j===DIS.i?2.2:1}&quot; ${j===DIS.i?&quot;&quot;:&#x27;stroke-dasharray=&quot;5 4&quot; opacity=&quot;.6&quot;&#x27;}/&gt;`;pts+=f.x(g+(st.pe-st.pi)/b).toFixed(1)+&quot;,&quot;+f.y(st.pi).toFixed(1)+&quot; &quot;;}
+ h+=`&lt;polyline points=&quot;${pts}&quot; fill=&quot;none&quot; stroke=&quot;var(--accent)&quot; stroke-width=&quot;1.6&quot; marker-end=&quot;url(#arr)&quot; style=&quot;color:var(--accent)&quot;/&gt;`;
+ const cur=s[DIS.i],u=g+(cur.pe-cur.pi)/b;h+=dot(f,4,4,&quot;var(--mattone)&quot;,&quot;E&quot;,9,-8);if(DIS.i&gt;0)h+=dot(f,u,cur.pi,&quot;var(--accent)&quot;,&quot;&quot;,0,0);
+ svg.innerHTML=h;$(&quot;#dis-log&quot;).innerHTML=cur.t+`&lt;br&gt;&lt;span class=&quot;muted&quot;&gt;Passo ${DIS.i} di ${s.length-1} · u = ${fmt(u,2)} · π = ${fmt(cur.pi,2)} · π&lt;sup&gt;e&lt;/sup&gt; = ${fmt(cur.pe,2)}&lt;/span&gt;`;
+ $(&quot;#dis-prev&quot;).disabled=DIS.i===0;$(&quot;#dis-next&quot;).disabled=DIS.i===s.length-1;}
+if($(&quot;#dis&quot;)){$(&quot;#dis-next&quot;).addEventListener(&quot;click&quot;,()=&gt;{DIS.i=Math.min(DIS.i+1,DIS.s.length-1);drawDIS();});$(&quot;#dis-prev&quot;).addEventListener(&quot;click&quot;,()=&gt;{DIS.i=Math.max(DIS.i-1,0);drawDIS();});$(&quot;#dis-reset&quot;).addEventListener(&quot;click&quot;,()=&gt;{DIS.i=0;drawDIS();});drawDIS();}
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></body></html>
