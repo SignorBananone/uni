@@ -1,0 +1,998 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Riassunto · 12_EEP_ECB and strategy_26-27.pdf</title><link rel="icon" href="data:,">
+<style>html,body{margin:0;height:100%}body{display:flex;flex-direction:column}iframe{flex:1;border:0;width:100%}</style>
+</head><body><nav style="font:14px/1.4 system-ui,sans-serif;padding:6px 12px;text-align:right"><a href="../../../../riassunti/EUROPEAN%20ECONOMIC%20POLICY%20-%20149006-ENG%20-%202026-27/Slides/12-EEP/12_EEP_ECB%20and%20strategy_26-27.en.html" style="color:inherit;margin-right:.8em;">English</a><a href="../../../../riassunti/EUROPEAN%20ECONOMIC%20POLICY%20-%20149006-ENG%20-%202026-27/Slides/12-EEP/12_EEP_ECB%20and%20strategy_26-27.html" style="color:inherit;margin-right:.8em;font-weight:700">Italiano</a></nav><iframe sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" title="Riassunto · 12_EEP_ECB and strategy_26-27.pdf"
+srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;it&quot;&gt;
+&lt;head&gt;&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; font-src &#x27;self&#x27;; img-src data:; form-action &#x27;none&#x27;; base-uri &#x27;none&#x27;&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;La BCE: obiettivi, funzionamento e strategia — canvas di studio&lt;/title&gt;
+&lt;style&gt;
+@font-face{font-family:&quot;Newsreader&quot;;src:url(&quot;../../../../static/fonts/newsreader-latin-wght-normal.woff2&quot;) format(&quot;woff2&quot;);font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:&quot;IBM Plex Sans&quot;;src:url(&quot;../../../../static/fonts/ibm-plex-sans-latin-wght-normal.woff2&quot;) format(&quot;woff2&quot;);font-weight:100 700;font-style:normal;font-display:swap}
+:root{
+ --paper:oklch(97% 0.012 80);--ink:oklch(21% 0.014 60);--muted:oklch(45% 0.014 60);--rule:oklch(86% 0.014 75);
+ --card:oklch(99% 0.006 80);--accent:oklch(50% 0.15 35);--accent-w:oklch(94% 0.03 35);
+ --slate:oklch(45% 0.08 250);--slate-w:oklch(94.5% 0.02 250);
+ --brick:oklch(47% 0.13 25);--brick-w:oklch(94.5% 0.025 25);
+ --ochre:oklch(52% 0.11 85);--ochre-w:oklch(95% 0.035 85);
+ --sage:oklch(46% 0.08 150);--sage-w:oklch(94.5% 0.025 150);
+ --ok:oklch(48% 0.11 150);--no:oklch(50% 0.16 25);
+ --serif:&quot;Newsreader&quot;,Georgia,&quot;Times New Roman&quot;,serif;--sans:&quot;IBM Plex Sans&quot;,system-ui,&quot;Segoe UI&quot;,Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+ --paper:oklch(19% 0.012 65);--ink:oklch(93% 0.012 80);--muted:oklch(72% 0.012 75);--rule:oklch(34% 0.014 70);
+ --card:oklch(23% 0.012 65);--accent:oklch(72% 0.13 35);--accent-w:oklch(28% 0.04 35);
+ --slate:oklch(74% 0.07 250);--slate-w:oklch(26% 0.03 250);
+ --brick:oklch(72% 0.11 25);--brick-w:oklch(26% 0.035 25);
+ --ochre:oklch(80% 0.1 85);--ochre-w:oklch(27% 0.035 85);
+ --sage:oklch(76% 0.08 150);--sage-w:oklch(26% 0.03 150);
+ --ok:oklch(75% 0.11 150);--no:oklch(72% 0.14 25);
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.02rem/1.62 var(--sans);-webkit-text-size-adjust:100%}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.15rem}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,6vw,4rem);font-weight:300;margin:.2em 0 .25em}
+h2{font-size:clamp(1.7rem,4vw,2.35rem);margin:2.4rem 0 .6rem}
+h3{font-size:1.35rem;margin:1.8rem 0 .5rem}
+h4{font-size:1.08rem;margin:1.1rem 0 .3rem;font-weight:600}
+p{margin:.55em 0}
+a{color:var(--accent)}
+em.t{font-style:italic;font-family:var(--serif);font-size:1.06em}
+.t-en{font-weight:600}
+.kicker{font:600 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lede{font-family:var(--serif);font-size:1.25rem;line-height:1.5;color:var(--muted);max-width:44rem}
+header.hero{padding:3.2rem 0 1.4rem;border-bottom:1px solid var(--rule)}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;color:var(--muted);font-size:.9rem;margin-top:1rem}
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in oklch,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+nav.toc .wrap{display:flex;gap:.35rem;overflow-x:auto;padding:.5rem 1.15rem;scrollbar-width:thin}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:.82rem;padding:.25rem .65rem;border-radius:99px;border:1px solid var(--rule);background:var(--card)}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+.part{padding:1rem 0 2rem;border-bottom:1px solid var(--rule)}
+.part-head{margin:2.2rem 0 .4rem;padding:1.1rem 1.2rem;border-radius:14px;background:var(--w);border-left:6px solid var(--c)}
+.part-head .kicker{color:var(--c)}
+.part-head h2{margin:.35rem 0 .2rem}
+.p1{--c:var(--slate);--w:var(--slate-w)}.p2{--c:var(--brick);--w:var(--brick-w)}.p3{--c:var(--ochre);--w:var(--ochre-w)}.p4{--c:var(--sage);--w:var(--sage-w)}
+section.topic{scroll-margin-top:3.4rem}
+section.topic&gt;h2{display:flex;gap:.6rem;align-items:baseline}
+section.topic&gt;h2 .n{font:600 .9rem var(--sans);color:var(--c);border:1.5px solid var(--c);border-radius:99px;padding:.05rem .5rem;flex:0 0 auto}
+.sl{font:500 .72rem var(--sans);color:var(--muted);border:1px solid var(--rule);border-radius:4px;padding:0 .3rem;white-space:nowrap;vertical-align:.1em}
+.ext{font:600 .68rem var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--paper);background:var(--muted);border-radius:4px;padding:.05rem .35rem;white-space:nowrap;vertical-align:.12em}
+.extbox{border:1px dashed var(--muted);border-radius:10px;padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.extbox&gt;.ext{margin-right:.4rem}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:1rem 1.1rem;margin:1rem 0}
+.def{border-left:4px solid var(--c,var(--accent));background:var(--w,var(--accent-w));padding:.7rem 1rem;border-radius:0 10px 10px 0;margin:1rem 0}
+.def b:first-child{font-family:var(--serif);font-size:1.08em}
+.key{background:var(--accent-w);border-radius:10px;padding:.8rem 1rem;margin:1rem 0}
+.key::before{content:&quot;Il punto chiave&quot;;display:block;font:600 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.2rem}
+.formula{font-family:var(--serif);font-size:1.3rem;text-align:center;padding:.8rem;margin:1rem 0;background:var(--card);border:1px solid var(--rule);border-radius:10px;overflow-x:auto}
+.formula small{display:block;font:400 .85rem var(--sans);color:var(--muted);margin-top:.3rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.9rem}
+.grid2&gt;.card,.grid3&gt;.card{margin:0}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.8rem 0}
+th,td{border-bottom:1px solid var(--rule);padding:.4rem .5rem;text-align:left;vertical-align:top}
+th{font-weight:600;background:var(--w,var(--accent-w))}
+.tablewrap{overflow-x:auto}
+details{border:1px solid var(--rule);border-radius:10px;background:var(--card);margin:.6rem 0}
+details&gt;summary{cursor:pointer;padding:.65rem .9rem;font-weight:600;list-style:none;display:flex;gap:.5rem;align-items:center}
+details&gt;summary::-webkit-details-marker{display:none}
+details&gt;summary::before{content:&quot;+&quot;;font:600 1.1rem var(--sans);color:var(--c,var(--accent));width:1rem}
+details[open]&gt;summary::before{content:&quot;–&quot;}
+details&gt;.in{padding:0 1rem .8rem 2.4rem}
+.tabs{margin:1rem 0}
+.tablist{display:flex;flex-wrap:wrap;gap:.35rem;border-bottom:1px solid var(--rule)}
+.tablist button{font:500 .9rem var(--sans);background:none;color:var(--muted);border:1px solid transparent;border-bottom:none;border-radius:8px 8px 0 0;padding:.45rem .8rem;cursor:pointer;margin-bottom:-1px}
+.tablist button[aria-selected=true]{color:var(--ink);background:var(--card);border-color:var(--rule);box-shadow:inset 0 3px 0 var(--c,var(--accent))}
+.tabpanel{background:var(--card);border:1px solid var(--rule);border-top:none;border-radius:0 0 10px 10px;padding:.9rem 1.1rem}
+.steps{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:1rem 1.1rem;margin:1rem 0}
+.steps .bar{display:flex;align-items:center;gap:.6rem;margin-top:.8rem}
+.steps .step-count{font-size:.85rem;color:var(--muted);margin-right:auto}
+button.btn{font:500 .88rem var(--sans);background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:99px;padding:.35rem .9rem;cursor:pointer}
+button.btn:hover:not(:disabled){border-color:var(--c,var(--accent));color:var(--c,var(--accent))}
+button.btn:disabled{opacity:.4;cursor:default}
+button.btn.on{background:var(--c,var(--accent));color:var(--paper);border-color:transparent}
+.step h4{margin-top:0}
+figure{margin:1.2rem 0}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:.85rem;color:var(--muted);margin-top:.35rem}
+.fig{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:.8rem}
+svg text{font-family:var(--sans);fill:var(--ink)}
+svg .mut{fill:var(--muted)}
+.ctrl{display:grid;grid-template-columns:auto 1fr auto;gap:.3rem .8rem;align-items:center;font-size:.9rem;margin:.7rem 0}
+.ctrl input[type=range]{width:100%;accent-color:var(--c,var(--accent))}
+.ctrl output{font-variant-numeric:tabular-nums;font-weight:600;min-width:3.5rem;text-align:right}
+.readout{display:flex;flex-wrap:wrap;gap:.6rem;margin:.6rem 0}
+.readout div{background:var(--w,var(--accent-w));border-radius:8px;padding:.35rem .7rem;font-size:.9rem}
+.readout b{font-variant-numeric:tabular-nums}
+.timeline{list-style:none;padding:0;margin:1rem 0;border-left:2px solid var(--c);}
+.timeline li{position:relative;padding:.1rem 0 .9rem 1.2rem}
+.timeline li::before{content:&quot;&quot;;position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--c)}
+.timeline .y{font:600 1.05rem var(--serif);color:var(--c)}
+.quiz{margin:2rem 0 1rem;padding:1.1rem 1.2rem;border-radius:14px;background:var(--w);border:1px solid var(--rule)}
+.quiz&gt;h3{margin-top:0}
+.q{padding:.8rem 0;border-top:1px solid var(--rule)}
+.q:first-of-type{border-top:none}
+.q p.qq{font-weight:600}
+.opts{display:grid;gap:.4rem}
+button.opt{text-align:left;font:400 .95rem/1.4 var(--sans);background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:.5rem .75rem;cursor:pointer}
+button.opt:hover:not(:disabled){border-color:var(--c)}
+button.opt:disabled{cursor:default}
+button.opt.ok{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+button.opt.ok::after{content:&quot;  ✓ giusta&quot;;color:var(--ok);font-weight:600}
+button.opt.no{border-color:var(--no);box-shadow:inset 4px 0 0 var(--no)}
+button.opt.no::after{content:&quot;  ✗&quot;;color:var(--no);font-weight:600}
+.expl{margin-top:.5rem;font-size:.93rem;padding:.5rem .75rem;border-radius:8px;background:var(--card)}
+.map a{cursor:pointer}
+.map a rect{transition:transform .15s}
+.map a:hover rect,.map a:focus rect{stroke-width:3}
+.map a:focus{outline:none}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.85rem;color:var(--muted)}
+.legend span::before{content:&quot;&quot;;display:inline-block;width:.8rem;height:.8rem;border-radius:3px;background:var(--c);margin-right:.35rem;vertical-align:-.1rem}
+.src{list-style:none;padding:0}
+.src li{border-top:1px solid var(--rule);padding:.9rem 0}
+.src li h4{margin:.1rem 0 .25rem}
+.src .bib{font-size:.88rem;color:var(--muted)}
+.note{font-size:.88rem;color:var(--muted)}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:560px){body{font-size:.98rem}.part-head{padding:.9rem}.formula{font-size:1.1rem}details&gt;.in{padding-left:1rem}.ctrl{grid-template-columns:1fr auto}.ctrl label{grid-column:1/3}}
+@media print{nav.toc{display:none}details&gt;.in{display:block}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header class=&quot;hero&quot;&gt;
+ &lt;div class=&quot;wrap&quot;&gt;
+  &lt;div class=&quot;kicker&quot;&gt;European Economic Policy 2026-27 · Lezione 12&lt;/div&gt;
+  &lt;h1&gt;La Banca centrale europea: obiettivi, funzionamento e &lt;em&gt;strategy&lt;/em&gt;&lt;/h1&gt;
+  &lt;p class=&quot;lede&quot;&gt;Chi decide la politica monetaria dell&#x27;euro, perché è stata resa così indipendente, a chi risponde, quanto è &lt;em&gt;conservative&lt;/em&gt; rispetto alla Fed e come traduce il mandato di stabilità dei prezzi in una strategia concreta.&lt;/p&gt;
+  &lt;div class=&quot;meta&quot;&gt;&lt;span&gt;Fonte: &lt;i&gt;12_EEP_ECB and strategy_26-27.pdf&lt;/i&gt; (72 slide)&lt;/span&gt;&lt;span&gt;Etichette &lt;span class=&quot;sl&quot;&gt;slide n&lt;/span&gt; = numero di pagina del PDF&lt;/span&gt;&lt;span&gt;&lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt; = informazione presa dal web, con link&lt;/span&gt;&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;nav class=&quot;toc&quot; aria-label=&quot;Indice&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+ &lt;a href=&quot;#mappa&quot;&gt;Mappa&lt;/a&gt;&lt;a href=&quot;#s1&quot;&gt;1 Istituzione&lt;/a&gt;&lt;a href=&quot;#s2&quot;&gt;2 Mandato&lt;/a&gt;&lt;a href=&quot;#s3&quot;&gt;3 Barro-Gordon&lt;/a&gt;&lt;a href=&quot;#s4&quot;&gt;4 Evidenza&lt;/a&gt;&lt;a href=&quot;#s5&quot;&gt;5 Accountability&lt;/a&gt;&lt;a href=&quot;#s6&quot;&gt;6 Conservative?&lt;/a&gt;&lt;a href=&quot;#s7&quot;&gt;7 Nuovi compiti&lt;/a&gt;&lt;a href=&quot;#s8&quot;&gt;8 Voto&lt;/a&gt;&lt;a href=&quot;#s9&quot;&gt;9 Taylor rule&lt;/a&gt;&lt;a href=&quot;#s10&quot;&gt;10 Strategia&lt;/a&gt;&lt;a href=&quot;#s11&quot;&gt;11 Strumenti&lt;/a&gt;&lt;a href=&quot;#s12&quot;&gt;12 Shock e clima&lt;/a&gt;&lt;a href=&quot;#fonti&quot;&gt;Per approfondire&lt;/a&gt;
+&lt;/div&gt;&lt;/nav&gt;
+
+&lt;main class=&quot;wrap&quot;&gt;
+
+&lt;section id=&quot;mappa&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;Mappa concettuale&lt;/h2&gt;
+ &lt;p&gt;La lezione segue un filo logico: &lt;b&gt;com&#x27;è fatta&lt;/b&gt; la BCE → &lt;b&gt;che mandato&lt;/b&gt; le dà il Trattato → &lt;b&gt;perché&lt;/b&gt; è indipendente (teoria ed evidenza) → &lt;b&gt;a chi risponde&lt;/b&gt; → &lt;b&gt;come si comporta&lt;/b&gt; davvero → &lt;b&gt;come decide&lt;/b&gt; fra Paesi diversi → &lt;b&gt;con quale strategia&lt;/b&gt;. Clicca un riquadro per andare alla sezione.&lt;/p&gt;
+ &lt;div class=&quot;legend&quot;&gt;&lt;span class=&quot;p1&quot;&gt;Parte I · L&#x27;istituzione&lt;/span&gt;&lt;span class=&quot;p2&quot;&gt;Parte II · Perché indipendente&lt;/span&gt;&lt;span class=&quot;p3&quot;&gt;Parte III · La BCE all&#x27;opera&lt;/span&gt;&lt;span class=&quot;p4&quot;&gt;Parte IV · La strategia&lt;/span&gt;&lt;/div&gt;
+ &lt;figure class=&quot;fig map&quot;&gt;
+ &lt;svg viewBox=&quot;0 0 900 470&quot; role=&quot;img&quot; aria-label=&quot;Mappa concettuale degli argomenti della lezione&quot;&gt;
+  &lt;defs&gt;&lt;marker id=&quot;ar&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;7&quot; markerHeight=&quot;7&quot; orient=&quot;auto-start-reverse&quot;&gt;&lt;path d=&quot;M0,0L10,5L0,10z&quot; fill=&quot;var(--muted)&quot;/&gt;&lt;/marker&gt;&lt;/defs&gt;
+  &lt;g fill=&quot;none&quot; stroke=&quot;var(--muted)&quot; stroke-width=&quot;1.4&quot; marker-end=&quot;url(#ar)&quot;&gt;
+   &lt;path d=&quot;M115 120V168&quot;/&gt;&lt;path d=&quot;M210 200C232 200 225 95 243 92&quot;/&gt;&lt;path d=&quot;M340 120V168&quot;/&gt;&lt;path d=&quot;M340 230V278&quot;/&gt;
+   &lt;path d=&quot;M435 90H468&quot;/&gt;&lt;path d=&quot;M565 120V168&quot;/&gt;&lt;path d=&quot;M565 340V388&quot;/&gt;&lt;path d=&quot;M660 90H693&quot;/&gt;
+   &lt;path d=&quot;M790 120V168&quot;/&gt;&lt;path d=&quot;M790 230V278&quot;/&gt;&lt;path d=&quot;M660 100C680 120 672 195 693 198&quot;/&gt;
+   &lt;path d=&quot;M115 230C115 330 400 300 468 310&quot;/&gt;&lt;path d=&quot;M660 80C700 40 860 40 862 58&quot; stroke-dasharray=&quot;4 4&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;middle&quot;&gt;
+   &lt;text x=&quot;236&quot; y=&quot;150&quot; class=&quot;mut&quot;&gt;perché?&lt;/text&gt;&lt;text x=&quot;378&quot; y=&quot;150&quot; class=&quot;mut&quot;&gt;nei dati?&lt;/text&gt;&lt;text x=&quot;392&quot; y=&quot;260&quot; class=&quot;mut&quot;&gt;chi controlla?&lt;/text&gt;
+   &lt;text x=&quot;452&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;in pratica&lt;/text&gt;&lt;text x=&quot;610&quot; y=&quot;370&quot; class=&quot;mut&quot;&gt;tasso desiderato&lt;/text&gt;&lt;text x=&quot;677&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;regole&lt;/text&gt;
+   &lt;text x=&quot;300&quot; y=&quot;322&quot; class=&quot;mut&quot;&gt;chi vota nel Governing Council&lt;/text&gt;&lt;text x=&quot;712&quot; y=&quot;165&quot; class=&quot;mut&quot;&gt;QE&lt;/text&gt;&lt;text x=&quot;770&quot; y=&quot;40&quot; class=&quot;mut&quot;&gt;la BCE definisce la «price stability»&lt;/text&gt;
+  &lt;/g&gt;
+  &lt;g font-size=&quot;14&quot; text-anchor=&quot;middle&quot;&gt;
+   &lt;text x=&quot;115&quot; y=&quot;30&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--slate)&quot;&gt;I · ISTITUZIONE&lt;/text&gt;
+   &lt;text x=&quot;340&quot; y=&quot;30&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--brick)&quot;&gt;II · PERCHÉ INDIPENDENTE&lt;/text&gt;
+   &lt;text x=&quot;565&quot; y=&quot;30&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--ochre)&quot;&gt;III · ALL&#x27;OPERA&lt;/text&gt;
+   &lt;text x=&quot;790&quot; y=&quot;30&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--sage)&quot;&gt;IV · STRATEGIA&lt;/text&gt;
+  &lt;/g&gt;
+  &lt;g font-size=&quot;14&quot; text-anchor=&quot;middle&quot; stroke-width=&quot;1.5&quot;&gt;
+   &lt;a href=&quot;#s1&quot;&gt;&lt;rect x=&quot;20&quot; y=&quot;60&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--slate-w);stroke:var(--slate)&quot;/&gt;&lt;text x=&quot;115&quot; y=&quot;86&quot; font-weight=&quot;600&quot;&gt;1 · Nascita e organi&lt;/text&gt;&lt;text x=&quot;115&quot; y=&quot;104&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;EMU, Eurosystem, Councils&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s2&quot;&gt;&lt;rect x=&quot;20&quot; y=&quot;170&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--slate-w);stroke:var(--slate)&quot;/&gt;&lt;text x=&quot;115&quot; y=&quot;196&quot; font-weight=&quot;600&quot;&gt;2 · Mandato e Trattato&lt;/text&gt;&lt;text x=&quot;115&quot; y=&quot;214&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;art. 127, 3 indipendenze, Fed&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s3&quot;&gt;&lt;rect x=&quot;245&quot; y=&quot;60&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--brick-w);stroke:var(--brick)&quot;/&gt;&lt;text x=&quot;340&quot; y=&quot;86&quot; font-weight=&quot;600&quot;&gt;3 · Barro-Gordon&lt;/text&gt;&lt;text x=&quot;340&quot; y=&quot;104&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;inflation bias, time inconsistency&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s4&quot;&gt;&lt;rect x=&quot;245&quot; y=&quot;170&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--brick-w);stroke:var(--brick)&quot;/&gt;&lt;text x=&quot;340&quot; y=&quot;196&quot; font-weight=&quot;600&quot;&gt;4 · Evidenza CBI&lt;/text&gt;&lt;text x=&quot;340&quot; y=&quot;214&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;indipendenza e inflazione&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s5&quot;&gt;&lt;rect x=&quot;245&quot; y=&quot;280&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--brick-w);stroke:var(--brick)&quot;/&gt;&lt;text x=&quot;340&quot; y=&quot;306&quot; font-weight=&quot;600&quot;&gt;5 · Accountability&lt;/text&gt;&lt;text x=&quot;340&quot; y=&quot;324&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;delega, controllo, Akbik&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s6&quot;&gt;&lt;rect x=&quot;470&quot; y=&quot;60&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;565&quot; y=&quot;86&quot; font-weight=&quot;600&quot;&gt;6 · BCE conservative?&lt;/text&gt;&lt;text x=&quot;565&quot; y=&quot;104&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;tassi, output gap, QE&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s7&quot;&gt;&lt;rect x=&quot;470&quot; y=&quot;170&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;565&quot; y=&quot;196&quot; font-weight=&quot;600&quot;&gt;7 · Nuovi compiti&lt;/text&gt;&lt;text x=&quot;565&quot; y=&quot;214&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;vigilanza micro e macro&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s8&quot;&gt;&lt;rect x=&quot;470&quot; y=&quot;280&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;565&quot; y=&quot;306&quot; font-weight=&quot;600&quot;&gt;8 · Interessi nazionali&lt;/text&gt;&lt;text x=&quot;565&quot; y=&quot;324&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;rotazione dei voti&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s9&quot;&gt;&lt;rect x=&quot;470&quot; y=&quot;390&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;565&quot; y=&quot;416&quot; font-weight=&quot;600&quot;&gt;9 · Taylor rule&lt;/text&gt;&lt;text x=&quot;565&quot; y=&quot;434&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;tassi desiderati, median voter&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s10&quot;&gt;&lt;rect x=&quot;695&quot; y=&quot;60&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--sage-w);stroke:var(--sage)&quot;/&gt;&lt;text x=&quot;790&quot; y=&quot;86&quot; font-weight=&quot;600&quot;&gt;10 · Strategia e obiettivo&lt;/text&gt;&lt;text x=&quot;790&quot; y=&quot;104&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;2% symmetric, HICP&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s11&quot;&gt;&lt;rect x=&quot;695&quot; y=&quot;170&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--sage-w);stroke:var(--sage)&quot;/&gt;&lt;text x=&quot;790&quot; y=&quot;196&quot; font-weight=&quot;600&quot;&gt;11 · Strumenti e ELB&lt;/text&gt;&lt;text x=&quot;790&quot; y=&quot;214&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;tassi, QE, politica fiscale&lt;/text&gt;&lt;/a&gt;
+   &lt;a href=&quot;#s12&quot;&gt;&lt;rect x=&quot;695&quot; y=&quot;280&quot; width=&quot;190&quot; height=&quot;60&quot; rx=&quot;10&quot; style=&quot;fill:var(--sage-w);stroke:var(--sage)&quot;/&gt;&lt;text x=&quot;790&quot; y=&quot;306&quot; font-weight=&quot;600&quot;&gt;12 · Shock e clima&lt;/text&gt;&lt;text x=&quot;790&quot; y=&quot;324&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;domanda vs offerta&lt;/text&gt;&lt;/a&gt;
+  &lt;/g&gt;
+ &lt;/svg&gt;
+ &lt;figcaption&gt;Le frecce indicano la domanda che porta da un argomento all&#x27;altro. La freccia tratteggiata ricorda che il Trattato non definisce «price stability»: lo fa la BCE con la propria strategia.&lt;/figcaption&gt;
+ &lt;/figure&gt;
+ &lt;p class=&quot;note&quot;&gt;Nota sui materiali del corso: con gli strumenti di questa sessione non è stato possibile elencare il contenuto della cartella &lt;code&gt;corso/&lt;/code&gt;, quindi i collegamenti ad altre lezioni non vengono da file del corso. Quando richiamo concetti di altre lezioni (es. &lt;span class=&quot;t-en&quot;&gt;asymmetric shock&lt;/span&gt;) lo dico esplicitamente.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;!-- ============ PARTE I ============ --&gt;
+&lt;div class=&quot;part p1&quot;&gt;
+&lt;div class=&quot;part-head&quot;&gt;&lt;div class=&quot;kicker&quot;&gt;Parte I&lt;/div&gt;&lt;h2&gt;L&#x27;istituzione&lt;/h2&gt;&lt;p&gt;Da dove viene la BCE, com&#x27;è organizzata e cosa le chiede il Trattato.&lt;/p&gt;&lt;/div&gt;
+
+&lt;section id=&quot;s1&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;1&lt;/span&gt; Nascita e organi della BCE&lt;/h2&gt;
+ &lt;p&gt;La BCE nasce dentro la &lt;span class=&quot;t-en&quot;&gt;EMU&lt;/span&gt; (&lt;em&gt;Economic and Monetary Union&lt;/em&gt;, Unione economica e monetaria), costruita a tappe. Le slide ricordano due date chiave &lt;span class=&quot;sl&quot;&gt;slide 3&lt;/span&gt;; le altre sono aggiunte per dare contesto.&lt;/p&gt;
+ &lt;ul class=&quot;timeline&quot;&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;1992–93&lt;/span&gt; · Trattato di Maastricht: firmato il 7 febbraio 1992, in vigore dal 1° novembre 1993. &lt;a class=&quot;ext&quot; href=&quot;https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;fonte esterna&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;1994&lt;/span&gt; · Nasce l&#x27;&lt;b&gt;European Monetary Institute (EMI)&lt;/b&gt;: rafforza la cooperazione fra banche centrali e prepara l&#x27;&lt;b&gt;ESCB&lt;/b&gt;. Non fa politica monetaria, che resta nazionale. &lt;span class=&quot;sl&quot;&gt;slide 3&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;1998&lt;/span&gt; · La BCE è istituita il 1° giugno 1998; l&#x27;EMI va in liquidazione. Nell&#x27;ottobre 1998 il Governing Council adotta la prima strategia (§10). &lt;a class=&quot;ext&quot; href=&quot;https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;fonte esterna&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;1999&lt;/span&gt; · I tassi di conversione delle valute degli &lt;b&gt;11 Stati&lt;/b&gt; sono fissati in modo irrevocabile; la BCE assume la politica monetaria unica. &lt;span class=&quot;sl&quot;&gt;slide 3&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;2015&lt;/span&gt; · Con la Lituania i governatori superano quota 18 e scatta la &lt;b&gt;rotazione dei voti&lt;/b&gt; (§8). &lt;span class=&quot;sl&quot;&gt;slide 47&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;2026&lt;/span&gt; · La Bulgaria adotta l&#x27;euro il 1° gennaio: 21 Paesi. &lt;a class=&quot;ext&quot; href=&quot;https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260206~9124ac61e7.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;fonte esterna&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+
+ &lt;h3&gt;Eurosystem ed ESCB: due insiemi diversi&lt;/h3&gt;
+ &lt;div class=&quot;grid2&quot;&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Eurosystem&lt;/b&gt;&lt;br&gt;BCE + banche centrali nazionali (&lt;span class=&quot;t-en&quot;&gt;NCBs&lt;/span&gt;, &lt;em&gt;National Central Banks&lt;/em&gt;) dei Paesi che hanno adottato l&#x27;euro. È il sistema che fa la politica monetaria. &lt;span class=&quot;sl&quot;&gt;slide 5&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;def&quot;&gt;&lt;b&gt;ESCB&lt;/b&gt; (&lt;em&gt;European System of Central Banks&lt;/em&gt;)&lt;br&gt;BCE + banche centrali di &lt;i&gt;tutti&lt;/i&gt; gli Stati UE, anche fuori dall&#x27;euro. È il soggetto a cui il Trattato assegna gli obiettivi (art. 127).&lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;h3&gt;I tre organi decisionali&lt;/h3&gt;
+ &lt;p&gt;Esplora le linguette: chi siede in ogni organo e cosa fa. &lt;span class=&quot;sl&quot;&gt;slide 5–8&lt;/span&gt;&lt;/p&gt;
+ &lt;div class=&quot;tabs&quot; data-tabs&gt;
+  &lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;Governing Council&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Executive Board&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;General Council&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot;&gt;
+   &lt;p&gt;&lt;b&gt;Chi:&lt;/b&gt; i 6 membri dell&#x27;Executive Board + i governatori delle NCB dell&#x27;area euro. È il &lt;b&gt;massimo organo decisionale&lt;/b&gt;.&lt;/p&gt;
+   &lt;ul&gt;
+    &lt;li&gt;Formula la politica monetaria: obiettivi monetari, &lt;span class=&quot;t-en&quot;&gt;key interest rates&lt;/span&gt; (i tassi ufficiali), offerta di riserve nell&#x27;Eurosystem, linee guida per attuare le decisioni.&lt;/li&gt;
+    &lt;li&gt;Adotta le decisioni sulla &lt;span class=&quot;t-en&quot;&gt;banking supervision&lt;/span&gt; (vigilanza bancaria), in &lt;b&gt;riunioni separate&lt;/b&gt; per tenere distinte politica monetaria e vigilanza.&lt;/li&gt;
+    &lt;li&gt;Si riunisce di solito &lt;b&gt;due volte al mese&lt;/b&gt; a Francoforte; le decisioni di politica monetaria arrivano &lt;b&gt;ogni sei settimane&lt;/b&gt;. Nelle altre riunioni tratta gli altri compiti di BCE ed Eurosystem.&lt;/li&gt;
+   &lt;/ul&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;p&gt;&lt;b&gt;Chi:&lt;/b&gt; Presidente, Vicepresidente e altri 4 membri (6 in tutto).&lt;/p&gt;
+   &lt;ul&gt;
+    &lt;li&gt;Prepara le riunioni del Governing Council.&lt;/li&gt;
+    &lt;li&gt;Attua la politica monetaria secondo le linee guida del Governing Council e dà istruzioni alle NCB.&lt;/li&gt;
+    &lt;li&gt;Gestisce gli affari correnti della BCE ed esercita i poteri delegati.&lt;/li&gt;
+    &lt;li&gt;Ha una &lt;b&gt;posizione strategica&lt;/b&gt; nel Governing Council: è il blocco di voti più grande e coeso. Nel §9 si vede perché conta.&lt;/li&gt;
+   &lt;/ul&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;p&gt;&lt;b&gt;Chi:&lt;/b&gt; Presidente, Vicepresidente e governatori delle NCB di &lt;b&gt;tutti&lt;/b&gt; gli Stati UE.&lt;/p&gt;
+   &lt;ul&gt;
+    &lt;li&gt;Contribuisce alle funzioni consultive, alla raccolta di statistiche e alla preparazione del rapporto annuale.&lt;/li&gt;
+    &lt;li&gt;È un organo &lt;b&gt;transitorio&lt;/b&gt;: esiste finché ci sono Stati UE che non hanno adottato l&#x27;euro.&lt;/li&gt;
+   &lt;/ul&gt;
+  &lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;h3&gt;Chi nomina il vertice&lt;/h3&gt;
+ &lt;p&gt;Lo schema ridisegna il diagramma dello studio per il Parlamento europeo citato nelle slide (Rakic, 2019) &lt;span class=&quot;sl&quot;&gt;slide 6&lt;/span&gt;.&lt;/p&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+ &lt;svg viewBox=&quot;0 0 720 330&quot; role=&quot;img&quot; aria-label=&quot;Procedura di nomina dell&#x27;Executive Board&quot;&gt;
+  &lt;defs&gt;&lt;marker id=&quot;ar2&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;7&quot; markerHeight=&quot;7&quot; orient=&quot;auto&quot;&gt;&lt;path d=&quot;M0,0L10,5L0,10z&quot; fill=&quot;var(--ochre)&quot;/&gt;&lt;/marker&gt;&lt;marker id=&quot;ar3&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;7&quot; markerHeight=&quot;7&quot; orient=&quot;auto&quot;&gt;&lt;path d=&quot;M0,0L10,5L0,10z&quot; fill=&quot;var(--slate)&quot;/&gt;&lt;/marker&gt;&lt;/defs&gt;
+  &lt;g font-size=&quot;13&quot; text-anchor=&quot;middle&quot;&gt;
+   &lt;rect x=&quot;490&quot; y=&quot;280&quot; width=&quot;200&quot; height=&quot;38&quot; rx=&quot;19&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;590&quot; y=&quot;304&quot;&gt;Stati membri dell&#x27;euro&lt;/text&gt;
+   &lt;rect x=&quot;490&quot; y=&quot;205&quot; width=&quot;200&quot; height=&quot;38&quot; rx=&quot;19&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;590&quot; y=&quot;229&quot;&gt;Eurogroup&lt;/text&gt;
+   &lt;rect x=&quot;490&quot; y=&quot;130&quot; width=&quot;200&quot; height=&quot;38&quot; rx=&quot;19&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;590&quot; y=&quot;154&quot;&gt;Council of the EU&lt;/text&gt;
+   &lt;rect x=&quot;490&quot; y=&quot;55&quot; width=&quot;200&quot; height=&quot;38&quot; rx=&quot;19&quot; style=&quot;fill:var(--ochre-w);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;590&quot; y=&quot;79&quot; font-weight=&quot;600&quot;&gt;European Council&lt;/text&gt;
+   &lt;rect x=&quot;490&quot; y=&quot;2&quot; width=&quot;200&quot; height=&quot;34&quot; rx=&quot;17&quot; style=&quot;fill:var(--card);stroke:var(--ochre)&quot;/&gt;&lt;text x=&quot;590&quot; y=&quot;24&quot;&gt;European Parliament&lt;/text&gt;
+   &lt;rect x=&quot;40&quot; y=&quot;20&quot; width=&quot;220&quot; height=&quot;42&quot; rx=&quot;8&quot; style=&quot;fill:var(--slate-w);stroke:var(--slate)&quot;/&gt;&lt;text x=&quot;150&quot; y=&quot;46&quot; font-weight=&quot;600&quot;&gt;Governing Council&lt;/text&gt;
+   &lt;rect x=&quot;40&quot; y=&quot;120&quot; width=&quot;220&quot; height=&quot;80&quot; rx=&quot;8&quot; style=&quot;fill:var(--slate-w);stroke:var(--slate)&quot;/&gt;&lt;text x=&quot;150&quot; y=&quot;145&quot; font-weight=&quot;600&quot;&gt;Executive Board&lt;/text&gt;&lt;text x=&quot;150&quot; y=&quot;166&quot; font-size=&quot;12&quot;&gt;Presidente · Vicepresidente&lt;/text&gt;&lt;text x=&quot;150&quot; y=&quot;184&quot; font-size=&quot;12&quot;&gt;+ 4 membri&lt;/text&gt;
+   &lt;rect x=&quot;40&quot; y=&quot;250&quot; width=&quot;220&quot; height=&quot;42&quot; rx=&quot;8&quot; style=&quot;fill:var(--slate-w);stroke:var(--slate)&quot;/&gt;&lt;text x=&quot;150&quot; y=&quot;276&quot; font-weight=&quot;600&quot;&gt;General Council&lt;/text&gt;
+  &lt;/g&gt;
+  &lt;g fill=&quot;none&quot; stroke-width=&quot;1.6&quot; style=&quot;stroke:var(--ochre)&quot; marker-end=&quot;url(#ar2)&quot;&gt;
+   &lt;path d=&quot;M590 280V245&quot;/&gt;&lt;path d=&quot;M590 205V170&quot;/&gt;&lt;path d=&quot;M590 130V95&quot;/&gt;&lt;path d=&quot;M590 36V53&quot;/&gt;&lt;path d=&quot;M490 80C380 80 360 160 262 160&quot;/&gt;
+  &lt;/g&gt;
+  &lt;path d=&quot;M260 41C380 41 420 70 488 72&quot; fill=&quot;none&quot; stroke-width=&quot;1.6&quot; style=&quot;stroke:var(--slate)&quot; marker-end=&quot;url(#ar3)&quot;/&gt;
+  &lt;g stroke-dasharray=&quot;4 4&quot; stroke-width=&quot;1.3&quot; style=&quot;stroke:var(--slate)&quot;&gt;&lt;path d=&quot;M150 62V120&quot;/&gt;&lt;path d=&quot;M150 200V250&quot;/&gt;&lt;/g&gt;
+  &lt;g font-size=&quot;11.5&quot; class=&quot;mut&quot; text-anchor=&quot;middle&quot;&gt;
+   &lt;text x=&quot;640&quot; y=&quot;266&quot; class=&quot;mut&quot;&gt;propongono candidati&lt;/text&gt;&lt;text x=&quot;640&quot; y=&quot;191&quot; class=&quot;mut&quot;&gt;discute i candidati&lt;/text&gt;&lt;text x=&quot;636&quot; y=&quot;116&quot; class=&quot;mut&quot;&gt;raccomanda&lt;/text&gt;&lt;text x=&quot;643&quot; y=&quot;48&quot; class=&quot;mut&quot;&gt;parere&lt;/text&gt;
+   &lt;text x=&quot;380&quot; y=&quot;132&quot; class=&quot;mut&quot;&gt;nomina (maggioranza qualificata)&lt;/text&gt;&lt;text x=&quot;380&quot; y=&quot;36&quot; class=&quot;mut&quot;&gt;parere&lt;/text&gt;
+  &lt;/g&gt;
+ &lt;/svg&gt;
+ &lt;figcaption&gt;Il Parlamento europeo e il Governing Council danno solo un &lt;b&gt;parere&lt;/b&gt;; la nomina spetta al Consiglio europeo (art. 283(2) TFEU, §2).&lt;/figcaption&gt;
+ &lt;/figure&gt;
+
+ &lt;details&gt;&lt;summary&gt;Chi guida oggi la BCE (slide 4 e aggiornamenti)&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;
+  &lt;p&gt;La slide 4 indica Christine Lagarde Presidente dall&#x27;1/11/2019 al 31/10/2027 e segnala che &lt;b&gt;lascerà il 7 febbraio 2027&lt;/b&gt;, con due nomi accostati alla successione o al ruolo di &lt;span class=&quot;t-en&quot;&gt;chief economist&lt;/span&gt; (Pablo Hernández de Cos, Markus Brunnermeier), seguiti da punto interrogativo. Sede: Francoforte.&lt;/p&gt;
+  &lt;p&gt;&lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt; La BCE ha annunciato il 29 ottobre 2026 che la Presidente lascerà l&#x27;incarico il 7 febbraio 2027, circa nove mesi prima della scadenza. Il successore sarà nominato con la procedura dell&#x27;art. 283 TFEU. &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Comunicato BCE&lt;/a&gt;. I nomi dei candidati nelle slide sono ipotesi del docente: non li ho verificati.&lt;/p&gt;
+ &lt;/div&gt;&lt;/details&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s2&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;2&lt;/span&gt; Il mandato nel Trattato e le tre indipendenze&lt;/h2&gt;
+ &lt;p&gt;Il quadro giuridico sta nel &lt;b&gt;TFEU&lt;/b&gt; (&lt;em&gt;Treaty on the Functioning of the European Union&lt;/em&gt;, Trattato sul funzionamento dell&#x27;UE).&lt;/p&gt;
+ &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Art. 127 TFEU: obiettivi&lt;/b&gt; &lt;span class=&quot;sl&quot;&gt;slide 9&lt;/span&gt;&lt;br&gt;
+ «L&#x27;obiettivo &lt;b&gt;principale&lt;/b&gt; del SEBC è il mantenimento della &lt;b&gt;stabilità dei prezzi&lt;/b&gt;.» Fatto salvo questo, il SEBC &lt;b&gt;sostiene le politiche economiche generali&lt;/b&gt; dell&#x27;Unione per contribuire agli obiettivi dell&#x27;art. 3 TUE: crescita equilibrata, stabilità dei prezzi, economia sociale di mercato competitiva, piena occupazione, progresso sociale e tutela dell&#x27;ambiente.&lt;/div&gt;
+ &lt;div class=&quot;key&quot;&gt;C&#x27;è una &lt;b&gt;gerarchia&lt;/b&gt;: prima la stabilità dei prezzi, poi, solo se non la compromette, il resto. È il mandato «gerarchico», diverso dal &lt;span class=&quot;t-en&quot;&gt;dual mandate&lt;/span&gt; della Fed che si vede più sotto.&lt;/div&gt;
+
+ &lt;h3&gt;Le tre forme di indipendenza&lt;/h3&gt;
+ &lt;div class=&quot;tabs&quot; data-tabs&gt;
+  &lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;Istituzionale&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Funzionale&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Personale&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot;&gt;
+   &lt;p&gt;&lt;b&gt;Art. 130 TFEU&lt;/b&gt; &lt;span class=&quot;sl&quot;&gt;slide 10&lt;/span&gt;: né la BCE, né una NCB, né i membri dei loro organi possono &lt;b&gt;chiedere o ricevere istruzioni&lt;/b&gt; da istituzioni UE, governi nazionali o altri organismi. In cambio, istituzioni e governi si impegnano a &lt;b&gt;non cercare di influenzarli&lt;/b&gt;.&lt;/p&gt;
+   &lt;p&gt;È un divieto a due vie: vale per chi riceve istruzioni e per chi prova a darle.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;p&gt;&lt;b&gt;Art. 123 TFEU&lt;/b&gt;, divieto di &lt;span class=&quot;t-en&quot;&gt;monetary financing&lt;/span&gt; &lt;span class=&quot;sl&quot;&gt;slide 11&lt;/span&gt;: niente scoperti di conto o altre forme di credito della BCE o delle NCB a istituzioni UE, governi, enti pubblici o imprese pubbliche, e niente &lt;b&gt;acquisti diretti&lt;/b&gt; dei loro titoli di debito (cioè sul mercato primario).&lt;/p&gt;
+   &lt;p&gt;&lt;b&gt;Art. 124 TFEU&lt;/b&gt;: vietato qualunque &lt;b&gt;accesso privilegiato&lt;/b&gt; del settore pubblico alle istituzioni finanziarie, salvo che si basi su &lt;span class=&quot;t-en&quot;&gt;prudential considerations&lt;/span&gt;.&lt;/p&gt;
+   &lt;p class=&quot;note&quot;&gt;Le &lt;span class=&quot;t-en&quot;&gt;prudential considerations&lt;/span&gt; sono definite dall&#x27;art. 2 del Reg. (CE) 3604/93: considerazioni che stanno alla base di norme nazionali conformi al diritto UE e che servono a rendere solide le istituzioni finanziarie, a rafforzare la stabilità del sistema e a proteggere i clienti. &lt;span class=&quot;sl&quot;&gt;slide 11&lt;/span&gt;&lt;/p&gt;
+   &lt;p&gt;&lt;b&gt;Perché «funzionale»?&lt;/b&gt; Se la banca centrale potesse finanziare lo Stato, la politica monetaria finirebbe al servizio dei conti pubblici (&lt;span class=&quot;t-en&quot;&gt;fiscal dominance&lt;/span&gt;, dominanza fiscale).&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;p&gt;&lt;b&gt;Art. 283(2) TFEU&lt;/b&gt; &lt;span class=&quot;sl&quot;&gt;slide 12&lt;/span&gt;: l&#x27;Executive Board ha 6 membri, nominati dal &lt;b&gt;Consiglio europeo a maggioranza qualificata&lt;/b&gt; fra persone di riconosciuta esperienza monetaria o bancaria, su raccomandazione del Consiglio e dopo aver consultato Parlamento europeo e Governing Council.&lt;/p&gt;
+   &lt;p&gt;Mandato di &lt;b&gt;8 anni, non rinnovabile&lt;/b&gt;; solo cittadini degli Stati membri. Il mandato lungo e non rinnovabile serve a evitare che chi decide cerchi il favore dei politici per farsi riconfermare.&lt;/p&gt;
+  &lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;h3&gt;Confronto con la Fed&lt;/h3&gt;
+ &lt;p&gt;Le slide confrontano il mandato BCE con quello della &lt;span class=&quot;t-en&quot;&gt;Federal Reserve&lt;/span&gt; (Fed), la banca centrale USA &lt;span class=&quot;sl&quot;&gt;slide 13&lt;/span&gt;.&lt;/p&gt;
+ &lt;div class=&quot;tablewrap&quot;&gt;&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;BCE&lt;/th&gt;&lt;th&gt;Fed&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Origine&lt;/td&gt;&lt;td&gt;Trattato di Maastricht (1992); opera dal 1999&lt;/td&gt;&lt;td&gt;1913, nata come &lt;span class=&quot;t-en&quot;&gt;lender of last resort&lt;/span&gt; (prestatore di ultima istanza) contro le crisi bancarie; riforme 1933 e 1935 creano il Board of Governors a Washington&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Obiettivi&lt;/td&gt;&lt;td&gt;Gerarchici: prima i prezzi&lt;/td&gt;&lt;td&gt;Più obiettivi: alta occupazione, prezzi stabili, tassi a lungo termine moderati. Il terzo segue dal secondo, quindi si parla di &lt;b&gt;dual mandate&lt;/b&gt;.&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Chi fissa gli obiettivi&lt;/td&gt;&lt;td&gt;Il Trattato; serve l&#x27;unanimità per cambiarlo&lt;/td&gt;&lt;td&gt;Il Congresso, con legge ordinaria&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Indipendenza&lt;/td&gt;&lt;td&gt;Di obiettivi (li precisa la BCE stessa) e di strumenti&lt;/td&gt;&lt;td&gt;Di strumenti: le decisioni del Board e del &lt;span class=&quot;t-en&quot;&gt;FOMC&lt;/span&gt; (Federal Open Market Committee) non richiedono approvazione del governo&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;A chi risponde&lt;/td&gt;&lt;td&gt;Riferisce al Parlamento europeo, che non ha poteri sul suo statuto&lt;/td&gt;&lt;td&gt;Risponde direttamente al Congresso&lt;/td&gt;&lt;/tr&gt;
+ &lt;/table&gt;&lt;/div&gt;
+ &lt;div class=&quot;extbox&quot;&gt;&lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;La slide attribuisce gli obiettivi al &lt;i&gt;Full Employment and Balanced Growth Act&lt;/i&gt; del 1978 (Humphrey-Hawkins). Secondo Federal Reserve History, i tre obiettivi erano già stati inseriti nel &lt;i&gt;Federal Reserve Act&lt;/i&gt; con l&#x27;emendamento del &lt;b&gt;1977&lt;/b&gt;; la legge del 1978 li ha confermati e ha introdotto il &lt;i&gt;Monetary Policy Report&lt;/i&gt; semestrale al Congresso. &lt;a href=&quot;https://www.federalreservehistory.org/essays/humphrey-hawkins-act&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;federalreservehistory.org&lt;/a&gt;&lt;/div&gt;
+
+ &lt;h3&gt;Due modelli di banca centrale&lt;/h3&gt;
+ &lt;p&gt;I modelli si distinguono per &lt;b&gt;numero e tipo di obiettivi&lt;/b&gt; e per &lt;b&gt;rapporto con il governo&lt;/b&gt; &lt;span class=&quot;sl&quot;&gt;slide 14–15&lt;/span&gt;.&lt;/p&gt;
+ &lt;div class=&quot;grid2&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Anglo-French model&lt;/h4&gt;&lt;p&gt;Più obiettivi; la stabilità dei prezzi è &lt;b&gt;uno fra tanti&lt;/b&gt;, senza priorità.&lt;/p&gt;&lt;p&gt;Le decisioni monetarie richiedono l&#x27;&lt;b&gt;approvazione del governo&lt;/b&gt; → dipendenza politica.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot; style=&quot;border-color:var(--slate)&quot;&gt;&lt;h4&gt;German model (Bundesbank)&lt;/h4&gt;&lt;p&gt;La stabilità dei prezzi è l&#x27;&lt;b&gt;obiettivo primario&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;La banca centrale decide &lt;b&gt;senza interferenze politiche&lt;/b&gt; → indipendenza. &lt;b&gt;È il modello che ha prevalso nella BCE.&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;h4&gt;Perché ha vinto il modello tedesco? &lt;span class=&quot;sl&quot;&gt;slide 16&lt;/span&gt;&lt;/h4&gt;
+ &lt;ol&gt;
+  &lt;li&gt;&lt;b&gt;Posizione strategica della Germania&lt;/b&gt;: per rinunciare al marco, le autorità tedesche pretesero una BCE che desse alla stabilità dei prezzi un peso &lt;i&gt;persino maggiore&lt;/i&gt; della Bundesbank.&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;Sviluppo intellettuale&lt;/b&gt;, la &lt;span class=&quot;t-en&quot;&gt;monetarist counter-revolution&lt;/span&gt; (contro-rivoluzione monetarista): per ridurre l&#x27;&lt;span class=&quot;t-en&quot;&gt;inflation bias&lt;/span&gt; conviene affidare la politica monetaria a una banca centrale &lt;span class=&quot;t-en&quot;&gt;conservative&lt;/span&gt;, isolata dalle pressioni politiche. È l&#x27;argomento di Barro-Gordon (1983), che si vede nella Parte II.&lt;/li&gt;
+ &lt;/ol&gt;
+&lt;/section&gt;
+
+&lt;div class=&quot;quiz&quot; data-quiz&gt;
+ &lt;h3&gt;Autoverifica · Parte I&lt;/h3&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;1. Qual è la differenza fra Eurosystem ed ESCB?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Sono sinonimi&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;L&#x27;Eurosystem comprende solo le NCB dell&#x27;area euro; l&#x27;ESCB quelle di tutta l&#x27;UE&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;L&#x27;ESCB comprende solo la BCE&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Eurosystem = BCE + NCB dell&#x27;euro (fa la politica monetaria). ESCB = BCE + NCB di tutti gli Stati UE.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;2&quot;&gt;&lt;p class=&quot;qq&quot;&gt;2. Il divieto per la BCE di comprare titoli di Stato direttamente dai governi è un esempio di…&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;indipendenza personale (art. 283)&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;indipendenza istituzionale (art. 130)&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;indipendenza funzionale (art. 123)&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;L&#x27;art. 123 vieta credito e acquisti diretti di debito pubblico: impedisce che la moneta finanzi il deficit.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;0&quot;&gt;&lt;p class=&quot;qq&quot;&gt;3. Durata del mandato dei membri dell&#x27;Executive Board?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;8 anni, non rinnovabile&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;5 anni, rinnovabile una volta&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Fino a revoca del Consiglio europeo&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;8 anni non rinnovabili: niente incentivo a compiacere chi potrebbe riconfermarti.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;4. Ogni quanto il Governing Council prende decisioni di politica monetaria (secondo le slide)?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Ogni due settimane&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Ogni sei settimane&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Una volta al trimestre&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Si riunisce due volte al mese, ma decide sui tassi ogni sei settimane.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;2&quot;&gt;&lt;p class=&quot;qq&quot;&gt;5. Nel modello «anglo-francese» la banca centrale…&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;ha la stabilità dei prezzi come unico obiettivo&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;è indipendente ma con più obiettivi&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;ha più obiettivi e decisioni soggette all&#x27;approvazione del governo&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Più obiettivi senza priorità e dipendenza politica: l&#x27;opposto del modello tedesco adottato per la BCE.&lt;/div&gt;&lt;/div&gt;
+ &lt;button class=&quot;btn reset&quot;&gt;Ricomincia il quiz&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- ============ PARTE II ============ --&gt;
+&lt;div class=&quot;part p2&quot;&gt;
+&lt;div class=&quot;part-head&quot;&gt;&lt;div class=&quot;kicker&quot;&gt;Parte II&lt;/div&gt;&lt;h2&gt;Perché una banca centrale indipendente?&lt;/h2&gt;&lt;p&gt;La teoria (Barro-Gordon), i dati (indipendenza e inflazione) e il rovescio della medaglia (accountability).&lt;/p&gt;&lt;/div&gt;
+
+&lt;section id=&quot;s3&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;3&lt;/span&gt; Governi e banche centrali: preferenze diverse&lt;/h2&gt;
+ &lt;p&gt;Il punto di partenza delle slide &lt;span class=&quot;sl&quot;&gt;slide 17–18&lt;/span&gt;: governo e banca centrale vogliono cose diverse.&lt;/p&gt;
+ &lt;div class=&quot;grid2&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Governo&lt;/h4&gt;&lt;p&gt;Vuole crescita, occupazione… e &lt;b&gt;rielezione&lt;/b&gt;. Guarda al breve periodo e tende a spendere troppo nelle fasi espansive, senza pensare agli effetti di lungo periodo. È &lt;b&gt;meno avverso all&#x27;inflazione&lt;/b&gt; e &lt;b&gt;più avverso alla disoccupazione&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Banca centrale&lt;/h4&gt;&lt;p&gt;Ha come obiettivo principale la stabilità dei prezzi. I banchieri centrali hanno &lt;b&gt;mandati più lunghi&lt;/b&gt; dei cicli elettorali e non possono essere rimossi per le scelte di politica monetaria.&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;h3&gt;Il grafico delle preferenze&lt;/h3&gt;
+ &lt;p&gt;Ingredienti &lt;span class=&quot;sl&quot;&gt;slide 19&lt;/span&gt;:&lt;/p&gt;
+ &lt;ul&gt;
+  &lt;li&gt;La &lt;span class=&quot;t-en&quot;&gt;short-run Phillips curve&lt;/span&gt; (curva di Phillips di breve periodo) è il &lt;i&gt;menu&lt;/i&gt; di combinazioni inflazione–disoccupazione disponibili nel breve: più inflazione, meno disoccupazione. Un &lt;b&gt;shock negativo&lt;/b&gt; (di offerta, per esempio rincari energetici) la sposta &lt;b&gt;a destra&lt;/b&gt;: a parità di inflazione la disoccupazione sale.&lt;/li&gt;
+  &lt;li&gt;Ogni decisore ha una &lt;b&gt;retta di preferenza&lt;/b&gt; che parte dall&#x27;equilibrio (π*, u*) e indica quale combinazione sceglierebbe. Il governo ha una retta &lt;b&gt;ripida&lt;/b&gt; (accetta molta inflazione pur di contenere la disoccupazione), la banca centrale una retta &lt;b&gt;piatta&lt;/b&gt; (accetta più disoccupazione pur di contenere l&#x27;inflazione).&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;p&gt;Muovi i cursori: quanto più è ampio lo shock, tanto più si vede che il governo vorrebbe &lt;b&gt;più stabilizzazione&lt;/b&gt; dell&#x27;occupazione della banca centrale.&lt;/p&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;svg id=&quot;pref&quot; viewBox=&quot;0 0 520 310&quot; role=&quot;img&quot; aria-label=&quot;Grafico inflazione-disoccupazione con le rette di preferenza di governo e banca centrale&quot;&gt;
+   &lt;g stroke=&quot;var(--muted)&quot; stroke-width=&quot;1.2&quot;&gt;&lt;path d=&quot;M60 270H500&quot;/&gt;&lt;path d=&quot;M60 270V20&quot;/&gt;&lt;/g&gt;
+   &lt;text x=&quot;500&quot; y=&quot;292&quot; text-anchor=&quot;end&quot; font-size=&quot;12&quot; class=&quot;mut&quot;&gt;disoccupazione u →&lt;/text&gt;&lt;text x=&quot;66&quot; y=&quot;22&quot; font-size=&quot;12&quot; class=&quot;mut&quot;&gt;inflazione π&lt;/text&gt;
+   &lt;text x=&quot;44&quot; y=&quot;290&quot; font-size=&quot;12&quot;&gt;(π*, u*)&lt;/text&gt;
+   &lt;line id=&quot;pcBase&quot; stroke=&quot;var(--rule)&quot; stroke-width=&quot;1.5&quot; stroke-dasharray=&quot;4 4&quot;/&gt;
+   &lt;line id=&quot;pcLine&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2.2&quot;/&gt;
+   &lt;line id=&quot;gLine&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;2.4&quot;/&gt;
+   &lt;line id=&quot;cLine&quot; stroke=&quot;var(--brick)&quot; stroke-width=&quot;2.4&quot;/&gt;
+   &lt;line id=&quot;gV&quot; stroke=&quot;var(--ochre)&quot; stroke-dasharray=&quot;3 3&quot;/&gt;&lt;line id=&quot;cV&quot; stroke=&quot;var(--brick)&quot; stroke-dasharray=&quot;3 3&quot;/&gt;
+   &lt;circle id=&quot;gP&quot; r=&quot;5&quot; fill=&quot;var(--ochre)&quot;/&gt;&lt;circle id=&quot;cP&quot; r=&quot;5&quot; fill=&quot;var(--brick)&quot;/&gt;
+   &lt;text id=&quot;pcT&quot; font-size=&quot;12&quot; style=&quot;fill:var(--slate)&quot;&gt;Phillips dopo lo shock&lt;/text&gt;
+   &lt;text id=&quot;gT&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--ochre)&quot;&gt;Governo&lt;/text&gt;
+   &lt;text id=&quot;cT&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--brick)&quot;&gt;Banca centrale&lt;/text&gt;
+  &lt;/svg&gt;
+  &lt;div class=&quot;ctrl&quot;&gt;&lt;label for=&quot;prefS&quot;&gt;Ampiezza dello shock negativo&lt;/label&gt;&lt;input id=&quot;prefS&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;7&quot; step=&quot;0.1&quot; value=&quot;4&quot;&gt;&lt;output id=&quot;prefSo&quot;&gt;&lt;/output&gt;
+  &lt;label for=&quot;prefG&quot;&gt;Pendenza retta del governo&lt;/label&gt;&lt;input id=&quot;prefG&quot; type=&quot;range&quot; min=&quot;1.5&quot; max=&quot;6&quot; step=&quot;0.1&quot; value=&quot;4&quot;&gt;&lt;output id=&quot;prefGo&quot;&gt;&lt;/output&gt;
+  &lt;label for=&quot;prefC&quot;&gt;Pendenza retta della banca centrale&lt;/label&gt;&lt;input id=&quot;prefC&quot; type=&quot;range&quot; min=&quot;0.1&quot; max=&quot;1.4&quot; step=&quot;0.05&quot; value=&quot;0.4&quot;&gt;&lt;output id=&quot;prefCo&quot;&gt;&lt;/output&gt;&lt;/div&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Governo: Δu = &lt;b id=&quot;prefGu&quot;&gt;&lt;/b&gt; · π = &lt;b id=&quot;prefGp&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Banca centrale: Δu = &lt;b id=&quot;prefCu&quot;&gt;&lt;/b&gt; · π = &lt;b id=&quot;prefCp&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;figcaption&gt;Ridisegno interattivo della slide 19. Modello stilizzato: Phillips di breve π = s − 1,6·Δu; rette di preferenza π = m·Δu, dove Δu = u − u*. Il punto scelto è l&#x27;intersezione: Δu = s/(m+1,6). Le unità sono illustrative.&lt;/figcaption&gt;
+ &lt;/figure&gt;
+
+ &lt;h3&gt;Time inconsistency e inflation bias&lt;/h3&gt;
+ &lt;p&gt;Negli anni Settanta l&#x27;inflazione era diffusa: è la spinta per ripensare la &lt;span class=&quot;t-en&quot;&gt;governance&lt;/span&gt; delle banche centrali &lt;span class=&quot;sl&quot;&gt;slide 20&lt;/span&gt;. Il concetto chiave è la &lt;span class=&quot;t-en&quot;&gt;time inconsistency&lt;/span&gt; (incoerenza temporale, Kydland e Prescott 1977): una politica che oggi è ottimale annunciare non è più ottimale da attuare domani, quando le aspettative sono già fissate. Se la banca centrale ha molta discrezionalità, i governi possono fare pressione per spingere la disoccupazione &lt;b&gt;sotto il tasso naturale&lt;/b&gt;, con l&#x27;unico risultato di avere &lt;b&gt;più inflazione&lt;/b&gt; nel lungo periodo (Barro e Gordon 1983).&lt;/p&gt;
+ &lt;p&gt;Segui il ragionamento passo per passo; la formalizzazione è una versione standard da manuale, non presente nelle slide.&lt;/p&gt;
+ &lt;div class=&quot;steps&quot; data-steps&gt;
+  &lt;div class=&quot;step&quot;&gt;&lt;h4&gt;1 · La Phillips con aspettative&lt;/h4&gt;&lt;p&gt;La disoccupazione scende sotto il tasso naturale u* solo se l&#x27;inflazione &lt;b&gt;sorprende&lt;/b&gt;, cioè supera quella attesa π&lt;sup&gt;e&lt;/sup&gt;:&lt;/p&gt;&lt;div class=&quot;formula&quot;&gt;u = u* − (π − π&lt;sup&gt;e&lt;/sup&gt;)&lt;/div&gt;&lt;p&gt;Se l&#x27;inflazione è prevista correttamente (π = π&lt;sup&gt;e&lt;/sup&gt;), u = u*: nel lungo periodo non c&#x27;è alcun trade-off.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; hidden&gt;&lt;h4&gt;2 · Il governo vuole troppo&lt;/h4&gt;&lt;p&gt;Il decisore minimizza una perdita che penalizza inflazione e disoccupazione, ma punta a un obiettivo di disoccupazione &lt;b&gt;più basso&lt;/b&gt; di u* (di un ammontare g&amp;gt;0), per esempio perché vuole essere rieletto:&lt;/p&gt;&lt;div class=&quot;formula&quot;&gt;L = π² + λ·(u − u* + g)²&lt;small&gt;λ = peso dato all&#x27;occupazione · g = ambizione eccessiva&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; hidden&gt;&lt;h4&gt;3 · La tentazione&lt;/h4&gt;&lt;p&gt;Una volta che i privati hanno fissato π&lt;sup&gt;e&lt;/sup&gt; (nei contratti e nei salari), conviene creare un po&#x27; di inflazione a sorpresa per ridurre u. La scelta ottimale è:&lt;/p&gt;&lt;div class=&quot;formula&quot;&gt;π = λ(g + π&lt;sup&gt;e&lt;/sup&gt;) / (1 + λ)&lt;/div&gt;&lt;p&gt;L&#x27;annuncio «inflazione zero» non è credibile: domani converrà tradirlo. Ecco la &lt;span class=&quot;t-en&quot;&gt;time inconsistency&lt;/span&gt;.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; hidden&gt;&lt;h4&gt;4 · I privati non si fanno ingannare&lt;/h4&gt;&lt;p&gt;Con aspettative razionali gli agenti anticipano la tentazione: in equilibrio π = π&lt;sup&gt;e&lt;/sup&gt;. Sostituendo:&lt;/p&gt;&lt;div class=&quot;formula&quot;&gt;π = λ·g  &amp;nbsp;&amp;nbsp; e &amp;nbsp;&amp;nbsp; u = u*&lt;/div&gt;&lt;p&gt;Risultato: &lt;b&gt;inflazione positiva e nessun guadagno di occupazione&lt;/b&gt;. È l&#x27;&lt;span class=&quot;t-en&quot;&gt;inflation bias&lt;/span&gt; (distorsione inflazionistica).&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; hidden&gt;&lt;h4&gt;5 · La soluzione&lt;/h4&gt;&lt;p&gt;Il bias è proporzionale a λ. Se la politica monetaria è &lt;b&gt;delegata&lt;/b&gt; a un banchiere &lt;span class=&quot;t-en&quot;&gt;conservative&lt;/span&gt;, che dà poco peso all&#x27;occupazione (λ basso), ed è &lt;b&gt;isolato&lt;/b&gt; dalle pressioni politiche, l&#x27;inflazione di equilibrio scende &lt;b&gt;senza costi&lt;/b&gt; in termini di disoccupazione media. È la giustificazione teorica della BCE indipendente e orientata ai prezzi. &lt;span class=&quot;sl&quot;&gt;slide 16, 20&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bar&quot;&gt;&lt;span class=&quot;step-count&quot;&gt;&lt;/span&gt;&lt;button class=&quot;btn prev&quot;&gt;← Indietro&lt;/button&gt;&lt;button class=&quot;btn next&quot;&gt;Avanti →&lt;/button&gt;&lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;h4&gt;Prova tu: governo contro banchiere conservative&lt;/h4&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;svg id=&quot;bg&quot; viewBox=&quot;0 0 520 200&quot; role=&quot;img&quot; aria-label=&quot;Inflazione di equilibrio e perdita sociale con governo e con banca centrale conservative&quot;&gt;
+   &lt;g font-size=&quot;12.5&quot;&gt;&lt;text x=&quot;10&quot; y=&quot;45&quot;&gt;Inflazione, governo&lt;/text&gt;&lt;text x=&quot;10&quot; y=&quot;85&quot;&gt;Inflazione, banca centrale&lt;/text&gt;&lt;text x=&quot;10&quot; y=&quot;140&quot;&gt;Perdita del governo&lt;/text&gt;&lt;text x=&quot;10&quot; y=&quot;180&quot;&gt;Perdita con la banca centrale&lt;/text&gt;&lt;/g&gt;
+   &lt;rect id=&quot;bgA&quot; x=&quot;190&quot; y=&quot;30&quot; height=&quot;22&quot; rx=&quot;4&quot; fill=&quot;var(--ochre)&quot;/&gt;&lt;rect id=&quot;bgB&quot; x=&quot;190&quot; y=&quot;70&quot; height=&quot;22&quot; rx=&quot;4&quot; fill=&quot;var(--brick)&quot;/&gt;
+   &lt;rect id=&quot;bgC&quot; x=&quot;190&quot; y=&quot;125&quot; height=&quot;22&quot; rx=&quot;4&quot; fill=&quot;var(--ochre)&quot; opacity=&quot;.55&quot;/&gt;&lt;rect id=&quot;bgD&quot; x=&quot;190&quot; y=&quot;165&quot; height=&quot;22&quot; rx=&quot;4&quot; fill=&quot;var(--brick)&quot; opacity=&quot;.55&quot;/&gt;
+   &lt;g font-size=&quot;12.5&quot; font-weight=&quot;600&quot;&gt;&lt;text id=&quot;bgAt&quot; y=&quot;46&quot;&gt;&lt;/text&gt;&lt;text id=&quot;bgBt&quot; y=&quot;86&quot;&gt;&lt;/text&gt;&lt;text id=&quot;bgCt&quot; y=&quot;141&quot;&gt;&lt;/text&gt;&lt;text id=&quot;bgDt&quot; y=&quot;181&quot;&gt;&lt;/text&gt;&lt;/g&gt;
+   &lt;line x1=&quot;190&quot; y1=&quot;20&quot; x2=&quot;190&quot; y2=&quot;195&quot; stroke=&quot;var(--muted)&quot;/&gt;
+  &lt;/svg&gt;
+  &lt;div class=&quot;ctrl&quot;&gt;&lt;label for=&quot;bgL&quot;&gt;λ del governo&lt;/label&gt;&lt;input id=&quot;bgL&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;3&quot; step=&quot;0.05&quot; value=&quot;1.5&quot;&gt;&lt;output id=&quot;bgLo&quot;&gt;&lt;/output&gt;
+  &lt;label for=&quot;bgK&quot;&gt;λ della banca centrale&lt;/label&gt;&lt;input id=&quot;bgK&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;3&quot; step=&quot;0.05&quot; value=&quot;0.3&quot;&gt;&lt;output id=&quot;bgKo&quot;&gt;&lt;/output&gt;
+  &lt;label for=&quot;bgG&quot;&gt;Ambizione g (punti di u)&lt;/label&gt;&lt;input id=&quot;bgG&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;4&quot; step=&quot;0.1&quot; value=&quot;2&quot;&gt;&lt;output id=&quot;bgGo&quot;&gt;&lt;/output&gt;&lt;/div&gt;
+  &lt;figcaption&gt;Inflazione di equilibrio = λ·g; la disoccupazione resta comunque u*. La perdita è misurata con le preferenze del &lt;b&gt;governo&lt;/b&gt;: L = π² + λ&lt;sub&gt;gov&lt;/sub&gt;·g². Delegare a un banchiere con λ più basso riduce la perdita perché elimina inflazione «inutile». Nota: nel modello completo, un λ troppo basso rende la risposta agli shock eccessivamente rigida (lo si vede nel grafico precedente).&lt;/figcaption&gt;
+ &lt;/figure&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s4&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;4&lt;/span&gt; L&#x27;evidenza: indipendenza e inflazione&lt;/h2&gt;
+ &lt;p&gt;Dagli anni Ottanta il numero di banche centrali indipendenti è cresciuto molto &lt;span class=&quot;sl&quot;&gt;slide 21&lt;/span&gt;. La tabella di Crowe e Meade (2007) usa un indice di &lt;span class=&quot;t-en&quot;&gt;central bank independence&lt;/span&gt; (&lt;b&gt;CBI&lt;/b&gt;) x fra 0 e 1, basato sulla misura legale di Cukierman, Webb e Neyapti (1992). Scegli il gruppo di Paesi:&lt;/p&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;div class=&quot;readout&quot; id=&quot;cbiBtns&quot;&gt;&lt;button class=&quot;btn on&quot; data-g=&quot;0&quot;&gt;Tutti i Paesi&lt;/button&gt;&lt;button class=&quot;btn&quot; data-g=&quot;1&quot;&gt;Avanzati&lt;/button&gt;&lt;button class=&quot;btn&quot; data-g=&quot;2&quot;&gt;Emergenti e in via di sviluppo&lt;/button&gt;&lt;/div&gt;
+  &lt;svg id=&quot;cbi&quot; viewBox=&quot;0 0 520 240&quot; role=&quot;img&quot; aria-label=&quot;Distribuzione di frequenza dell&#x27;indice di indipendenza delle banche centrali, 1980-89 e 2003&quot;&gt;&lt;/svg&gt;
+  &lt;figcaption&gt;Numero di banche centrali per classe dell&#x27;indice x. &lt;span style=&quot;color:var(--muted)&quot;&gt;■&lt;/span&gt; 1980–89 · &lt;span style=&quot;color:var(--brick)&quot;&gt;■&lt;/span&gt; 2003. Dati: Crowe e Meade (2007), &lt;i&gt;Journal of Economic Perspectives&lt;/i&gt; 21(4), su Cukierman, Webb e Neyapti (1992) per il 1980–89.&lt;/figcaption&gt;
+ &lt;/figure&gt;
+
+ &lt;h3&gt;La correlazione: Alesina e Summers (1993)&lt;/h3&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;svg viewBox=&quot;0 0 500 320&quot; role=&quot;img&quot; aria-label=&quot;Diagramma a dispersione: indice di indipendenza della banca centrale e inflazione media 1955-1988&quot;&gt;
+   &lt;g stroke=&quot;var(--rule)&quot; stroke-dasharray=&quot;2 3&quot;&gt;&lt;path d=&quot;M60 245H460&quot;/&gt;&lt;path d=&quot;M60 210H460&quot;/&gt;&lt;path d=&quot;M60 175H460&quot;/&gt;&lt;path d=&quot;M60 140H460&quot;/&gt;&lt;path d=&quot;M60 105H460&quot;/&gt;&lt;path d=&quot;M60 70H460&quot;/&gt;&lt;/g&gt;
+   &lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M60 280H460&quot;/&gt;&lt;path d=&quot;M60 280V30&quot;/&gt;&lt;/g&gt;
+   &lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;middle&quot;&gt;&lt;text x=&quot;60&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;0,5&lt;/text&gt;&lt;text x=&quot;110&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;1&lt;/text&gt;&lt;text x=&quot;160&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;1,5&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;2&lt;/text&gt;&lt;text x=&quot;260&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;2,5&lt;/text&gt;&lt;text x=&quot;310&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;3&lt;/text&gt;&lt;text x=&quot;360&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;3,5&lt;/text&gt;&lt;text x=&quot;410&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;4&lt;/text&gt;&lt;text x=&quot;460&quot; y=&quot;296&quot; class=&quot;mut&quot;&gt;4,5&lt;/text&gt;&lt;/g&gt;
+   &lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;end&quot;&gt;&lt;text x=&quot;54&quot; y=&quot;284&quot; class=&quot;mut&quot;&gt;2&lt;/text&gt;&lt;text x=&quot;54&quot; y=&quot;214&quot; class=&quot;mut&quot;&gt;4&lt;/text&gt;&lt;text x=&quot;54&quot; y=&quot;144&quot; class=&quot;mut&quot;&gt;6&lt;/text&gt;&lt;text x=&quot;54&quot; y=&quot;74&quot; class=&quot;mut&quot;&gt;8&lt;/text&gt;&lt;/g&gt;
+   &lt;text x=&quot;260&quot; y=&quot;314&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; class=&quot;mut&quot;&gt;indice di indipendenza della banca centrale&lt;/text&gt;
+   &lt;text x=&quot;66&quot; y=&quot;26&quot; font-size=&quot;12&quot; class=&quot;mut&quot;&gt;inflazione media 1955–88 (%)&lt;/text&gt;
+   &lt;line x1=&quot;110&quot; y1=&quot;77&quot; x2=&quot;410&quot; y2=&quot;248.5&quot; stroke=&quot;var(--brick)&quot; stroke-width=&quot;2&quot;/&gt;
+   &lt;g fill=&quot;var(--slate)&quot;&gt;&lt;circle cx=&quot;160&quot; cy=&quot;52.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;110&quot; cy=&quot;84&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;185&quot; cy=&quot;94.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;210&quot; cy=&quot;115.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;210&quot; cy=&quot;126&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;210&quot; cy=&quot;136.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;260&quot; cy=&quot;122.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;260&quot; cy=&quot;178.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;260&quot; cy=&quot;192.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;260&quot; cy=&quot;203&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;210&quot; cy=&quot;206.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;360&quot; cy=&quot;206.5&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;410&quot; cy=&quot;238&quot; r=&quot;4.5&quot;/&gt;&lt;circle cx=&quot;410&quot; cy=&quot;245&quot; r=&quot;4.5&quot;/&gt;&lt;/g&gt;
+   &lt;g font-size=&quot;10.5&quot;&gt;&lt;text x=&quot;168&quot; y=&quot;56&quot;&gt;SPA&lt;/text&gt;&lt;text x=&quot;90&quot; y=&quot;88&quot;&gt;NZ&lt;/text&gt;&lt;text x=&quot;193&quot; y=&quot;98&quot;&gt;ITA&lt;/text&gt;&lt;text x=&quot;218&quot; y=&quot;119&quot;&gt;UK&lt;/text&gt;&lt;text x=&quot;218&quot; y=&quot;129&quot;&gt;AUS&lt;/text&gt;&lt;text x=&quot;218&quot; y=&quot;140&quot;&gt;FRA/NOR/SWE&lt;/text&gt;&lt;text x=&quot;268&quot; y=&quot;126&quot;&gt;DEN&lt;/text&gt;&lt;text x=&quot;268&quot; y=&quot;182&quot;&gt;JAP&lt;/text&gt;&lt;text x=&quot;268&quot; y=&quot;196&quot;&gt;CAN&lt;/text&gt;&lt;text x=&quot;268&quot; y=&quot;207&quot;&gt;NET&lt;/text&gt;&lt;text x=&quot;182&quot; y=&quot;210&quot;&gt;BEL&lt;/text&gt;&lt;text x=&quot;368&quot; y=&quot;210&quot;&gt;USA&lt;/text&gt;&lt;text x=&quot;418&quot; y=&quot;236&quot;&gt;SWI&lt;/text&gt;&lt;text x=&quot;418&quot; y=&quot;250&quot;&gt;GER&lt;/text&gt;&lt;/g&gt;
+  &lt;/svg&gt;
+  &lt;figcaption&gt;Ridisegno approssimato della slide 30 (fonte: Alesina e Summers, 1993; 16 Paesi OCSE). Più indipendenza, meno inflazione media: Germania e Svizzera in basso a destra, Spagna, Nuova Zelanda e Italia in alto a sinistra.&lt;/figcaption&gt;
+ &lt;/figure&gt;
+
+ &lt;h3&gt;Correlazione o causalità?&lt;/h3&gt;
+ &lt;p&gt;La correlazione negativa è chiara, ma potrebbe non essere causale &lt;span class=&quot;sl&quot;&gt;slide 31&lt;/span&gt;. Paesi con una forte avversione culturale all&#x27;inflazione (la Germania dopo l&#x27;iperinflazione degli anni Venti) potrebbero sia scegliere una banca centrale indipendente &lt;i&gt;sia&lt;/i&gt; avere bassa inflazione per altri motivi.&lt;/p&gt;
+ &lt;details&gt;&lt;summary&gt;Le parole tecniche dell&#x27;econometria, spiegate&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;
+  &lt;p&gt;&lt;b&gt;Endogeneity&lt;/b&gt; (endogeneità): la variabile «causa» (CBI) dipende essa stessa dal risultato o da fattori comuni non osservati, quindi la correlazione non misura l&#x27;effetto causale.&lt;/p&gt;
+  &lt;p&gt;&lt;b&gt;Country fixed effects&lt;/b&gt; (effetti fissi di Paese): si confronta ogni Paese con se stesso nel tempo, eliminando le caratteristiche stabili come la cultura o le istituzioni.&lt;/p&gt;
+  &lt;p&gt;&lt;b&gt;Instrumental variables&lt;/b&gt; (variabili strumentali): si usa una variabile che influenza la CBI ma non direttamente l&#x27;inflazione, per isolare la parte «esogena» della variazione. Corregge anche l&#x27;errore di misura dell&#x27;indice.&lt;/p&gt;
+ &lt;/div&gt;&lt;/details&gt;
+ &lt;div class=&quot;key&quot;&gt;Crowe e Meade (2008) trovano che, con effetti fissi di Paese, la CBI &lt;b&gt;riduce&lt;/b&gt; l&#x27;inflazione e che il risultato regge ai controlli per endogeneità ed errore di misura. Trovano anche che una maggiore &lt;b&gt;transparency&lt;/b&gt; porta i privati a usare di più le informazioni della banca centrale nelle proprie previsioni. &lt;span class=&quot;sl&quot;&gt;slide 31&lt;/span&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s5&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;5&lt;/span&gt; Independence e accountability&lt;/h2&gt;
+ &lt;p&gt;La BCE è stata costruita per essere &lt;b&gt;MOLTO&lt;/b&gt; indipendente. Ma allora chi controlla il suo lavoro? A chi risponde? &lt;span class=&quot;sl&quot;&gt;slide 22&lt;/span&gt;&lt;/p&gt;
+ &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Accountability&lt;/b&gt;&lt;br&gt;L&#x27;obbligo di rendere conto: spiegare e giustificare le proprie decisioni davanti a chi ha delegato il potere, che può valutarle. Il governo risponde agli elettori, quindi non può delegare potere senza mantenere un controllo su come viene usato. &lt;b&gt;Indipendenza e accountability sono due facce dello stesso processo di delega.&lt;/b&gt; &lt;span class=&quot;sl&quot;&gt;slide 23&lt;/span&gt;&lt;/div&gt;
+ &lt;h3&gt;Il «contratto di delega»&lt;/h3&gt;
+ &lt;p&gt;Un buon contratto di delega dovrebbe prevedere tre cose &lt;span class=&quot;sl&quot;&gt;slide 24&lt;/span&gt;. Apri ogni voce per vedere come se la cava la BCE &lt;span class=&quot;sl&quot;&gt;slide 25&lt;/span&gt;.&lt;/p&gt;
+ &lt;details&gt;&lt;summary&gt;i) Definizione degli obiettivi&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;&lt;p&gt;&lt;b&gt;Caso BCE:&lt;/b&gt; gli obiettivi del Trattato sono &lt;b&gt;vaghi&lt;/b&gt;. È la BCE stessa a precisare cosa sia la «stabilità dei prezzi» (§10), mentre gli altri obiettivi dell&#x27;art. 3 restano indefiniti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Critica:&lt;/b&gt; il contratto dovrebbe garantire l&#x27;indipendenza degli &lt;i&gt;strumenti&lt;/i&gt;, ma gli &lt;i&gt;obiettivi&lt;/i&gt; non dovrebbero fissarli i politici eletti?&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+ &lt;details&gt;&lt;summary&gt;ii) Verifica del lavoro del delegato&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;&lt;p&gt;Più ampi sono i poteri delegati, più importante è la verifica. &lt;b&gt;Caso BCE:&lt;/b&gt; i governi non valutano la performance. La BCE riferisce &lt;b&gt;trimestralmente al Parlamento europeo&lt;/b&gt; (i &lt;span class=&quot;t-en&quot;&gt;Monetary Dialogues&lt;/span&gt;), ma il Parlamento &lt;b&gt;non ha poteri&lt;/b&gt; sulla BCE: cambiarne lo statuto equivale a modificare il Trattato di Maastricht, quindi serve l&#x27;&lt;b&gt;unanimità&lt;/b&gt; degli Stati. Negli USA, invece, il Congresso può modificare le regole della Fed con legge.&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+ &lt;details&gt;&lt;summary&gt;iii) Decisione sul rinnovo del contratto&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;&lt;p&gt;&lt;b&gt;Caso BCE:&lt;/b&gt; il mandato non è rinnovabile, quindi questa leva non esiste. In compenso la BCE è &lt;b&gt;trasparente&lt;/b&gt;: Monthly Bulletin (oggi Economic Bulletin), conferenze stampa dopo le riunioni, e dal 2015 i resoconti (&lt;span class=&quot;t-en&quot;&gt;accounts&lt;/span&gt;) delle riunioni di politica monetaria. È un&#x27;accountability «informale».&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;svg viewBox=&quot;0 0 460 290&quot; role=&quot;img&quot; aria-label=&quot;Relazione ottimale fra indipendenza e accountability&quot;&gt;
+   &lt;g stroke=&quot;var(--muted)&quot; stroke-width=&quot;1.3&quot;&gt;&lt;path d=&quot;M60 260H440&quot;/&gt;&lt;path d=&quot;M60 260V20&quot;/&gt;&lt;/g&gt;
+   &lt;text x=&quot;440&quot; y=&quot;282&quot; text-anchor=&quot;end&quot; font-size=&quot;12.5&quot; class=&quot;mut&quot;&gt;accountability →&lt;/text&gt;&lt;text x=&quot;40&quot; y=&quot;150&quot; font-size=&quot;12.5&quot; class=&quot;mut&quot; transform=&quot;rotate(-90 40 150)&quot; text-anchor=&quot;middle&quot;&gt;indipendenza →&lt;/text&gt;
+   &lt;path d=&quot;M80 248L420 48&quot; stroke=&quot;var(--ink)&quot; stroke-width=&quot;2&quot;/&gt;
+   &lt;text x=&quot;380&quot; y=&quot;45&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot; text-anchor=&quot;end&quot;&gt;relazione «ottimale»&lt;/text&gt;
+   &lt;path d=&quot;M80 60L80 236L380 60Z&quot; fill=&quot;var(--brick)&quot; opacity=&quot;.07&quot;/&gt;
+   &lt;g font-size=&quot;13&quot;&gt;&lt;circle cx=&quot;110&quot; cy=&quot;70&quot; r=&quot;5&quot; fill=&quot;var(--brick)&quot;/&gt;&lt;text x=&quot;120&quot; y=&quot;75&quot; font-weight=&quot;600&quot;&gt;BCE&lt;/text&gt;
+   &lt;circle cx=&quot;110&quot; cy=&quot;125&quot; r=&quot;5&quot; fill=&quot;var(--slate)&quot;/&gt;&lt;text x=&quot;120&quot; y=&quot;130&quot;&gt;Bundesbank&lt;/text&gt;
+   &lt;circle cx=&quot;250&quot; cy=&quot;152&quot; r=&quot;5&quot; fill=&quot;var(--sage)&quot;/&gt;&lt;text x=&quot;260&quot; y=&quot;157&quot;&gt;Federal Reserve&lt;/text&gt;&lt;/g&gt;
+   &lt;text x=&quot;150&quot; y=&quot;215&quot; font-size=&quot;11&quot; class=&quot;mut&quot;&gt;sopra la retta: troppa indipendenza&lt;/text&gt;&lt;text x=&quot;150&quot; y=&quot;229&quot; font-size=&quot;11&quot; class=&quot;mut&quot;&gt;rispetto al controllo&lt;/text&gt;
+  &lt;/svg&gt;
+  &lt;figcaption&gt;Ridisegno della slide 26. In teoria più indipendenza richiede più accountability. La BCE è la più indipendente fra le grandi banche centrali, con un&#x27;accountability più debole della Fed &lt;span class=&quot;sl&quot;&gt;slide 27&lt;/span&gt;.&lt;/figcaption&gt;
+ &lt;/figure&gt;
+
+ &lt;h3&gt;Davvero meno controllata? Lo studio di Akbik&lt;/h3&gt;
+ &lt;p&gt;Uno studio recente mette in dubbio questa conclusione &lt;span class=&quot;sl&quot;&gt;slide 27–28&lt;/span&gt;. Akbik confronta il controllo parlamentare su BCE e Fed durante il Covid-19 (marzo 2020–marzo 2022), con un&#x27;analisi qualitativa del contenuto di &lt;b&gt;1.014&lt;/b&gt; domande e risposte delle audizioni. Conclusione: i Monetary Dialogues hanno imposto alla BCE uno standard di accountability &lt;b&gt;più alto&lt;/b&gt; di quello imposto dal Congresso alla Fed.&lt;/p&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;svg viewBox=&quot;0 0 500 190&quot; role=&quot;img&quot; aria-label=&quot;Quota delle risposte orientate ad answerability e transparency, BCE e Fed&quot;&gt;
+   &lt;g font-size=&quot;12.5&quot;&gt;&lt;text x=&quot;10&quot; y=&quot;40&quot;&gt;Answerability · BCE&lt;/text&gt;&lt;text x=&quot;10&quot; y=&quot;68&quot;&gt;Answerability · Fed&lt;/text&gt;&lt;text x=&quot;10&quot; y=&quot;118&quot;&gt;Transparency · BCE&lt;/text&gt;&lt;text x=&quot;10&quot; y=&quot;146&quot;&gt;Transparency · Fed&lt;/text&gt;&lt;/g&gt;
+   &lt;line x1=&quot;170&quot; y1=&quot;18&quot; x2=&quot;170&quot; y2=&quot;160&quot; stroke=&quot;var(--muted)&quot;/&gt;
+   &lt;rect x=&quot;170&quot; y=&quot;26&quot; width=&quot;123&quot; height=&quot;20&quot; rx=&quot;3&quot; fill=&quot;var(--brick)&quot;/&gt;&lt;text x=&quot;299&quot; y=&quot;41&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot;&gt;41%&lt;/text&gt;
+   &lt;rect x=&quot;170&quot; y=&quot;54&quot; width=&quot;21&quot; height=&quot;20&quot; rx=&quot;3&quot; fill=&quot;var(--sage)&quot;/&gt;&lt;text x=&quot;197&quot; y=&quot;69&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot;&gt;7%&lt;/text&gt;
+   &lt;rect x=&quot;170&quot; y=&quot;104&quot; width=&quot;132&quot; height=&quot;20&quot; rx=&quot;3&quot; fill=&quot;var(--brick)&quot;/&gt;&lt;text x=&quot;308&quot; y=&quot;119&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot;&gt;44%&lt;/text&gt;
+   &lt;rect x=&quot;170&quot; y=&quot;132&quot; width=&quot;267&quot; height=&quot;20&quot; rx=&quot;3&quot; fill=&quot;var(--sage)&quot;/&gt;&lt;text x=&quot;443&quot; y=&quot;147&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot;&gt;89%&lt;/text&gt;
+   &lt;text x=&quot;170&quot; y=&quot;182&quot; font-size=&quot;11&quot; class=&quot;mut&quot;&gt;quota delle risposte della banca centrale (larghezza ∝ %)&lt;/text&gt;
+  &lt;/svg&gt;
+  &lt;figcaption&gt;&lt;b&gt;Answerability&lt;/b&gt; = giustificare le proprie scelte; &lt;b&gt;transparency&lt;/b&gt; = fornire informazioni. Il presidente della Fed ha ricevuto 3,4 volte più domande (i membri del Congresso fanno domande brevi e dirette). Alla BCE le domande riguardavano soprattutto la politica monetaria: misure non convenzionali 23%, inflation target 22%. Alla Fed lo spettro era più ampio: occupazione e temi sociali 18%, inflazione 13%, vigilanza finanziaria 14%. &lt;span class=&quot;sl&quot;&gt;slide 28&lt;/span&gt;&lt;/figcaption&gt;
+ &lt;/figure&gt;
+ &lt;div class=&quot;extbox&quot;&gt;&lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;Le slide citano l&#x27;articolo come &lt;i&gt;New Political Economy&lt;/i&gt; 31(2), 283–307 (2026); risulta pubblicato online il 22 settembre 2025, in open access (CC BY 4.0). &lt;a href=&quot;https://doi.org/10.1080/13563467.2025.2555354&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;doi.org/10.1080/13563467.2025.2555354&lt;/a&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;div class=&quot;quiz&quot; data-quiz&gt;
+ &lt;h3&gt;Autoverifica · Parte II&lt;/h3&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;2&quot;&gt;&lt;p class=&quot;qq&quot;&gt;1. Nel modello di Barro-Gordon, in equilibrio con aspettative razionali, un governo che punta a una disoccupazione sotto u* ottiene…&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;meno disoccupazione e più inflazione&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;meno disoccupazione senza inflazione&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;la stessa disoccupazione u* e più inflazione&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;I privati anticipano la sorpresa: π = π&lt;sup&gt;e&lt;/sup&gt;, quindi u = u*. Resta solo l&#x27;inflation bias λ·g.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;0&quot;&gt;&lt;p class=&quot;qq&quot;&gt;2. «Time inconsistency» significa che…&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;una politica ottimale da annunciare non è più ottimale da attuare quando le aspettative sono fissate&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;le decisioni monetarie hanno effetti con ritardo&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;governo e banca centrale hanno orizzonti diversi&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;È il problema di credibilità individuato da Kydland e Prescott (1977): l&#x27;annuncio «inflazione zero» non è credibile se poi conviene tradirlo.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;3. Perché la correlazione di Alesina e Summers non basta a dimostrare che la CBI riduce l&#x27;inflazione?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Perché il campione ha solo Paesi europei&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Per endogeneità: fattori comuni (es. cultura anti-inflazione) possono causare sia CBI sia bassa inflazione&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché l&#x27;indice di CBI è sempre uguale a 1&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Crowe e Meade (2008) affrontano il problema con effetti fissi di Paese e variabili strumentali, e l&#x27;effetto resta.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;4. Quale affermazione sull&#x27;accountability della BCE è corretta secondo le slide?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Il Parlamento europeo può modificare lo statuto della BCE a maggioranza&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;La BCE riferisce al Parlamento europeo, che però non ha poteri su di essa&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;I governi valutano ogni anno la performance della BCE&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Modificare lo statuto equivale a modificare il Trattato: serve l&#x27;unanimità degli Stati.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;2&quot;&gt;&lt;p class=&quot;qq&quot;&gt;5. Cosa conclude Akbik confrontando BCE e Fed nel periodo Covid?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;La Fed ha ricevuto meno domande&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Il Congresso è stato più esigente sull&#x27;answerability&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;I Monetary Dialogues hanno imposto alla BCE uno standard di accountability più alto&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;La BCE ha dato più risposte giustificative (41% contro 7%), pur ricevendo 3,4 volte meno domande.&lt;/div&gt;&lt;/div&gt;
+ &lt;button class=&quot;btn reset&quot;&gt;Ricomincia il quiz&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- ============ PARTE III ============ --&gt;
+&lt;div class=&quot;part p3&quot;&gt;
+&lt;div class=&quot;part-head&quot;&gt;&lt;div class=&quot;kicker&quot;&gt;Parte III&lt;/div&gt;&lt;h2&gt;La BCE all&#x27;opera&lt;/h2&gt;&lt;p&gt;Si comporta davvero da banca centrale «conservative»? Quali nuovi compiti ha? Come si decide fra Paesi in condizioni diverse?&lt;/p&gt;&lt;/div&gt;
+
+&lt;section id=&quot;s6&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;6&lt;/span&gt; Una banca centrale «conservative»?&lt;/h2&gt;
+ &lt;p&gt;La creazione della BCE fu dominata dalla paura dell&#x27;&lt;span class=&quot;t-en&quot;&gt;inflation bias&lt;/span&gt;, da cui l&#x27;idea di una BCE &lt;span class=&quot;t-en&quot;&gt;conservative&lt;/span&gt;: importanza prioritaria alla stabilità dei prezzi, trascurando se necessario la stabilizzazione di produzione e occupazione &lt;span class=&quot;sl&quot;&gt;slide 29&lt;/span&gt;. Due domande:&lt;/p&gt;
+ &lt;ol&gt;&lt;li&gt;L&#x27;indipendenza porta davvero meno inflazione? → sì, vedi §4.&lt;/li&gt;&lt;li&gt;La BCE si comporta davvero in modo più conservative della Fed? → questa sezione.&lt;/li&gt;&lt;/ol&gt;
+
+ &lt;h3&gt;Primo indizio: i tassi di policy&lt;/h3&gt;
+ &lt;p&gt;Scorri gli anni per confrontare i tassi ufficiali &lt;span class=&quot;sl&quot;&gt;slide 32&lt;/span&gt;.&lt;/p&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;svg id=&quot;rates&quot; viewBox=&quot;0 0 540 250&quot; role=&quot;img&quot; aria-label=&quot;Tassi di policy di BCE e Fed, 1999-2025, stilizzati&quot;&gt;&lt;/svg&gt;
+  &lt;div class=&quot;ctrl&quot;&gt;&lt;label for=&quot;rY&quot;&gt;Anno&lt;/label&gt;&lt;input id=&quot;rY&quot; type=&quot;range&quot; min=&quot;1999&quot; max=&quot;2025&quot; step=&quot;1&quot; value=&quot;2003&quot;&gt;&lt;output id=&quot;rYo&quot;&gt;&lt;/output&gt;&lt;/div&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;div&gt;BCE: &lt;b id=&quot;rE&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Fed: &lt;b id=&quot;rU&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div id=&quot;rN&quot; style=&quot;flex-basis:100%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;figcaption&gt;Valori di fine anno &lt;b&gt;approssimati&lt;/b&gt; letti dal grafico BIS della slide 32, solo per l&#x27;andamento. &lt;span style=&quot;color:var(--slate)&quot;&gt;■&lt;/span&gt; BCE · &lt;span style=&quot;color:var(--brick)&quot;&gt;■&lt;/span&gt; Fed.&lt;/figcaption&gt;
+ &lt;/figure&gt;
+ &lt;div class=&quot;grid2&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Cosa si osserva&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;La Fed reagisce di più al rallentamento del 2001, tenendo i tassi «troppo bassi troppo a lungo».&lt;/li&gt;&lt;li&gt;Reagisce in modo più netto al boom 2004–06 e alla recessione 2007–08.&lt;/li&gt;&lt;li&gt;Dopo il COVID ha spazio per alzare i tassi mentre l&#x27;economia si riprende.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;I numeri (1999–2021)&lt;/h4&gt;&lt;div class=&quot;tablewrap&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;media&lt;/th&gt;&lt;th&gt;dev. standard&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fed&lt;/td&gt;&lt;td&gt;1,9%&lt;/td&gt;&lt;td&gt;&lt;b&gt;2,0%&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;BCE&lt;/td&gt;&lt;td&gt;1,8%&lt;/td&gt;&lt;td&gt;&lt;b&gt;1,5%&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;p class=&quot;note&quot;&gt;Stessa media, ma la Fed muove i tassi di più: è più &lt;b&gt;attivista&lt;/b&gt;. La deviazione standard misura quanto un valore oscilla intorno alla sua media.&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;h3&gt;Secondo indizio: tassi e output gap&lt;/h3&gt;
+ &lt;p&gt;Confrontare i tassi ha senso solo se le fasi cicliche di area euro e USA sono simili. La misura della fase ciclica è l&#x27;&lt;span class=&quot;t-en&quot;&gt;output gap&lt;/span&gt; &lt;span class=&quot;sl&quot;&gt;slide 33&lt;/span&gt;:&lt;/p&gt;
+ &lt;div class=&quot;formula&quot;&gt;OG = (GDP − GDP&lt;sub&gt;pot&lt;/sub&gt;) / GDP&lt;sub&gt;pot&lt;/sub&gt;&lt;small&gt;GDP&lt;sub&gt;pot&lt;/sub&gt; = &lt;span class=&quot;t-en&quot;&gt;potential GDP&lt;/span&gt;, il PIL ottenibile con un uso &lt;i&gt;normale&lt;/i&gt; di lavoro e capitale, dato il livello di produttività totale dei fattori: il PIL depurato dal ciclo.&lt;/small&gt;&lt;/div&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;ctrl&quot;&gt;&lt;label for=&quot;ogY&quot;&gt;PIL effettivo&lt;/label&gt;&lt;input id=&quot;ogY&quot; type=&quot;range&quot; min=&quot;90&quot; max=&quot;110&quot; step=&quot;0.5&quot; value=&quot;97&quot;&gt;&lt;output id=&quot;ogYo&quot;&gt;&lt;/output&gt;
+  &lt;label for=&quot;ogP&quot;&gt;PIL potenziale&lt;/label&gt;&lt;input id=&quot;ogP&quot; type=&quot;range&quot; min=&quot;95&quot; max=&quot;105&quot; step=&quot;0.5&quot; value=&quot;100&quot;&gt;&lt;output id=&quot;ogPo&quot;&gt;&lt;/output&gt;&lt;/div&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Output gap: &lt;b id=&quot;ogR&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div id=&quot;ogM&quot; style=&quot;flex:1&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;p&gt;Dai grafici OCSE 1999–2020 (Figure 9.3 e 9.4) &lt;span class=&quot;sl&quot;&gt;slide 34&lt;/span&gt;:&lt;/p&gt;
+ &lt;ul&gt;
+  &lt;li&gt;la BCE &lt;b&gt;reagisce&lt;/b&gt; all&#x27;output gap, quindi dà un certo peso alla stabilizzazione della produzione;&lt;/li&gt;
+  &lt;li&gt;la Fed reagisce &lt;b&gt;più forte&lt;/b&gt; ai cali dell&#x27;output gap e sembra dare più peso alla stabilizzazione: in questo senso la BCE è più conservative;&lt;/li&gt;
+  &lt;li&gt;la Fed potrebbe aver tenuto i tassi troppo bassi nel 2002–05.&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;div class=&quot;key&quot;&gt;Conclusione &lt;span class=&quot;sl&quot;&gt;slide 35&lt;/span&gt;: la BCE appare più conservative della Fed (più peso ai prezzi, più cautela verso il ciclo). &lt;b&gt;Questo non significa che la Fed abbia fatto politiche migliori&lt;/b&gt;: c&#x27;è consenso che la sua politica del 2001–04 sia stata troppo espansiva troppo a lungo, alimentando il boom immobiliare e dei consumi finito in modo spettacolare nel 2007.&lt;/div&gt;
+
+ &lt;h3&gt;Terzo indizio: il quantitative easing&lt;/h3&gt;
+ &lt;p&gt;Altre informazioni vengono dalle misure &lt;span class=&quot;t-en&quot;&gt;non-standard&lt;/span&gt; &lt;span class=&quot;sl&quot;&gt;slide 36–39&lt;/span&gt;. Dopo la crisi finanziaria l&#x27;inflazione è rimasta bassa, a tratti negativa (&lt;span class=&quot;t-en&quot;&gt;deflation&lt;/span&gt;, calo generalizzato dei prezzi), nel 2009, nel 2015 e nel 2020. Le pressioni deflazionistiche hanno spinto i tassi nominali verso &lt;b&gt;zero&lt;/b&gt;, dove non si può più scendere di molto.&lt;/p&gt;
+ &lt;div class=&quot;steps&quot; data-steps&gt;
+  &lt;div class=&quot;step&quot;&gt;&lt;h4&gt;1 · Il problema&lt;/h4&gt;&lt;p&gt;Con tassi già a zero la banca centrale perde il suo strumento principale, ma deve comunque stimolare l&#x27;economia per &lt;b&gt;evitare la deflazione&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; hidden&gt;&lt;h4&gt;2 · Lo strumento: QE&lt;/h4&gt;&lt;p&gt;Il &lt;span class=&quot;t-en&quot;&gt;quantitative easing&lt;/span&gt; (QE, «allentamento quantitativo») consiste nell&#x27;acquisto su larga scala di attività finanziarie, fra cui &lt;b&gt;titoli di Stato&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; hidden&gt;&lt;h4&gt;3 · L&#x27;effetto sulla liquidità&lt;/h4&gt;&lt;p&gt;Pagando i titoli, la banca centrale crea &lt;span class=&quot;t-en&quot;&gt;money base&lt;/span&gt; (base monetaria) = &lt;b&gt;circolante + depositi delle banche commerciali presso la banca centrale&lt;/b&gt;. Aumenta quindi la liquidità del sistema.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; hidden&gt;&lt;h4&gt;4 · Il bilancio si gonfia&lt;/h4&gt;&lt;p&gt;I titoli comprati finiscono all&#x27;&lt;b&gt;attivo&lt;/b&gt; del bilancio della banca centrale, che quindi cresce. Per questo la dimensione del bilancio misura quanto è stato aggressivo il QE.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bar&quot;&gt;&lt;span class=&quot;step-count&quot;&gt;&lt;/span&gt;&lt;button class=&quot;btn prev&quot;&gt;← Indietro&lt;/button&gt;&lt;button class=&quot;btn next&quot;&gt;Avanti →&lt;/button&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;svg viewBox=&quot;0 0 470 290&quot; role=&quot;img&quot; aria-label=&quot;Bilanci di Fed e BCE 2004-2017, migliaia di miliardi&quot;&gt;
+   &lt;g stroke=&quot;var(--rule)&quot; stroke-dasharray=&quot;2 3&quot;&gt;&lt;path d=&quot;M60 215H440&quot;/&gt;&lt;path d=&quot;M60 170H440&quot;/&gt;&lt;path d=&quot;M60 125H440&quot;/&gt;&lt;path d=&quot;M60 80H440&quot;/&gt;&lt;path d=&quot;M60 35H440&quot;/&gt;&lt;/g&gt;
+   &lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M60 260H440&quot;/&gt;&lt;path d=&quot;M60 260V30&quot;/&gt;&lt;/g&gt;
+   &lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;end&quot;&gt;&lt;text x=&quot;54&quot; y=&quot;264&quot; class=&quot;mut&quot;&gt;0&lt;/text&gt;&lt;text x=&quot;54&quot; y=&quot;174&quot; class=&quot;mut&quot;&gt;2&lt;/text&gt;&lt;text x=&quot;54&quot; y=&quot;84&quot; class=&quot;mut&quot;&gt;4&lt;/text&gt;&lt;/g&gt;
+   &lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;middle&quot;&gt;&lt;text x=&quot;60&quot; y=&quot;278&quot; class=&quot;mut&quot;&gt;2004&lt;/text&gt;&lt;text x=&quot;172&quot; y=&quot;278&quot; class=&quot;mut&quot;&gt;2008&lt;/text&gt;&lt;text x=&quot;284&quot; y=&quot;278&quot; class=&quot;mut&quot;&gt;2012&lt;/text&gt;&lt;text x=&quot;396&quot; y=&quot;278&quot; class=&quot;mut&quot;&gt;2016&lt;/text&gt;&lt;/g&gt;
+   &lt;text x=&quot;66&quot; y=&quot;26&quot; font-size=&quot;12&quot; class=&quot;mut&quot;&gt;migliaia di miliardi ($ o €)&lt;/text&gt;
+   &lt;polyline fill=&quot;none&quot; stroke=&quot;var(--brick)&quot; stroke-width=&quot;2.4&quot; points=&quot;60,226 88,224 116,223 144,222 192,220 197,161 214,170 228,161 250,157 270,132 284,130 309,132 362,58 438,60&quot;/&gt;
+   &lt;polyline fill=&quot;none&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2.4&quot; points=&quot;60,224 116,215 144,208 172,197 194,170 214,179 242,175 270,170 290,125 298,121 326,152 354,166 368,166 396,134 438,71&quot;/&gt;
+   &lt;text x=&quot;330&quot; y=&quot;52&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--brick)&quot;&gt;Fed&lt;/text&gt;&lt;text x=&quot;400&quot; y=&quot;100&quot; font-size=&quot;12.5&quot; font-weight=&quot;600&quot; style=&quot;fill:var(--slate)&quot;&gt;BCE&lt;/text&gt;
+   &lt;g font-size=&quot;10.5&quot; class=&quot;mut&quot;&gt;&lt;text x=&quot;300&quot; y=&quot;185&quot; class=&quot;mut&quot;&gt;2013–14: il bilancio BCE&lt;/text&gt;&lt;text x=&quot;300&quot; y=&quot;198&quot; class=&quot;mut&quot;&gt;scende mentre cala l&#x27;inflazione&lt;/text&gt;&lt;/g&gt;
+  &lt;/svg&gt;
+  &lt;figcaption&gt;Andamento stilizzato della Figure 8.5 (slide 40; fonte ECB e Federal Reserve).&lt;/figcaption&gt;
+ &lt;/figure&gt;
+ &lt;ul&gt;
+  &lt;li&gt;&lt;b&gt;Fed più rapida e aggressiva&lt;/b&gt;: secondo la slide il QE parte da fine 2012. Il bilancio BCE invece &lt;b&gt;scende&lt;/b&gt; nel 2013–14, proprio mentre l&#x27;inflazione cala &lt;span class=&quot;sl&quot;&gt;slide 43&lt;/span&gt;.&lt;/li&gt;
+  &lt;li&gt;La BCE avvia il QE solo nel &lt;b&gt;2015&lt;/b&gt;. Ma i contesti sono diversi: nell&#x27;area euro i fondi arrivano all&#x27;economia reale soprattutto tramite le &lt;b&gt;banche&lt;/b&gt;, negli USA tramite i &lt;b&gt;mercati finanziari&lt;/b&gt;. Per questo la BCE aveva puntato prima sul credito alle banche: nel 2016 il prestito alle istituzioni finanziarie è una quota rilevante del suo attivo &lt;span class=&quot;sl&quot;&gt;slide 41&lt;/span&gt;.&lt;/li&gt;
+  &lt;li&gt;Una volta partito il QE, l&#x27;attivo BCE supera quello della Fed; durante la &lt;b&gt;pandemia&lt;/b&gt; entrambe lo espandono moltissimo. In rapporto al PIL il bilancio dell&#x27;Eurosistema arriva intorno al 70% nel 2022, quello della Fed sotto il 40% &lt;span class=&quot;sl&quot;&gt;slide 42&lt;/span&gt;.&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;p class=&quot;note&quot;&gt;Contesto: la Fed aveva già fatto grandi acquisti dal 2008 (si vede il salto nel grafico); il programma avviato a fine 2012 è il terzo. Il grafico della slide 41 confronta Fed, Bank of England, Bank of Japan, BCE e Banca nazionale svizzera (Credit Suisse, 2017).&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s7&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;7&lt;/span&gt; Nuovi compiti oltre la stabilità dei prezzi&lt;/h2&gt;
+ &lt;p&gt;Le banche centrali moderne hanno responsabilità più ampie &lt;span class=&quot;sl&quot;&gt;slide 44&lt;/span&gt;: agiscono nella vigilanza &lt;span class=&quot;t-en&quot;&gt;macro- and micro-prudential&lt;/span&gt; e nella &lt;span class=&quot;t-en&quot;&gt;crisis management&lt;/span&gt;, e alcune hanno adottato misure non convenzionali. I critici dicono che hanno &lt;b&gt;allargato troppo il mandato&lt;/b&gt;, sconfinando nella politica fiscale ed economica e influenzando la distribuzione di reddito e ricchezza: ambiti che richiederebbero più legittimazione democratica. Si riapre così il dibattito sulla &lt;b&gt;portata dell&#x27;indipendenza&lt;/b&gt; (discorso di Yves Mersch, 2017).&lt;/p&gt;
+ &lt;h4&gt;I nuovi compiti della BCE dopo le crisi finanziaria e del debito sovrano &lt;span class=&quot;sl&quot;&gt;slide 45&lt;/span&gt;&lt;/h4&gt;
+ &lt;ul&gt;
+  &lt;li&gt;&lt;b&gt;vigilanza prudenziale diretta&lt;/b&gt; sulle banche significative;&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;strumenti macroprudenziali&lt;/b&gt; in aggiunta a quelli microprudenziali;&lt;/li&gt;
+  &lt;li&gt;partecipazione alla &lt;b&gt;gestione delle crisi&lt;/b&gt;;&lt;/li&gt;
+  &lt;li&gt;raccordo con la Commissione nei programmi di assistenza tramite &lt;span class=&quot;t-en&quot;&gt;ESM&lt;/span&gt; (&lt;em&gt;European Stability Mechanism&lt;/em&gt;, il fondo permanente salva-Stati) ed &lt;span class=&quot;t-en&quot;&gt;EFSF&lt;/span&gt; (&lt;em&gt;European Financial Stability Facility&lt;/em&gt;, il suo predecessore temporaneo).&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;div class=&quot;tablewrap&quot;&gt;&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;Microprudential supervision&lt;/th&gt;&lt;th&gt;Macroprudential policy&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Oggetto&lt;/td&gt;&lt;td&gt;la singola istituzione finanziaria&lt;/td&gt;&lt;td&gt;il sistema finanziario nel suo insieme&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Obiettivo&lt;/td&gt;&lt;td&gt;resilienza di ogni banca&lt;/td&gt;&lt;td&gt;resilienza ai rischi sistemici&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Esempi&lt;/td&gt;&lt;td&gt;requisiti di capitale della banca X, ispezioni&lt;/td&gt;&lt;td&gt;riserve di capitale anticicliche, buffer per rischio sistemico&lt;/td&gt;&lt;/tr&gt;
+ &lt;/table&gt;&lt;/div&gt;
+ &lt;div class=&quot;key&quot;&gt;Le due politiche sono complementari, ma i mandati di &lt;b&gt;politica monetaria, politica macroprudenziale e vigilanza microprudenziale restano separati&lt;/b&gt;: per esempio, il Governing Council tiene riunioni distinte (§1).&lt;/div&gt;
+ &lt;p class=&quot;extbox&quot;&gt;&lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;I poteri macroprudenziali della BCE derivano dal regolamento sul Meccanismo di vigilanza unico (SSM), operativo dal 4 novembre 2014: la BCE può imporre buffer di capitale più severi di quelli nazionali e fornisce supporto analitico all&#x27;ESRB. &lt;a href=&quot;https://www.ecb.europa.eu/ecb/orga/tasks/stability/tasks/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB – Tasks on financial stability&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s8&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;8&lt;/span&gt; Interesse nazionale contro interesse dell&#x27;Unione&lt;/h2&gt;
+ &lt;p&gt;Divergenze, istituzioni diverse e soprattutto &lt;span class=&quot;t-en&quot;&gt;asymmetric shocks&lt;/span&gt; (shock che colpiscono i Paesi in modo diverso) fanno sì che i Paesi desiderino politiche monetarie diverse. È il tema centrale della teoria delle &lt;span class=&quot;t-en&quot;&gt;optimum currency areas&lt;/span&gt;, che il corso tratta in altre lezioni. Gli interessi nazionali possono prevalere nelle decisioni? &lt;span class=&quot;sl&quot;&gt;slide 46&lt;/span&gt;&lt;/p&gt;
+ &lt;div class=&quot;def&quot;&gt;&lt;b&gt;Niente voto ponderato&lt;/b&gt;&lt;br&gt;Nel Governing Council le decisioni di politica monetaria non usano il voto a maggioranza qualificata. Il motivo sta nel Trattato: un voto ponderato per peso economico suggerirebbe che i membri &lt;b&gt;rappresentano interessi nazionali&lt;/b&gt;, mentre devono badare all&#x27;area euro nel suo insieme, non al Paese da cui provengono.&lt;/div&gt;
+ &lt;h3&gt;Il sistema di rotazione&lt;/h3&gt;
+ &lt;p&gt;Per mantenere il Governing Council capace di decidere con l&#x27;aumentare dei membri, i Trattati prevedevano una &lt;b&gt;rotazione&lt;/b&gt; quando i governatori superano 18. È scattata con l&#x27;ingresso della Lituania nel 2015, secondo le regole decise dal Governing Council nel dicembre 2002 &lt;span class=&quot;sl&quot;&gt;slide 47–48&lt;/span&gt;.&lt;/p&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;button class=&quot;btn on&quot; id=&quot;rot20&quot;&gt;Esempio slide: 20 Stati&lt;/button&gt;&lt;button class=&quot;btn&quot; id=&quot;rot21&quot;&gt;Dal 2026: 21 Stati&lt;/button&gt;&lt;/div&gt;
+  &lt;svg id=&quot;rot&quot; viewBox=&quot;0 0 520 280&quot; role=&quot;img&quot; aria-label=&quot;Rotazione dei diritti di voto nel Governing Council&quot;&gt;&lt;/svg&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Gruppo 1: &lt;b id=&quot;rotA&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Gruppo 2: &lt;b id=&quot;rotB&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;figcaption id=&quot;rotC&quot;&gt;&lt;/figcaption&gt;
+ &lt;/figure&gt;
+ &lt;ul&gt;
+  &lt;li&gt;I 6 membri dell&#x27;Executive Board votano &lt;b&gt;sempre&lt;/b&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;Gruppo 1&lt;/b&gt;: i 5 Paesi «più grandi» per economia e settore finanziario (Germania, Francia, Italia, Spagna, Paesi Bassi) condividono &lt;b&gt;4 voti&lt;/b&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;Gruppo 2&lt;/b&gt;: gli altri condividono &lt;b&gt;11 voti&lt;/b&gt;. Totale: 21 voti.&lt;/li&gt;
+  &lt;li&gt;Con due soli gruppi la frequenza di voto è simile: 4/5 = 0,8 e 11/15 = 0,73 &lt;span class=&quot;sl&quot;&gt;slide 49&lt;/span&gt;.&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Il confronto con il FOMC&lt;/h4&gt;&lt;p&gt;Secondo la slide 49 il FOMC della Fed funziona in modo simile: 12 membri, 7 con voto permanente e 5 rappresentanti delle Federal Reserve Bank regionali; la rotazione è &lt;b&gt;annuale&lt;/b&gt;, non mensile come nella BCE.&lt;/p&gt;
+ &lt;p&gt;&lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt; Precisazione dalla Fed: i 7 membri permanenti sono i governatori del Board (nominati dal Presidente USA e confermati dal Senato). Dei 5 presidenti di Reserve Bank, quello di New York vota sempre; gli altri 4 voti ruotano ogni anno fra gli 11 presidenti restanti. &lt;a href=&quot;https://www.federalreserve.gov/monetarypolicy/fomc.htm&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;federalreserve.gov – About the FOMC&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s9&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;9&lt;/span&gt; La Taylor rule e il tasso «desiderato» di ogni Paese&lt;/h2&gt;
+ &lt;p&gt;Che tasso sceglierebbe ogni Paese se fosse indipendente? Si può stimare con la &lt;b&gt;Taylor rule&lt;/b&gt; &lt;span class=&quot;sl&quot;&gt;slide 50&lt;/span&gt;.&lt;/p&gt;
+ &lt;h3&gt;La regola originale (Taylor, 1993)&lt;/h3&gt;
+ &lt;div class=&quot;formula&quot;&gt;r = p + 0,5·y + 0,5·(p − 2) + 2&lt;small&gt;r = federal funds rate (il tasso overnight a cui le banche si prestano le riserve, obiettivo del FOMC) · p = inflazione degli ultimi 4 trimestri · y = 100·(Y − Y*)/Y*, scostamento % del PIL reale dal trend · 2 = tasso reale di lungo periodo · 2 = obiettivo di inflazione&lt;/small&gt;&lt;/div&gt;
+ &lt;p&gt;Taylor mostra che questa regola semplice riproduce bene il federal funds rate effettivo del 1987–1992 &lt;span class=&quot;sl&quot;&gt;slide 51–53&lt;/span&gt;. Nota: il tasso sale di 1,5 punti per ogni punto di inflazione in più (1 + 0,5), quindi il tasso &lt;i&gt;reale&lt;/i&gt; aumenta. È il cosiddetto «Taylor principle».&lt;/p&gt;
+ &lt;h3&gt;La forma generale&lt;/h3&gt;
+ &lt;div class=&quot;formula&quot;&gt;r*&lt;sub&gt;t&lt;/sub&gt; = ρ + ṗ + a·(ṗ&lt;sub&gt;t&lt;/sub&gt; − ṗ*) + b·x&lt;sub&gt;t&lt;/sub&gt;&lt;small&gt;r* = tasso desiderato · ρ = tasso reale di lungo periodo · ṗ* = obiettivo di inflazione · x = output gap · a, b = reattività a inflazione e ciclo&lt;/small&gt;&lt;/div&gt;
+ &lt;p&gt;Calcola un tasso con la regola &lt;span class=&quot;sl&quot;&gt;slide 54&lt;/span&gt;:&lt;/p&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;ctrl&quot;&gt;
+   &lt;label for=&quot;tP&quot;&gt;Inflazione ṗ (%)&lt;/label&gt;&lt;input id=&quot;tP&quot; type=&quot;range&quot; min=&quot;-2&quot; max=&quot;10&quot; step=&quot;0.1&quot; value=&quot;2&quot;&gt;&lt;output id=&quot;tPo&quot;&gt;&lt;/output&gt;
+   &lt;label for=&quot;tX&quot;&gt;Output gap x (%)&lt;/label&gt;&lt;input id=&quot;tX&quot; type=&quot;range&quot; min=&quot;-8&quot; max=&quot;5&quot; step=&quot;0.1&quot; value=&quot;0&quot;&gt;&lt;output id=&quot;tXo&quot;&gt;&lt;/output&gt;
+   &lt;label for=&quot;tR&quot;&gt;Tasso reale ρ (%)&lt;/label&gt;&lt;input id=&quot;tR&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;4&quot; step=&quot;0.1&quot; value=&quot;2&quot;&gt;&lt;output id=&quot;tRo&quot;&gt;&lt;/output&gt;
+   &lt;label for=&quot;tT&quot;&gt;Obiettivo ṗ* (%)&lt;/label&gt;&lt;input id=&quot;tT&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;4&quot; step=&quot;0.1&quot; value=&quot;2&quot;&gt;&lt;output id=&quot;tTo&quot;&gt;&lt;/output&gt;
+   &lt;label for=&quot;tA&quot;&gt;Coefficiente a&lt;/label&gt;&lt;input id=&quot;tA&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;2&quot; step=&quot;0.1&quot; value=&quot;0.5&quot;&gt;&lt;output id=&quot;tAo&quot;&gt;&lt;/output&gt;
+   &lt;label for=&quot;tB&quot;&gt;Coefficiente b&lt;/label&gt;&lt;input id=&quot;tB&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;1.5&quot; step=&quot;0.1&quot; value=&quot;0.5&quot;&gt;&lt;output id=&quot;tBo&quot;&gt;&lt;/output&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;div style=&quot;font-size:1.05rem&quot;&gt;Tasso desiderato r* = &lt;b id=&quot;tOut&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div id=&quot;tDec&quot; style=&quot;flex:1&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;p class=&quot;note&quot;&gt;Con a = b = 0,5, ρ = 2 e ṗ* = 2 hai la regola di Taylor (1993). La Tabella 9.1 delle slide usa invece a = 1,5 e b = 0,5.&lt;/p&gt;
+ &lt;/div&gt;
+
+ &lt;h3&gt;I tassi desiderati nell&#x27;area euro (2010)&lt;/h3&gt;
+ &lt;p&gt;La Tabella 9.1 &lt;span class=&quot;sl&quot;&gt;slide 55–56&lt;/span&gt; applica la regola a 12 Paesi: i tassi desiderati vanno da 0 (Irlanda, Finlandia) a quasi 4% (Grecia). La BCE calcola un tasso desiderato medio per l&#x27;area (1,41%), e molti Paesi sono prevedibilmente poco entusiasti delle sue decisioni.&lt;/p&gt;
+ &lt;figure class=&quot;fig&quot;&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;button class=&quot;btn on&quot; id=&quot;ebOff&quot;&gt;Solo i 12 governatori&lt;/button&gt;&lt;button class=&quot;btn&quot; id=&quot;ebOn&quot;&gt;+ Executive Board (6 voti a 1,41)&lt;/button&gt;&lt;/div&gt;
+  &lt;svg id=&quot;tay&quot; viewBox=&quot;0 0 540 330&quot; role=&quot;img&quot; aria-label=&quot;Tassi desiderati per Paese, peso economico e distribuzione dei voti&quot;&gt;&lt;/svg&gt;
+  &lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Mediana dei voti: &lt;b id=&quot;tayMed&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Media ponderata per peso economico: &lt;b&gt;1,42%&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;figcaption&gt;Sopra: ogni punto è un Paese (asse x = tasso desiderato, asse y = peso economico relativo). Sotto: voti per intervallo di tasso, come nella slide 57. La media ponderata è calcolata da me con i dati della Tabella 9.1 e coincide quasi con l&#x27;1,41% attribuito all&#x27;Executive Board.&lt;/figcaption&gt;
+ &lt;/figure&gt;
+ &lt;details open&gt;&lt;summary&gt;Perché l&#x27;Executive Board conta così tanto: median voter theorem&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;
+  &lt;p&gt;Il &lt;span class=&quot;t-en&quot;&gt;median voter theorem&lt;/span&gt; (teorema dell&#x27;elettore mediano) dice che, se le preferenze sono &lt;span class=&quot;t-en&quot;&gt;single-peaked&lt;/span&gt; (ognuno ha un tasso preferito e gradisce meno i tassi più lontani), a maggioranza vince la posizione dell&#x27;elettore &lt;b&gt;mediano&lt;/b&gt;. Il risultato vale solo se la distribuzione dei voti è &lt;b&gt;unimodale&lt;/b&gt;.&lt;/p&gt;
+  &lt;p&gt;&lt;b&gt;Senza Executive Board&lt;/b&gt; i voti si dividono in tre gruppi di peso simile (3 sotto l&#x27;1%, 3 fra 1,5 e 2%, 3 sopra il 2,5%): la distribuzione è &lt;b&gt;multimodale&lt;/b&gt; e la scelta a maggioranza diventa problematica. &lt;b&gt;Con l&#x27;Executive Board&lt;/b&gt;, 6 voti si concentrano su 1,41%: la distribuzione diventa unimodale e la mediana coincide con la posizione dell&#x27;Executive Board, che porta l&#x27;interesse dell&#x27;area nel suo insieme &lt;span class=&quot;sl&quot;&gt;slide 57–58&lt;/span&gt;.&lt;/p&gt;
+  &lt;p&gt;Anche quando le posizioni sono molto eterogenee (shock asimmetrici), l&#x27;Executive Board mantiene il controllo grazie alla sua posizione strategica.&lt;/p&gt;
+ &lt;/div&gt;&lt;/details&gt;
+ &lt;h3&gt;Centro e periferia dopo la crisi&lt;/h3&gt;
+ &lt;p&gt;Nechio (2011) &lt;span class=&quot;sl&quot;&gt;slide 59&lt;/span&gt; applica una Taylor rule (tasso = 1 + 1,5·inflazione − 1·gap di disoccupazione) separatamente al &lt;b&gt;centro&lt;/b&gt; e alla &lt;b&gt;periferia&lt;/b&gt; dell&#x27;area euro:&lt;/p&gt;
+ &lt;ul&gt;
+  &lt;li&gt;&lt;b&gt;prima del 2008&lt;/b&gt; il tasso BCE era &lt;i&gt;sotto&lt;/i&gt; quello indicato dalla regola per la periferia (politica troppo espansiva per loro) e in linea con il centro;&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;dopo la crisi&lt;/b&gt; la periferia, in recessione profonda e poi in crisi del debito, avrebbe voluto tassi &lt;i&gt;negativi&lt;/i&gt; (fino a circa −5%): il tasso BCE era ora &lt;i&gt;sopra&lt;/i&gt; la regola per la periferia e sotto quella per il centro.&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;div class=&quot;key&quot;&gt;«One size does not fit all»: con shock asimmetrici, un solo tasso non può andare bene per tutti. La recessione ha probabilmente acuito le divergenze nel Governing Council.&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;div class=&quot;quiz&quot; data-quiz&gt;
+ &lt;h3&gt;Autoverifica · Parte III&lt;/h3&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;1. Fed e BCE hanno tassi medi simili (1,9% e 1,8%) ma deviazioni standard 2% e 1,5%. Cosa se ne deduce?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;La BCE è più attivista&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;La Fed muove i tassi di più: è più attivista&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Le due politiche sono identiche&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Una deviazione standard più alta indica oscillazioni più ampie intorno alla stessa media.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;0&quot;&gt;&lt;p class=&quot;qq&quot;&gt;2. Il PIL effettivo è 98 e quello potenziale 100. L&#x27;output gap è…&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;−2%: economia sotto il potenziale&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;+2%: economia surriscaldata&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;0,98&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;(98 − 100)/100 = −0,02 = −2%. Un gap negativo indica risorse inutilizzate.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;2&quot;&gt;&lt;p class=&quot;qq&quot;&gt;3. Perché il QE fa crescere il bilancio della banca centrale?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Perché la banca centrale si indebita con i governi&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché i tassi negativi generano perdite&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché i titoli acquistati entrano all&#x27;attivo, pagati con nuova base monetaria&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;All&#x27;attivo i titoli, al passivo riserve bancarie e circolante, cioè la base monetaria.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;4. Nel sistema di rotazione con 20 Stati, ogni quanto vota in media un governatore del gruppo 2?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;4 volte su 5&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;11 volte su 15 (≈ 0,73)&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Sempre&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;11 voti fra 15 governatori. Il gruppo 1 ha 4 voti fra 5 (0,8).&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;0&quot;&gt;&lt;p class=&quot;qq&quot;&gt;5. Con la Taylor rule di Taylor (1993), inflazione 4% e output gap 0, il tasso è…&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;7%&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;6%&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;4%&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;r = 4 + 0,5·0 + 0,5·(4 − 2) + 2 = 7%. Provalo con il calcolatore.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;2&quot;&gt;&lt;p class=&quot;qq&quot;&gt;6. Perché, secondo le slide, la presenza dell&#x27;Executive Board stabilizza le decisioni?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Perché ha diritto di veto&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché vota con peso economico&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché i suoi 6 voti rendono unimodale la distribuzione e la sua posizione diventa la mediana&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Senza Executive Board ci sono tre gruppi di peso simile; con i suoi 6 voti a 1,41 la mediana coincide con la sua posizione.&lt;/div&gt;&lt;/div&gt;
+ &lt;button class=&quot;btn reset&quot;&gt;Ricomincia il quiz&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- ============ PARTE IV ============ --&gt;
+&lt;div class=&quot;part p4&quot;&gt;
+&lt;div class=&quot;part-head&quot;&gt;&lt;div class=&quot;kicker&quot;&gt;Parte IV&lt;/div&gt;&lt;h2&gt;La strategia della BCE&lt;/h2&gt;&lt;p&gt;Come la BCE traduce un mandato vago («price stability») in un obiettivo numerico, con strumenti e regole di comportamento.&lt;/p&gt;&lt;/div&gt;
+
+&lt;section id=&quot;s10&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;10&lt;/span&gt; Strategia e definizione dell&#x27;obiettivo&lt;/h2&gt;
+ &lt;h3&gt;Il consenso degli anni Novanta: tre principi&lt;/h3&gt;
+ &lt;p&gt;Tre principi condivisi per una politica monetaria che aumenti il benessere sociale &lt;span class=&quot;sl&quot;&gt;slide 61&lt;/span&gt;:&lt;/p&gt;
+ &lt;div class=&quot;grid3&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;1 · Independence, delegation, accountability&lt;/h4&gt;&lt;p&gt;Le Parti I e II di questa pagina.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;2 · Price stability&lt;/h4&gt;&lt;p&gt;Va messa in posizione prominente e, possibilmente, espressa in termini &lt;b&gt;misurabili&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;3 · Broader strategy&lt;/h4&gt;&lt;p&gt;Spiega &lt;b&gt;come&lt;/b&gt; la banca centrale persegue il mandato e come &lt;b&gt;comunica al pubblico&lt;/b&gt; le sue valutazioni sull&#x27;economia e l&#x27;orientamento della politica monetaria.&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;h3&gt;Le tappe della strategia&lt;/h3&gt;
+ &lt;ul class=&quot;timeline&quot;&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;Ottobre 1998&lt;/span&gt; · Il Governing Council adotta la prima strategia. &lt;span class=&quot;sl&quot;&gt;slide 62&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;Maggio 2003&lt;/span&gt; · Prima revisione.&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;8 luglio 2021&lt;/span&gt; · Seconda revisione: obiettivo 2% simmetrico, impegno sul clima, proposta di includere le abitazioni nell&#x27;HICP.&lt;/li&gt;
+  &lt;li&gt;&lt;span class=&quot;y&quot;&gt;30 giugno 2025&lt;/span&gt; · &lt;a class=&quot;ext&quot; href=&quot;https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;fonte esterna&lt;/a&gt; La valutazione della strategia conclusa nel 2025 conferma l&#x27;obiettivo del 2% simmetrico nel medio termine, mantiene tutti gli strumenti (con una valutazione di proporzionalità) e prevede la prossima verifica nel 2030. Non è nelle slide.&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;p&gt;&lt;b&gt;Ingredienti della strategia&lt;/b&gt; &lt;span class=&quot;sl&quot;&gt;slide 62&lt;/span&gt;: (1) definizione degli obiettivi; (2) orizzonte temporale; (3) strumenti; (4) informazioni usate per l&#x27;analisi, cioè il ruolo di un valore di riferimento per la crescita della moneta e altri dati, e una valutazione ad ampio raggio dei futuri andamenti dei prezzi.&lt;/p&gt;
+
+ &lt;h3&gt;Come è cambiata la definizione di «price stability»&lt;/h3&gt;
+ &lt;div class=&quot;tabs&quot; data-tabs&gt;
+  &lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;1998&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;2003&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;2021&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot;&gt;
+   &lt;svg viewBox=&quot;0 0 500 90&quot; role=&quot;img&quot; aria-label=&quot;Obiettivo 1998: aumento dell&#x27;HICP sotto il 2%&quot;&gt;&lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M30 60H480&quot;/&gt;&lt;/g&gt;&lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;middle&quot;&gt;&lt;text x=&quot;30&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;−1%&lt;/text&gt;&lt;text x=&quot;120&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;0%&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;1%&lt;/text&gt;&lt;text x=&quot;300&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;2%&lt;/text&gt;&lt;text x=&quot;390&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;3%&lt;/text&gt;&lt;text x=&quot;480&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;4%&lt;/text&gt;&lt;/g&gt;&lt;defs&gt;&lt;linearGradient id=&quot;fz&quot; x1=&quot;0&quot; x2=&quot;1&quot;&gt;&lt;stop offset=&quot;0&quot; stop-color=&quot;var(--sage)&quot; stop-opacity=&quot;0&quot;/&gt;&lt;stop offset=&quot;.25&quot; stop-color=&quot;var(--sage)&quot; stop-opacity=&quot;.45&quot;/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect x=&quot;95&quot; y=&quot;30&quot; width=&quot;205&quot; height=&quot;26&quot; fill=&quot;url(#fz)&quot;/&gt;&lt;path d=&quot;M300 22V60&quot; stroke=&quot;var(--brick)&quot; stroke-width=&quot;3&quot;/&gt;&lt;text x=&quot;305&quot; y=&quot;22&quot; font-size=&quot;12&quot; style=&quot;fill:var(--brick)&quot;&gt;tetto netto&lt;/text&gt;&lt;text x=&quot;70&quot; y=&quot;22&quot; font-size=&quot;12&quot; class=&quot;mut&quot;&gt;pavimento sfumato&lt;/text&gt;&lt;/svg&gt;
+   &lt;p&gt;«Price stability shall be defined as a year-on-year &lt;b&gt;increase&lt;/b&gt; in the &lt;span class=&quot;t-en&quot;&gt;Harmonised Index of Consumer Prices&lt;/span&gt; (HICP) for the euro area of &lt;b&gt;below 2%&lt;/b&gt;. Price stability is to be maintained over the &lt;b&gt;medium term&lt;/b&gt;.» L&#x27;intervallo è quindi 0–2%: c&#x27;è un &lt;b&gt;tetto&lt;/b&gt; preciso ma un &lt;b&gt;pavimento sfumato&lt;/b&gt;, anche se la parola «increase» esclude la deflazione. &lt;span class=&quot;sl&quot;&gt;slide 63&lt;/span&gt;&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;svg viewBox=&quot;0 0 500 90&quot; role=&quot;img&quot; aria-label=&quot;Obiettivo 2003: sotto ma vicino al 2%&quot;&gt;&lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M30 60H480&quot;/&gt;&lt;/g&gt;&lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;middle&quot;&gt;&lt;text x=&quot;30&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;−1%&lt;/text&gt;&lt;text x=&quot;120&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;0%&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;1%&lt;/text&gt;&lt;text x=&quot;300&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;2%&lt;/text&gt;&lt;text x=&quot;390&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;3%&lt;/text&gt;&lt;text x=&quot;480&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;4%&lt;/text&gt;&lt;/g&gt;&lt;rect x=&quot;255&quot; y=&quot;30&quot; width=&quot;45&quot; height=&quot;26&quot; fill=&quot;var(--sage)&quot; opacity=&quot;.55&quot;/&gt;&lt;path d=&quot;M300 22V60&quot; stroke=&quot;var(--brick)&quot; stroke-width=&quot;3&quot;/&gt;&lt;text x=&quot;160&quot; y=&quot;22&quot; font-size=&quot;12&quot; style=&quot;fill:var(--sage)&quot;&gt;«below but close to 2%»&lt;/text&gt;&lt;/svg&gt;
+   &lt;p&gt;Chiarimento: l&#x27;inflazione deve restare «&lt;b&gt;below but close to 2%&lt;/b&gt;». Si riduce il rischio di inflazione troppo bassa, ma l&#x27;obiettivo resta &lt;b&gt;asimmetrico&lt;/b&gt;: sopra il 2% è peggio che sotto.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;svg viewBox=&quot;0 0 500 90&quot; role=&quot;img&quot; aria-label=&quot;Obiettivo 2021: 2% simmetrico&quot;&gt;&lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M30 60H480&quot;/&gt;&lt;/g&gt;&lt;g font-size=&quot;11&quot; class=&quot;mut&quot; text-anchor=&quot;middle&quot;&gt;&lt;text x=&quot;30&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;−1%&lt;/text&gt;&lt;text x=&quot;120&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;0%&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;1%&lt;/text&gt;&lt;text x=&quot;300&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;2%&lt;/text&gt;&lt;text x=&quot;390&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;3%&lt;/text&gt;&lt;text x=&quot;480&quot; y=&quot;80&quot; class=&quot;mut&quot;&gt;4%&lt;/text&gt;&lt;/g&gt;&lt;circle cx=&quot;300&quot; cy=&quot;45&quot; r=&quot;8&quot; fill=&quot;var(--sage)&quot;/&gt;&lt;g stroke=&quot;var(--brick)&quot; stroke-width=&quot;2&quot; marker-end=&quot;url(#ar)&quot;&gt;&lt;path d=&quot;M290 45H228&quot;/&gt;&lt;path d=&quot;M310 45H372&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;300&quot; y=&quot;20&quot; font-size=&quot;12&quot; text-anchor=&quot;middle&quot; style=&quot;fill:var(--sage)&quot;&gt;2% · le deviazioni pesano uguale in entrambe le direzioni&lt;/text&gt;&lt;/svg&gt;
+   &lt;p&gt;Con la revisione del &lt;b&gt;2021&lt;/b&gt; l&#x27;obiettivo diventa &lt;b&gt;2% simmetrico&lt;/b&gt;: deviazioni negative e positive sono &lt;b&gt;ugualmente indesiderabili&lt;/b&gt;. Il 2% non è un tetto.&lt;/p&gt;
+  &lt;/div&gt;
+ &lt;/div&gt;
+ &lt;details&gt;&lt;summary&gt;Il medium term e il «gradualist policy rule»&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;&lt;p&gt;Il &lt;span class=&quot;t-en&quot;&gt;medium term&lt;/span&gt; riflette la necessità di una politica &lt;span class=&quot;t-en&quot;&gt;forward-looking&lt;/span&gt; (orientata al futuro) e riconosce che nel breve periodo i prezzi hanno una volatilità che la politica monetaria non può controllare. In pratica la BCE riporta l&#x27;inflazione sotto controllo &lt;b&gt;minimizzando i danni a produzione e occupazione&lt;/b&gt;: una regola gradualista &lt;span class=&quot;sl&quot;&gt;slide 63&lt;/span&gt;.&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+ &lt;details&gt;&lt;summary&gt;Quale indice dei prezzi: HICP e abitazioni&lt;/summary&gt;&lt;div class=&quot;in&quot;&gt;&lt;p&gt;L&#x27;&lt;b&gt;HICP&lt;/b&gt; (indice armonizzato dei prezzi al consumo, calcolato da Eurostat con gli istituti statistici nazionali) resta l&#x27;indice di riferimento. Nella revisione 2021 il Governing Council ha proposto di includervi le &lt;span class=&quot;t-en&quot;&gt;owner-occupied housing&lt;/span&gt; (OOH), cioè le abitazioni occupate dai proprietari, usando i prezzi di transazione pagati dalle famiglie per acquistare casa e separando la componente di &lt;b&gt;investimento&lt;/b&gt; da quella di &lt;b&gt;consumo&lt;/b&gt;, su cui si concentra &lt;span class=&quot;sl&quot;&gt;slide 64&lt;/span&gt;. L&#x27;andamento dell&#x27;inflazione è sul sito BCE indicato nella slide 65 (vedi «Per approfondire»).&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s11&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;11&lt;/span&gt; Strumenti, lower bound e politica fiscale&lt;/h2&gt;
+ &lt;p&gt;Gli strumenti usati dalla crisi finanziaria in poi si sono rivelati efficaci contro le pressioni disinflazionistiche e restano parte integrante della cassetta degli attrezzi vicino all&#x27;&lt;span class=&quot;t-en&quot;&gt;effective lower bound&lt;/span&gt; (ELB, il livello minimo sotto cui i tassi non possono scendere in modo utile) &lt;span class=&quot;sl&quot;&gt;slide 66&lt;/span&gt;.&lt;/p&gt;
+ &lt;div class=&quot;grid2&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Key ECB rates&lt;/h4&gt;&lt;p&gt;Lo strumento &lt;b&gt;principale&lt;/b&gt;. Sono tre: tasso sulle operazioni di rifinanziamento principali, sui depositi presso la banca centrale e sul rifinanziamento marginale.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Negative interest rates&lt;/h4&gt;&lt;p&gt;Possibilità di portare i tassi sotto zero, come la BCE ha fatto per il tasso sui depositi.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Forward guidance&lt;/h4&gt;&lt;p&gt;Comunicare il percorso futuro probabile dei tassi per orientare le aspettative e quindi i tassi a lungo termine.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Asset purchases&lt;/h4&gt;&lt;p&gt;Acquisti di titoli (il QE del §6).&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Longer-term refinancing operations&lt;/h4&gt;&lt;p&gt;Prestiti a lungo termine alle banche (LTRO, e nelle versioni «mirate» TLTRO), legati al credito all&#x27;economia.&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;p class=&quot;note&quot;&gt;L&#x27;elenco dei tre tassi ufficiali e degli esempi è spiegazione aggiunta; le slide elencano solo i nomi degli strumenti.&lt;/p&gt;
+ &lt;div class=&quot;key&quot;&gt;Asimmetria &lt;span class=&quot;sl&quot;&gt;slide 66&lt;/span&gt;: la banca centrale può alzare i tassi nominali senza limiti, ma ha &lt;b&gt;poco spazio&lt;/b&gt; per scendere sotto zero. Se il problema non viene affrontato, l&#x27;inflazione resta durevolmente &lt;b&gt;sotto&lt;/b&gt; l&#x27;obiettivo, soprattutto quando l&#x27;economia è colpita da ripetuti shock disinflazionistici. È una delle ragioni dell&#x27;obiettivo simmetrico.&lt;/div&gt;
+
+ &lt;h3&gt;Il ruolo della politica fiscale (secondo la BCE)&lt;/h3&gt;
+ &lt;p&gt;Le politiche fiscali sono importanti per la stabilizzazione, soprattutto vicino all&#x27;ELB &lt;span class=&quot;sl&quot;&gt;slide 67&lt;/span&gt;. Una politica fiscale &lt;span class=&quot;t-en&quot;&gt;countercyclical&lt;/span&gt; (anticiclica: espansiva in recessione, restrittiva in ripresa) richiede un&#x27;azione decisa nelle recessioni gravi e, quando la ripresa è solida, la ricostituzione delle risorse per garantire la sostenibilità del debito. Così &lt;b&gt;amplifica&lt;/b&gt; l&#x27;efficacia della politica monetaria.&lt;/p&gt;
+ &lt;ul&gt;
+  &lt;li&gt;&lt;b&gt;In tempi normali&lt;/b&gt; basta in gran parte l&#x27;azione degli &lt;span class=&quot;t-en&quot;&gt;automatic stabilisers&lt;/span&gt; (stabilizzatori automatici: tasse che calano e sussidi che crescono da soli quando l&#x27;economia rallenta).&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;In crisi e vicino al lower bound&lt;/b&gt; servono misure fiscali &lt;span class=&quot;t-en&quot;&gt;discretionary&lt;/span&gt; (decise volta per volta).&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;p&gt;Il modello &lt;b&gt;IS-LM&lt;/b&gt; lo mostra &lt;span class=&quot;sl&quot;&gt;slide 68&lt;/span&gt;. La curva IS raccoglie le combinazioni tasso–reddito in equilibrio sul mercato dei beni; la LM quelle in equilibrio sul mercato della moneta. Una politica monetaria espansiva sposta LM a destra, una fiscale espansiva sposta IS a destra.&lt;/p&gt;
+ &lt;div class=&quot;tabs&quot; data-tabs&gt;
+  &lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;Tempi normali&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Crisi (lower bound)&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot;&gt;
+   &lt;svg viewBox=&quot;0 0 320 240&quot; role=&quot;img&quot; aria-label=&quot;IS-LM in tempi normali&quot;&gt;&lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M40 215H310&quot;/&gt;&lt;path d=&quot;M40 215V15&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;308&quot; y=&quot;232&quot; text-anchor=&quot;end&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;produzione&lt;/text&gt;&lt;text x=&quot;46&quot; y=&quot;16&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;tasso d&#x27;interesse&lt;/text&gt;
+   &lt;path d=&quot;M60 60L250 190&quot; stroke=&quot;var(--sage)&quot; stroke-width=&quot;2.2&quot;/&gt;&lt;path d=&quot;M110 40L300 170&quot; stroke=&quot;var(--sage)&quot; stroke-width=&quot;2&quot; stroke-dasharray=&quot;5 4&quot;/&gt;
+   &lt;path d=&quot;M40 175C90 175 100 170 120 155L260 40&quot; fill=&quot;none&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2.2&quot;/&gt;&lt;path d=&quot;M40 205C120 205 140 200 160 185L300 70&quot; fill=&quot;none&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2&quot; stroke-dasharray=&quot;5 4&quot;/&gt;
+   &lt;g font-size=&quot;12&quot; font-weight=&quot;600&quot;&gt;&lt;text x=&quot;252&quot; y=&quot;200&quot; style=&quot;fill:var(--sage)&quot;&gt;IS&lt;/text&gt;&lt;text x=&quot;290&quot; y=&quot;160&quot; style=&quot;fill:var(--sage)&quot;&gt;IS&#x27;&lt;/text&gt;&lt;text x=&quot;262&quot; y=&quot;38&quot; style=&quot;fill:var(--slate)&quot;&gt;LM&lt;/text&gt;&lt;text x=&quot;292&quot; y=&quot;66&quot; style=&quot;fill:var(--slate)&quot;&gt;LM&#x27;&lt;/text&gt;&lt;/g&gt;
+   &lt;circle cx=&quot;150&quot; cy=&quot;122&quot; r=&quot;4&quot; fill=&quot;var(--ink)&quot;/&gt;&lt;circle cx=&quot;188&quot; cy=&quot;149&quot; r=&quot;4&quot; fill=&quot;var(--brick)&quot;/&gt;&lt;circle cx=&quot;228&quot; cy=&quot;129&quot; r=&quot;4&quot; fill=&quot;var(--ochre)&quot;/&gt;
+   &lt;path d=&quot;M150 222H186&quot; stroke=&quot;var(--brick)&quot; stroke-width=&quot;2.5&quot;/&gt;&lt;path d=&quot;M150 230H226&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;2.5&quot;/&gt;&lt;/svg&gt;
+   &lt;p&gt;Lo spostamento di LM (politica monetaria) da solo aumenta la produzione (&lt;span style=&quot;color:var(--brick)&quot;&gt;tratto rosso&lt;/span&gt;). Se la politica fiscale è anticiclica e sposta anche IS, l&#x27;effetto è molto più ampio (&lt;span style=&quot;color:var(--ochre)&quot;&gt;tratto ocra&lt;/span&gt;): l&#x27;efficacia della politica monetaria è &lt;b&gt;amplificata&lt;/b&gt;.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;svg viewBox=&quot;0 0 320 240&quot; role=&quot;img&quot; aria-label=&quot;IS-LM al lower bound&quot;&gt;&lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M40 215H310&quot;/&gt;&lt;path d=&quot;M40 215V15&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;308&quot; y=&quot;232&quot; text-anchor=&quot;end&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;produzione&lt;/text&gt;&lt;text x=&quot;46&quot; y=&quot;16&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;tasso d&#x27;interesse&lt;/text&gt;
+   &lt;path d=&quot;M50 80L170 200&quot; stroke=&quot;var(--sage)&quot; stroke-width=&quot;2.2&quot;/&gt;&lt;path d=&quot;M90 80L210 200&quot; stroke=&quot;var(--sage)&quot; stroke-width=&quot;2&quot; stroke-dasharray=&quot;5 4&quot;/&gt;
+   &lt;path d=&quot;M40 175L190 175C215 175 225 170 240 155L290 100&quot; fill=&quot;none&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2.2&quot;/&gt;&lt;path d=&quot;M40 176L230 176C255 176 265 171 280 156L305 128&quot; fill=&quot;none&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2&quot; stroke-dasharray=&quot;5 4&quot;/&gt;
+   &lt;g font-size=&quot;12&quot; font-weight=&quot;600&quot;&gt;&lt;text x=&quot;56&quot; y=&quot;76&quot; style=&quot;fill:var(--sage)&quot;&gt;IS&lt;/text&gt;&lt;text x=&quot;96&quot; y=&quot;76&quot; style=&quot;fill:var(--sage)&quot;&gt;IS&#x27;&lt;/text&gt;&lt;text x=&quot;282&quot; y=&quot;96&quot; style=&quot;fill:var(--slate)&quot;&gt;LM&lt;/text&gt;&lt;text x=&quot;292&quot; y=&quot;146&quot; style=&quot;fill:var(--slate)&quot;&gt;LM&#x27;&lt;/text&gt;&lt;/g&gt;
+   &lt;circle cx=&quot;145&quot; cy=&quot;175&quot; r=&quot;4&quot; fill=&quot;var(--ink)&quot;/&gt;&lt;circle cx=&quot;185&quot; cy=&quot;175&quot; r=&quot;4&quot; fill=&quot;var(--ochre)&quot;/&gt;&lt;path d=&quot;M145 228H183&quot; stroke=&quot;var(--ochre)&quot; stroke-width=&quot;2.5&quot;/&gt;
+   &lt;text x=&quot;60&quot; y=&quot;166&quot; font-size=&quot;10.5&quot; class=&quot;mut&quot;&gt;lower bound: LM piatta&lt;/text&gt;&lt;/svg&gt;
+   &lt;p&gt;Al lower bound la LM è &lt;b&gt;piatta&lt;/b&gt;: spostarla a destra non cambia l&#x27;equilibrio, quindi la politica monetaria convenzionale è inefficace (&lt;span class=&quot;t-en&quot;&gt;liquidity trap&lt;/span&gt;, trappola della liquidità). Solo lo spostamento di IS, cioè la politica fiscale, aumenta la produzione (&lt;span style=&quot;color:var(--ochre)&quot;&gt;tratto ocra&lt;/span&gt;).&lt;/p&gt;
+  &lt;/div&gt;
+ &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;s12&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;&lt;span class=&quot;n&quot;&gt;12&lt;/span&gt; Shock di offerta e clima&lt;/h2&gt;
+ &lt;p&gt;Con la stabilità dei prezzi come priorità, la produzione viene stabilizzata &lt;b&gt;solo se lo shock è di domanda&lt;/b&gt;. Con shock di offerta la strategia stabilizza i prezzi &lt;b&gt;a spese della produzione&lt;/b&gt;: è qui che la gerarchia degli obiettivi diventa sostanziale &lt;span class=&quot;sl&quot;&gt;slide 69&lt;/span&gt;. Confronta i due casi nel modello &lt;b&gt;AD-AS&lt;/b&gt; (domanda aggregata e offerta aggregata) &lt;span class=&quot;sl&quot;&gt;slide 70–71&lt;/span&gt;.&lt;/p&gt;
+ &lt;div class=&quot;tabs&quot; data-tabs&gt;
+  &lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;Shock di domanda&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Shock di offerta&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;La risposta BCE&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot;&gt;
+   &lt;svg viewBox=&quot;0 0 300 240&quot; role=&quot;img&quot; aria-label=&quot;Shock negativo di domanda nel modello AD-AS&quot;&gt;&lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M30 220H290&quot;/&gt;&lt;path d=&quot;M30 220V20&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;288&quot; y=&quot;236&quot; text-anchor=&quot;end&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;produzione&lt;/text&gt;&lt;text x=&quot;36&quot; y=&quot;20&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;livello dei prezzi&lt;/text&gt;
+   &lt;path d=&quot;M40 200L260 50&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2.2&quot;/&gt;&lt;path d=&quot;M60 50L260 200&quot; stroke=&quot;var(--sage)&quot; stroke-width=&quot;2.2&quot;/&gt;&lt;path d=&quot;M20 57.5L210 200&quot; stroke=&quot;var(--sage)&quot; stroke-width=&quot;2&quot; stroke-dasharray=&quot;5 4&quot;/&gt;
+   &lt;g font-size=&quot;12&quot; font-weight=&quot;600&quot;&gt;&lt;text x=&quot;262&quot; y=&quot;48&quot; style=&quot;fill:var(--slate)&quot;&gt;AS&lt;/text&gt;&lt;text x=&quot;262&quot; y=&quot;212&quot; style=&quot;fill:var(--sage)&quot;&gt;AD&lt;/text&gt;&lt;text x=&quot;196&quot; y=&quot;214&quot; style=&quot;fill:var(--sage)&quot;&gt;AD&#x27;&lt;/text&gt;&lt;/g&gt;
+   &lt;path d=&quot;M151.7 119V220&quot; stroke=&quot;var(--muted)&quot; stroke-dasharray=&quot;2 3&quot;/&gt;&lt;text x=&quot;140&quot; y=&quot;234&quot; font-size=&quot;10.5&quot; class=&quot;mut&quot;&gt;Y*&lt;/text&gt;
+   &lt;circle cx=&quot;151.7&quot; cy=&quot;118.8&quot; r=&quot;4&quot; fill=&quot;var(--ink)&quot;/&gt;&lt;circle cx=&quot;129&quot; cy=&quot;139.3&quot; r=&quot;4&quot; fill=&quot;var(--brick)&quot;/&gt;&lt;/svg&gt;
+   &lt;p&gt;Un calo della domanda (AD → AD&#x27;) fa scendere &lt;b&gt;sia i prezzi sia la produzione&lt;/b&gt;. Una politica espansiva che riporta i prezzi all&#x27;obiettivo riporta anche la produzione al livello normale: &lt;b&gt;nessun conflitto&lt;/b&gt;.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;svg viewBox=&quot;0 0 300 240&quot; role=&quot;img&quot; aria-label=&quot;Shock negativo di offerta nel modello AD-AS&quot;&gt;&lt;g stroke=&quot;var(--muted)&quot;&gt;&lt;path d=&quot;M30 220H290&quot;/&gt;&lt;path d=&quot;M30 220V20&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;288&quot; y=&quot;236&quot; text-anchor=&quot;end&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;produzione&lt;/text&gt;&lt;text x=&quot;36&quot; y=&quot;20&quot; font-size=&quot;11.5&quot; class=&quot;mut&quot;&gt;livello dei prezzi&lt;/text&gt;
+   &lt;path d=&quot;M40 200L260 50&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2.2&quot;/&gt;&lt;path d=&quot;M20 179.5L230 36.4&quot; stroke=&quot;var(--slate)&quot; stroke-width=&quot;2&quot; stroke-dasharray=&quot;5 4&quot;/&gt;&lt;path d=&quot;M60 50L260 200&quot; stroke=&quot;var(--sage)&quot; stroke-width=&quot;2.2&quot;/&gt;
+   &lt;g font-size=&quot;12&quot; font-weight=&quot;600&quot;&gt;&lt;text x=&quot;262&quot; y=&quot;48&quot; style=&quot;fill:var(--slate)&quot;&gt;AS&lt;/text&gt;&lt;text x=&quot;206&quot; y=&quot;34&quot; style=&quot;fill:var(--slate)&quot;&gt;AS&#x27;&lt;/text&gt;&lt;text x=&quot;262&quot; y=&quot;212&quot; style=&quot;fill:var(--sage)&quot;&gt;AD&lt;/text&gt;&lt;/g&gt;
+   &lt;path d=&quot;M151.7 119V220&quot; stroke=&quot;var(--muted)&quot; stroke-dasharray=&quot;2 3&quot;/&gt;&lt;text x=&quot;140&quot; y=&quot;234&quot; font-size=&quot;10.5&quot; class=&quot;mut&quot;&gt;Y*&lt;/text&gt;
+   &lt;circle cx=&quot;151.7&quot; cy=&quot;118.8&quot; r=&quot;4&quot; fill=&quot;var(--ink)&quot;/&gt;&lt;circle cx=&quot;131.4&quot; cy=&quot;103.6&quot; r=&quot;4&quot; fill=&quot;var(--brick)&quot;/&gt;&lt;/svg&gt;
+   &lt;p&gt;Uno shock negativo di offerta (es. rincaro dell&#x27;energia: AS → AS&#x27;) fa &lt;b&gt;salire i prezzi&lt;/b&gt; e &lt;b&gt;scendere la produzione&lt;/b&gt;. Per riportare subito i prezzi all&#x27;obiettivo la BCE dovrebbe stringere, deprimendo ancora di più la produzione: &lt;b&gt;trade-off&lt;/b&gt;.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+   &lt;p&gt;La strategia chiarisce la condotta &lt;span class=&quot;sl&quot;&gt;slide 71&lt;/span&gt;: davanti a uno shock negativo di offerta il Governing Council può &lt;b&gt;allungare l&#x27;orizzonte&lt;/b&gt; entro cui l&#x27;inflazione deve tornare all&#x27;obiettivo. Lo scopo è evitare cali marcati di attività e occupazione che, se persistenti, potrebbero a loro volta mettere a rischio la stabilità dei prezzi nel medio termine.&lt;/p&gt;
+   &lt;p&gt;È la logica del &lt;b&gt;medium term&lt;/b&gt;: la risposta &lt;b&gt;graduale&lt;/b&gt; dei tassi consente di considerare anche la stabilizzazione della produzione, senza politiche anti-inflazione troppo restrittive per la domanda aggregata &lt;span class=&quot;sl&quot;&gt;slide 69&lt;/span&gt;.&lt;/p&gt;
+  &lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;h3&gt;L&#x27;impegno sul cambiamento climatico&lt;/h3&gt;
+ &lt;p&gt;Sono i governi ad avere la responsabilità e gli strumenti principali contro il cambiamento climatico. Il mandato della BCE però le impone di valutarne l&#x27;impatto e di integrare le considerazioni climatiche nelle sue politiche &lt;span class=&quot;sl&quot;&gt;slide 72&lt;/span&gt;. Perché?&lt;/p&gt;
+ &lt;div class=&quot;grid2&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Physical risks&lt;/h4&gt;&lt;p&gt;Rischi fisici: eventi estremi e cambiamenti graduali (alluvioni, siccità) che distruggono capitale, colpiscono i raccolti e i prezzi dell&#x27;energia, generando shock di offerta.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Transition risks&lt;/h4&gt;&lt;p&gt;Rischi di transizione: la svolta verso un&#x27;economia a basse emissioni (regole, prezzo del carbonio, tecnologie) può svalutare di colpo attività legate ai combustibili fossili.&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;key&quot;&gt;Entrambi i rischi hanno effetti sulla &lt;b&gt;stabilità dei prezzi&lt;/b&gt; e sulla &lt;b&gt;stabilità finanziaria&lt;/b&gt;, e cambiano il valore e il profilo di rischio delle attività nel &lt;b&gt;bilancio dell&#x27;Eurosystem&lt;/b&gt;.&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;div class=&quot;quiz&quot; data-quiz&gt;
+ &lt;h3&gt;Autoverifica · Parte IV&lt;/h3&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;1. Cosa cambia con la revisione della strategia del 2021?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;L&#x27;obiettivo passa a «sotto il 2%»&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;L&#x27;obiettivo diventa 2% simmetrico: deviazioni sopra e sotto sono ugualmente indesiderabili&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;La BCE adotta un dual mandate come la Fed&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;1998: sotto il 2%; 2003: sotto ma vicino al 2%; 2021: 2% simmetrico.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;0&quot;&gt;&lt;p class=&quot;qq&quot;&gt;2. Perché il lower bound rende i rischi asimmetrici?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Perché i tassi possono salire senza limiti ma scendere sotto zero solo di poco&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché l&#x27;inflazione non può essere negativa&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché i tassi negativi sono vietati dal Trattato&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Con shock disinflazionistici ripetuti, l&#x27;inflazione rischierebbe di restare stabilmente sotto l&#x27;obiettivo.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;2&quot;&gt;&lt;p class=&quot;qq&quot;&gt;3. Nell&#x27;IS-LM al lower bound, quale politica aumenta la produzione?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Uno spostamento a destra della LM&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Nessuna&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Uno spostamento a destra della IS (politica fiscale espansiva)&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;La LM è piatta: spostarla non cambia nulla. Serve la politica fiscale discrezionale.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;1&quot;&gt;&lt;p class=&quot;qq&quot;&gt;4. Con uno shock negativo di offerta, una BCE che mira solo ai prezzi…&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;stabilizza anche la produzione&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;stabilizza i prezzi a spese della produzione&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;non deve fare nulla&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;Prezzi su e produzione giù: c&#x27;è un trade-off. La BCE può allungare l&#x27;orizzonte per attenuarlo.&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;q&quot; data-c=&quot;0&quot;&gt;&lt;p class=&quot;qq&quot;&gt;5. Perché la BCE si occupa di clima pur non essendo responsabile della politica climatica?&lt;/p&gt;&lt;div class=&quot;opts&quot;&gt;
+  &lt;button class=&quot;opt&quot;&gt;Perché rischi fisici e di transizione incidono su stabilità dei prezzi, stabilità finanziaria e valore del suo bilancio&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché l&#x27;art. 127 le assegna l&#x27;obiettivo climatico come primario&lt;/button&gt;&lt;button class=&quot;opt&quot;&gt;Perché sostituisce i governi nella transizione&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;expl&quot; hidden&gt;La responsabilità primaria resta ai governi; la BCE integra il clima perché tocca il suo mandato.&lt;/div&gt;&lt;/div&gt;
+ &lt;button class=&quot;btn reset&quot;&gt;Ricomincia il quiz&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- ============ FONTI ============ --&gt;
+&lt;section id=&quot;fonti&quot; class=&quot;topic&quot;&gt;
+ &lt;h2&gt;Per approfondire&lt;/h2&gt;
+ &lt;p&gt;Autori, studi, norme e siti citati nelle slide. &lt;b&gt;Tutte le descrizioni e i link qui sotto sono &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;/b&gt;: dati bibliografici e contenuti verificati con una ricerca web, distinti dal contenuto delle slide.&lt;/p&gt;
+
+ &lt;h3&gt;Studi e autori&lt;/h3&gt;
+ &lt;ul class=&quot;src&quot;&gt;
+  &lt;li&gt;&lt;h4&gt;Barro e Gordon (1983): il modello dell&#x27;inflation bias&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;R. J. Barro, D. B. Gordon, «Rules, Discretion and Reputation in a Model of Monetary Policy», &lt;i&gt;Journal of Monetary Economics&lt;/i&gt; 12(1), 101–121.&lt;/div&gt;&lt;p&gt;Con la discrezionalità la banca centrale può creare inflazione a sorpresa, ma se il pubblico capisce i suoi incentivi le sorprese non possono ripetersi sistematicamente in equilibrio: resta solo più inflazione. Mostra anche che la reputazione può sostituire in parte le regole. È la base teorica del §3. &lt;a href=&quot;https://www.nber.org/papers/w1079&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;NBER Working Paper 1079&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Kydland e Prescott (1977): la time inconsistency&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;F. E. Kydland, E. C. Prescott, «Rules Rather than Discretion: The Inconsistency of Optimal Plans», &lt;i&gt;Journal of Political Economy&lt;/i&gt; 85(3), 473–491.&lt;/div&gt;&lt;p&gt;Introduce la distinzione fra politiche coerenti e incoerenti nel tempo e sostiene che regole credibili migliorano i risultati, perché il pubblico forma le aspettative osservando chi decide. È uno dei due lavori citati nel Nobel 2004 agli autori. &lt;a href=&quot;https://www.stlouisfed.org/publications/regional-economist/january-2003/rules-vs-discretion-the-wrong-choice-could-open-the-floodgates&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Spiegazione della St. Louis Fed&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Cukierman, Webb e Neyapti (1992): misurare l&#x27;indipendenza&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;«Measuring the Independence of Central Banks and Its Effect on Policy Outcomes», &lt;i&gt;World Bank Economic Review&lt;/i&gt; 6(3), 353–398.&lt;/div&gt;&lt;p&gt;Costruisce un indice legale di indipendenza per 72 Paesi in quattro decenni, più misure di indipendenza «effettiva» come il ricambio dei governatori. L&#x27;indipendenza legale si associa a meno inflazione nei Paesi industriali ma non in quelli in via di sviluppo. L&#x27;indice è diventato lo standard ed è la fonte dei dati 1980–89 della slide 21. &lt;a href=&quot;https://documents1.worldbank.org/curated/ar/797831468739529187/pdf/multi-page.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;World Bank (PDF)&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Crowe e Meade (2007): l&#x27;evoluzione della governance&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;C. Crowe, E. E. Meade, «The Evolution of Central Bank Governance around the World», &lt;i&gt;Journal of Economic Perspectives&lt;/i&gt; 21(4), 69–90.&lt;/div&gt;&lt;p&gt;Rassegna su indipendenza e trasparenza delle banche centrali in Paesi industriali ed emergenti, con effetti sull&#x27;inflazione e sulla struttura dei comitati. È la fonte della tabella di frequenza della slide 21. &lt;a href=&quot;https://doi.org/10.1257/jep.21.4.69&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;doi.org/10.1257/jep.21.4.69&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Crowe e Meade (2008): indipendenza e trasparenza funzionano?&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;«Central bank independence and transparency: Evolution and effectiveness», &lt;i&gt;European Journal of Political Economy&lt;/i&gt; 24(4), 763–777; anche IMF Working Paper 08/119.&lt;/div&gt;&lt;p&gt;Con effetti fissi e variabili strumentali trova che più indipendenza si associa a meno inflazione e che più trasparenza porta i privati a usare di più le informazioni della banca centrale. È la base della slide 31. &lt;a href=&quot;https://www.imf.org/en/Publications/WP/Issues/2016/12/31/Central-Bank-Independence-and-Transparency-Evolution-and-Effectiveness-21903&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;IMF Working Paper&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Alesina e Summers (1993): il grafico classico&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;A. Alesina, L. H. Summers, «Central Bank Independence and Macroeconomic Performance: Some Comparative Evidence», &lt;i&gt;Journal of Money, Credit and Banking&lt;/i&gt; 25(2), 151–162.&lt;/div&gt;&lt;p&gt;Su 16 Paesi OCSE trova che più indipendenza si associa a inflazione media più bassa (1955–88), senza effetti apprezzabili su crescita, disoccupazione o tassi reali: l&#x27;indipendenza sembra un «pasto gratis». È il grafico della slide 30. &lt;a href=&quot;https://econpapers.repec.org/RePEc:mcb:jmoncb:v:25:y:1993:i:2:p:151-62&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;EconPapers&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Akbik: controllo parlamentare su BCE e Fed&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;A. Akbik, «Is the grass really greener on the other side? Parliamentary oversight of the European Central Bank and the Fed», &lt;i&gt;New Political Economy&lt;/i&gt; (online 2025; nelle slide 31(2), 283–307, 2026).&lt;/div&gt;&lt;p&gt;Analizza 1.014 domande delle audizioni 2020–22 e conclude che i Monetary Dialogues hanno tenuto la BCE a uno standard di accountability più alto del Congresso con la Fed. Mette in discussione la tesi della slide 27. Open access. &lt;a href=&quot;https://doi.org/10.1080/13563467.2025.2555354&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;doi.org/10.1080/13563467.2025.2555354&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Taylor (1993): la Taylor rule&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;J. B. Taylor, «Discretion versus policy rules in practice», &lt;i&gt;Carnegie-Rochester Conference Series on Public Policy&lt;/i&gt; 39, 195–214.&lt;/div&gt;&lt;p&gt;Propone una regola «ipotetica ma rappresentativa» che lega il tasso a inflazione e output gap e che descrive bene la politica della Fed nei primi anni Novanta. È lo strumento dei §9 e §6. &lt;a href=&quot;https://doi.org/10.1016/0167-2231(93)90009-L&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;DOI&lt;/a&gt; · &lt;a href=&quot;https://www.frbsf.org/research-and-insights/publications/doctor-econ/taylor-rule-monetary-policy&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;spiegazione FRBSF&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Nechio (2011): «one size does not fit all»&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;F. Nechio, «Monetary Policy When One Size Does Not Fit All», &lt;i&gt;FRBSF Economic Letter&lt;/i&gt; 2011-18, 13 giugno 2011.&lt;/div&gt;&lt;p&gt;Applica la Taylor rule al centro e alla periferia dell&#x27;area euro, con pesi in base al PIL: dopo il 2008 il tasso BCE è sopra la regola per la periferia (dove la regola dà tassi negativi) e sotto quella per il centro. È la fonte della slide 59. &lt;a href=&quot;https://www.frbsf.org/research-and-insights/publications/economic-letter/2011/06/monetary-policy-europe/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;FRBSF&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Yves Mersch (2017): «Central bank independence revisited»&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;Discorso di un membro dell&#x27;Executive Board BCE, Francoforte, 30 marzo 2017.&lt;/div&gt;&lt;p&gt;Sostiene che i nuovi compiti post-crisi non cambiano l&#x27;indipendenza, che è un&#x27;eccezione in democrazia e va letta in modo restrittivo: non può estendersi ai nuovi compiti senza un aumento corrispondente dell&#x27;accountability. Richiama la giurisprudenza della Corte di giustizia UE. Citato alla slide 44. &lt;a href=&quot;https://www.ecb.europa.eu/press/key/date/2017/html/sp170330.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Rakic (2019): le nomine alla BCE&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;«European Central Bank appointments: Role of the European Parliament», studio per la commissione ECON del Parlamento europeo.&lt;/div&gt;&lt;p&gt;È la fonte dello schema delle nomine (slide 6). La ricerca non ha trovato una copia online affidabile dello studio; come riferimento ufficiale sulla procedura, il Consiglio UE pubblica un&#x27;infografica. &lt;a href=&quot;https://www.consilium.europa.eu/en/infographics/ecb-executive-board-appointment-procedure/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Consiglio UE – procedura di nomina&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Credit Suisse Research Institute (2017): «The Future of Monetary Policy»&lt;/h4&gt;&lt;div class=&quot;bib&quot;&gt;Rapporto, gennaio 2017.&lt;/div&gt;&lt;p&gt;Analizza i bilanci e il QE di Fed, BCE, Bank of England e Bank of Japan dopo il 2008 e confronta due scenari: normalizzazione o «new norms». È la fonte del grafico della slide 41. &lt;a href=&quot;https://www.credit-suisse.com/media/assets/corporate/docs/about-us/research/publications/csri-future-of-monetary-policy.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;PDF&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+
+ &lt;h3&gt;Norme&lt;/h3&gt;
+ &lt;ul class=&quot;src&quot;&gt;
+  &lt;li&gt;&lt;h4&gt;TFEU: artt. 123, 124, 127, 130, 283&lt;/h4&gt;&lt;p&gt;Testo consolidato del Trattato sul funzionamento dell&#x27;UE: divieto di finanziamento monetario (123), di accesso privilegiato (124), obiettivi del SEBC (127), indipendenza (130), Executive Board e nomine (283). Base giuridica del §2. &lt;a href=&quot;https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/eng&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;EUR-Lex&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Regolamento (CE) n. 3604/93&lt;/h4&gt;&lt;p&gt;Definisce i termini del divieto di accesso privilegiato; l&#x27;art. 2 definisce le «prudential considerations» e i considerando avvertono che non possono servire a creare un accesso privilegiato mascherato. In vigore dal 1° gennaio 1994. &lt;a href=&quot;https://eur-lex.europa.eu/eli/reg/1993/3604/oj/eng&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;EUR-Lex&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;Full Employment and Balanced Growth Act (1978)&lt;/h4&gt;&lt;p&gt;La legge Humphrey-Hawkins: obiettivi numerici di occupazione e prezzi e obbligo del Monetary Policy Report al Congresso. Il dual mandate della Fed deriva dall&#x27;emendamento al Federal Reserve Act del 1977. &lt;a href=&quot;https://www.federalreservehistory.org/essays/humphrey-hawkins-act&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Federal Reserve History&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+
+ &lt;h3&gt;Documenti e siti istituzionali&lt;/h3&gt;
+ &lt;ul class=&quot;src&quot;&gt;
+  &lt;li&gt;&lt;h4&gt;BCE, «The Monetary Policy of the ECB» (3ª ed., 2011)&lt;/h4&gt;&lt;p&gt;Il manuale della BCE: aspetti istituzionali, strategia, strumenti e storia della politica monetaria fino alla crisi. Fonte della slide 7 sugli organi decisionali. &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2011/html/pr110506.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;BCE, revisione della strategia (8 luglio 2021)&lt;/h4&gt;&lt;p&gt;Obiettivo 2% simmetrico nel medio termine, proposta di includere gradualmente le abitazioni (OOH) nell&#x27;HICP con Eurostat, piano d&#x27;azione sul clima. Base dei §10–12. &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2021/html/ecb.pr210708~dc78cc4b0d.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;BCE, valutazione della strategia (30 giugno 2025)&lt;/h4&gt;&lt;p&gt;Conferma del 2% simmetrico in un contesto più incerto (frammentazione geopolitica, intelligenza artificiale); prossima verifica nel 2030. Aggiornamento rispetto alle slide. &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;BCE, pagina HICP (citata alla slide 65)&lt;/h4&gt;&lt;p&gt;Dati sull&#x27;inflazione dell&#x27;area euro: stima flash a fine mese, dati completi a metà mese, serie destagionalizzate. Dal 2026 l&#x27;area comprende la Bulgaria (EA21). &lt;a href=&quot;https://www.ecb.europa.eu/stats/macroeconomic_and_sectoral/hicp/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt; · &lt;a href=&quot;https://ec.europa.eu/eurostat/web/hicp/information-data&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Eurostat HICP&lt;/a&gt; (fonte dei dati della slide 38)&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;BCE, stabilità finanziaria e politica macroprudenziale (slide 45)&lt;/h4&gt;&lt;p&gt;I compiti della BCE: identificare i rischi, stress test, buffer di capitale più severi di quelli nazionali, supporto all&#x27;ESRB. &lt;a href=&quot;https://www.ecb.europa.eu/ecb/orga/tasks/stability/tasks/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;BCE, rotazione dei diritti di voto&lt;/h4&gt;&lt;p&gt;Regole e calendario della rotazione nel Governing Council; con la Bulgaria i governatori sono 21. &lt;a href=&quot;https://www.ecb.europa.eu/ecb/decisions/govc/html/votingrights.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt; · &lt;a href=&quot;https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260206~9124ac61e7.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;blog BCE, febbraio 2026&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;BCE, storia dell&#x27;EMU e dell&#x27;EMI&lt;/h4&gt;&lt;p&gt;Le tre fasi dell&#x27;Unione economica e monetaria, il ruolo dell&#x27;EMI (1994–98) e la nascita della BCE. &lt;a href=&quot;https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;BIS, central bank policy rates&lt;/h4&gt;&lt;p&gt;Serie storiche dei tassi di policy di oltre 40 banche centrali, giornaliere e mensili. È la fonte dei grafici delle slide 32 e 39, utile per rifare il confronto BCE–Fed. &lt;a href=&quot;https://data.bis.org/topics/CBPOL&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;BIS Data Portal&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;h4&gt;OECD Economic Outlook, Statistical Annex&lt;/h4&gt;&lt;p&gt;Tabelle statistiche con PIL, output gap e altri indicatori; fonte delle figure 9.3 e 9.4 (slide 34). &lt;a href=&quot;https://www.oecd.org/economic-outlook&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;OECD&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/section&gt;
+
+&lt;/main&gt;
+
+&lt;footer&gt;&lt;div class=&quot;wrap&quot;&gt;Riassunto scritto da Claude a partire dalle slide: controlla sempre sul materiale.&lt;/div&gt;&lt;/footer&gt;
+
+&lt;script&gt;
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+// linguette
+$$(&#x27;[data-tabs]&#x27;).forEach(function(t){var b=$$(&#x27;[role=tab]&#x27;,t),p=$$(&#x27;[role=tabpanel]&#x27;,t);b.forEach(function(x,i){x.addEventListener(&#x27;click&#x27;,function(){b.forEach(function(y,j){y.setAttribute(&#x27;aria-selected&#x27;,j===i);p[j].hidden=j!==i})})})});
+// passi
+$$(&#x27;[data-steps]&#x27;).forEach(function(s){var it=$$(&#x27;.step&#x27;,s),i=0,c=$(&#x27;.step-count&#x27;,s),pr=$(&#x27;.prev&#x27;,s),nx=$(&#x27;.next&#x27;,s);function show(){it.forEach(function(x,j){x.hidden=j!==i});c.textContent=&#x27;Passo &#x27;+(i+1)+&#x27; di &#x27;+it.length;pr.disabled=i===0;nx.disabled=i===it.length-1}pr.addEventListener(&#x27;click&#x27;,function(){if(i&gt;0){i--;show()}});nx.addEventListener(&#x27;click&#x27;,function(){if(i&lt;it.length-1){i++;show()}});show()});
+// quiz
+$$(&#x27;[data-quiz]&#x27;).forEach(function(z){$$(&#x27;.q&#x27;,z).forEach(function(q){var o=$$(&#x27;button.opt&#x27;,q),c=+q.dataset.c;o.forEach(function(b,i){b.addEventListener(&#x27;click&#x27;,function(){o.forEach(function(x,j){x.disabled=true;if(j===c)x.classList.add(&#x27;ok&#x27;);else if(j===i)x.classList.add(&#x27;no&#x27;)});$(&#x27;.expl&#x27;,q).hidden=false})})});var r=$(&#x27;.reset&#x27;,z);if(r)r.addEventListener(&#x27;click&#x27;,function(){$$(&#x27;button.opt&#x27;,z).forEach(function(x){x.disabled=false;x.classList.remove(&#x27;ok&#x27;,&#x27;no&#x27;)});$$(&#x27;.expl&#x27;,z).forEach(function(e){e.hidden=true})})});
+function f(x,d){return (Math.round(x*Math.pow(10,d))/Math.pow(10,d)).toFixed(d).replace(&#x27;.&#x27;,&#x27;,&#x27;)}
+window.__f=f;window.__q=$;window.__qa=$$;
+})();
+&lt;/script&gt;
+&lt;script&gt;
+(function(){
+var f=window.__f,$=window.__q,$$=window.__qa,NS=&#x27;http://www.w3.org/2000/svg&#x27;;
+function el(t,a,p,txt){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;if(p)p.appendChild(e);return e}
+function set(e,a){for(var k in a)e.setAttribute(k,a[k])}
+function bind(ids,fn){ids.forEach(function(i){var x=$(&#x27;#&#x27;+i);if(x)x.addEventListener(&#x27;input&#x27;,fn)});fn()}
+function v(i){return +$(&#x27;#&#x27;+i).value}
+
+// §3 preferenze
+if($(&#x27;#pref&#x27;)){var B=1.6,X=function(d){return 60+d*68},Y=function(p){return 270-p*30};
+bind([&#x27;prefS&#x27;,&#x27;prefG&#x27;,&#x27;prefC&#x27;],function(){var s=v(&#x27;prefS&#x27;),mg=v(&#x27;prefG&#x27;),mc=v(&#x27;prefC&#x27;);
+$(&#x27;#prefSo&#x27;).textContent=f(s,1);$(&#x27;#prefGo&#x27;).textContent=f(mg,1);$(&#x27;#prefCo&#x27;).textContent=f(mc,2);
+var d1=Math.max(s/B,0.02);set($(&#x27;#pcLine&#x27;),{x1:X(0),y1:Y(s),x2:X(d1),y2:Y(0)});set($(&#x27;#pcT&#x27;),{x:X(0)+6,y:Y(s)-6});
+var gd=Math.min(8/mg,6.3);set($(&#x27;#gLine&#x27;),{x1:X(0),y1:Y(0),x2:X(gd),y2:Y(mg*gd)});set($(&#x27;#gT&#x27;),{x:X(gd)+6,y:Y(mg*gd)+12});
+var cd=Math.min(6.3,8/mc);set($(&#x27;#cLine&#x27;),{x1:X(0),y1:Y(0),x2:X(cd),y2:Y(mc*cd)});set($(&#x27;#cT&#x27;),{x:X(cd)-100,y:Y(mc*cd)-8});
+var dg=s/(mg+B),pg=mg*dg,dc=s/(mc+B),pc=mc*dc;
+set($(&#x27;#gP&#x27;),{cx:X(dg),cy:Y(pg)});set($(&#x27;#cP&#x27;),{cx:X(dc),cy:Y(pc)});set($(&#x27;#gV&#x27;),{x1:X(dg),y1:Y(pg),x2:X(dg),y2:270});set($(&#x27;#cV&#x27;),{x1:X(dc),y1:Y(pc),x2:X(dc),y2:270});
+$(&#x27;#prefGu&#x27;).textContent=&#x27;+&#x27;+f(dg,2);$(&#x27;#prefGp&#x27;).textContent=f(pg,2);$(&#x27;#prefCu&#x27;).textContent=&#x27;+&#x27;+f(dc,2);$(&#x27;#prefCp&#x27;).textContent=f(pc,2)})}
+
+// §3 Barro-Gordon
+if($(&#x27;#bg&#x27;)){bind([&#x27;bgL&#x27;,&#x27;bgK&#x27;,&#x27;bgG&#x27;],function(){var l=v(&#x27;bgL&#x27;),k=v(&#x27;bgK&#x27;),g=v(&#x27;bgG&#x27;);$(&#x27;#bgLo&#x27;).textContent=f(l,2);$(&#x27;#bgKo&#x27;).textContent=f(k,2);$(&#x27;#bgGo&#x27;).textContent=f(g,1);
+var pa=l*g,pb=k*g,la=pa*pa+l*g*g,lb=pb*pb+l*g*g,m=Math.max(la,lb,0.01);
+function bar(id,w,t){$(&#x27;#&#x27;+id).setAttribute(&#x27;width&#x27;,Math.max(w,1));var tx=$(&#x27;#&#x27;+id+&#x27;t&#x27;);tx.setAttribute(&#x27;x&#x27;,190+Math.max(w,1)+6);tx.textContent=t}
+bar(&#x27;bgA&#x27;,pa*25,&#x27;π = &#x27;+f(pa,2)+&#x27;%&#x27;);bar(&#x27;bgB&#x27;,pb*25,&#x27;π = &#x27;+f(pb,2)+&#x27;%&#x27;);bar(&#x27;bgC&#x27;,la/m*270,f(la,1));bar(&#x27;bgD&#x27;,lb/m*270,f(lb,1))})}
+
+// §4 CBI
+if($(&#x27;#cbi&#x27;)){var D=[[[6,39,24,3,0],[1,13,34,20,28]],[[2,11,5,3,0],[1,7,3,2,13]],[[4,28,19,0,0],[0,6,31,18,15]]],L=[&#x27;x ≤ 0,2&#x27;,&#x27;0,2–0,4&#x27;,&#x27;0,4–0,6&#x27;,&#x27;0,6–0,8&#x27;,&#x27;x &gt; 0,8&#x27;],sv=$(&#x27;#cbi&#x27;);
+function draw(g){sv.innerHTML=&#x27;&#x27;;el(&#x27;path&#x27;,{d:&#x27;M40 200H510&#x27;,stroke:&#x27;var(--muted)&#x27;},sv);[10,20,30,40].forEach(function(n){el(&#x27;path&#x27;,{d:&#x27;M40 &#x27;+(200-n*4.5)+&#x27;H510&#x27;,stroke:&#x27;var(--rule)&#x27;,&#x27;stroke-dasharray&#x27;:&#x27;2 3&#x27;},sv);el(&#x27;text&#x27;,{x:34,y:204-n*4.5,&#x27;font-size&#x27;:10.5,&#x27;text-anchor&#x27;:&#x27;end&#x27;,&#x27;class&#x27;:&#x27;mut&#x27;},sv,n)});
+var tot=[0,0];D[g].forEach(function(s,j){s.forEach(function(n,i){tot[j]+=n;var x=60+i*92+j*32;el(&#x27;rect&#x27;,{x:x,y:200-n*4.5,width:28,height:n*4.5,rx:3,fill:j?&#x27;var(--brick)&#x27;:&#x27;var(--muted)&#x27;},sv);el(&#x27;text&#x27;,{x:x+14,y:195-n*4.5,&#x27;font-size&#x27;:11,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-weight&#x27;:600},sv,n)})});
+L.forEach(function(t,i){el(&#x27;text&#x27;,{x:90+i*92,y:220,&#x27;font-size&#x27;:11.5,&#x27;text-anchor&#x27;:&#x27;middle&#x27;},sv,t)});el(&#x27;text&#x27;,{x:510,y:236,&#x27;font-size&#x27;:11,&#x27;text-anchor&#x27;:&#x27;end&#x27;,&#x27;class&#x27;:&#x27;mut&#x27;},sv,&#x27;Totale: &#x27;+tot[0]+&#x27; (1980–89) · &#x27;+tot[1]+&#x27; (2003)&#x27;)}
+$$(&#x27;#cbiBtns button&#x27;).forEach(function(b){b.addEventListener(&#x27;click&#x27;,function(){$$(&#x27;#cbiBtns button&#x27;).forEach(function(x){x.classList.toggle(&#x27;on&#x27;,x===b)});draw(+b.dataset.g)})});draw(0)}
+
+// §6 tassi
+if($(&#x27;#rates&#x27;)){var E=[3,4.75,3.25,2.75,2,2,2.25,3.5,4,2.5,1,1,1,0.75,0.25,0.05,0.05,0,0,0,0,0,0,2.5,4.5,3.15,2.15],U=[5.5,6.5,1.75,1.25,1,2.25,4.25,5.25,4.25,0.13,0.13,0.13,0.13,0.13,0.13,0.13,0.38,0.63,1.38,2.38,1.63,0.13,0.13,4.38,5.38,4.38,3.63],
+N={2001:&#x27;Rallentamento USA: la Fed taglia molto più della BCE.&#x27;,2003:&#x27;Fed all\&#x27;1%: tassi «troppo bassi troppo a lungo» (2002–05).&#x27;,2006:&#x27;Boom 2004–06: la Fed alza più in fretta e più in alto.&#x27;,2008:&#x27;Crisi finanziaria: la Fed va quasi a zero subito, la BCE scende più lentamente.&#x27;,2011:&#x27;La BCE alza i tassi due volte nel 2011, poi li riporta giù.&#x27;,2015:&#x27;La Fed inizia a risalire; la BCE è a zero e avvia il QE.&#x27;,2018:&#x27;La Fed ha già riportato i tassi oltre il 2%; la BCE resta a zero.&#x27;,2020:&#x27;COVID: entrambe a zero (o quasi).&#x27;,2022:&#x27;Ondata d\&#x27;inflazione: rialzi rapidi su entrambe le sponde.&#x27;,2023:&#x27;Picco dei tassi: Fed oltre 5%, BCE 4,5%.&#x27;},
+sv=$(&#x27;#rates&#x27;),X=function(y){return 50+(y-1999)*18},Y=function(v){return 210-v*28};
+[0,2,4,6].forEach(function(n){el(&#x27;path&#x27;,{d:&#x27;M50 &#x27;+Y(n)+&#x27;H536&#x27;,stroke:n?&#x27;var(--rule)&#x27;:&#x27;var(--muted)&#x27;,&#x27;stroke-dasharray&#x27;:n?&#x27;2 3&#x27;:&#x27;&#x27;},sv);el(&#x27;text&#x27;,{x:44,y:Y(n)+4,&#x27;font-size&#x27;:10.5,&#x27;text-anchor&#x27;:&#x27;end&#x27;,&#x27;class&#x27;:&#x27;mut&#x27;},sv,n+&#x27;%&#x27;)});
+[2000,2005,2010,2015,2020,2025].forEach(function(y){el(&#x27;text&#x27;,{x:X(y),y:228,&#x27;font-size&#x27;:10.5,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;class&#x27;:&#x27;mut&#x27;},sv,y)});
+function step(a,c){var d=&#x27;&#x27;;a.forEach(function(v,i){d+=(i?&#x27;L&#x27;:&#x27;M&#x27;)+X(1999+i)+&#x27; &#x27;+Y(v)+&#x27;H&#x27;+X(2000+i)});el(&#x27;path&#x27;,{d:d,fill:&#x27;none&#x27;,stroke:c,&#x27;stroke-width&#x27;:2.2},sv)}
+step(U,&#x27;var(--brick)&#x27;);step(E,&#x27;var(--slate)&#x27;);var mk=el(&#x27;rect&#x27;,{y:10,width:18,height:202,fill:&#x27;var(--ochre)&#x27;,opacity:.18},sv);
+bind([&#x27;rY&#x27;],function(){var y=v(&#x27;rY&#x27;),i=y-1999;$(&#x27;#rYo&#x27;).textContent=y;mk.setAttribute(&#x27;x&#x27;,X(y));$(&#x27;#rE&#x27;).textContent=&#x27;≈ &#x27;+f(E[i],2)+&#x27;%&#x27;;$(&#x27;#rU&#x27;).textContent=&#x27;≈ &#x27;+f(U[i],2)+&#x27;%&#x27;;$(&#x27;#rN&#x27;).textContent=N[y]||&#x27;&#x27;})}
+
+// §6 output gap
+if($(&#x27;#ogY&#x27;)){bind([&#x27;ogY&#x27;,&#x27;ogP&#x27;],function(){var y=v(&#x27;ogY&#x27;),p=v(&#x27;ogP&#x27;),g=(y-p)/p*100;$(&#x27;#ogYo&#x27;).textContent=f(y,1);$(&#x27;#ogPo&#x27;).textContent=f(p,1);$(&#x27;#ogR&#x27;).textContent=(g&gt;0?&#x27;+&#x27;:&#x27;&#x27;)+f(g,2)+&#x27;%&#x27;;
+$(&#x27;#ogM&#x27;).textContent=g&lt;-0.25?&#x27;Gap negativo: risorse inutilizzate, fase recessiva → pressione per tassi più bassi.&#x27;:g&gt;0.25?&#x27;Gap positivo: economia surriscaldata, rischio inflazione → pressione per tassi più alti.&#x27;:&#x27;Economia vicina al potenziale.&#x27;})}
+
+// §8 rotazione
+if($(&#x27;#rot&#x27;)){var G1=[&#x27;DE&#x27;,&#x27;FR&#x27;,&#x27;IT&#x27;,&#x27;ES&#x27;,&#x27;NL&#x27;],G2=[&#x27;AT&#x27;,&#x27;BE&#x27;,&#x27;HR&#x27;,&#x27;CY&#x27;,&#x27;EE&#x27;,&#x27;FI&#x27;,&#x27;GR&#x27;,&#x27;IE&#x27;,&#x27;LV&#x27;,&#x27;LT&#x27;,&#x27;LU&#x27;,&#x27;MT&#x27;,&#x27;PT&#x27;,&#x27;SK&#x27;,&#x27;SI&#x27;],n=20,m=0,sv=$(&#x27;#rot&#x27;);
+function draw(){sv.innerHTML=&#x27;&#x27;;var g2=n===21?G2.concat([&#x27;BG&#x27;]):G2,cx=120,cy=135,R=95;
+el(&#x27;text&#x27;,{x:cx,y:cy-4,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-size&#x27;:13,&#x27;font-weight&#x27;:600},sv,&#x27;21 voti&#x27;);el(&#x27;text&#x27;,{x:cx,y:cy+14,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-size&#x27;:11,&#x27;class&#x27;:&#x27;mut&#x27;},sv,&#x27;mese &#x27;+(m+1));
+var cols=[];for(var i=0;i&lt;6;i++)cols.push(&#x27;var(--slate)&#x27;);for(i=0;i&lt;4;i++)cols.push(&#x27;var(--brick)&#x27;);for(i=0;i&lt;11;i++)cols.push(&#x27;var(--sage)&#x27;);
+cols.forEach(function(c,i){var a=-Math.PI/2+i*2*Math.PI/21;el(&#x27;circle&#x27;,{cx:cx+R*Math.cos(a),cy:cy+R*Math.sin(a),r:10,fill:c},sv)});
+el(&#x27;text&#x27;,{x:250,y:28,&#x27;font-size&#x27;:12,&#x27;font-weight&#x27;:600,style:&#x27;fill:var(--slate)&#x27;},sv,&#x27;Executive Board: 6 voti permanenti&#x27;);
+el(&#x27;text&#x27;,{x:250,y:58,&#x27;font-size&#x27;:12,&#x27;font-weight&#x27;:600,style:&#x27;fill:var(--brick)&#x27;},sv,&#x27;Gruppo 1 · 4 voti&#x27;);
+G1.forEach(function(c,i){var on=i!==m%5;el(&#x27;rect&#x27;,{x:250+i*48,y:66,width:42,height:24,rx:5,fill:on?&#x27;var(--brick)&#x27;:&#x27;none&#x27;,stroke:&#x27;var(--brick)&#x27;},sv);el(&#x27;text&#x27;,{x:271+i*48,y:83,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-size&#x27;:11.5,style:on?&#x27;fill:var(--paper)&#x27;:&#x27;fill:var(--muted)&#x27;},sv,c)});
+el(&#x27;text&#x27;,{x:250,y:118,&#x27;font-size&#x27;:12,&#x27;font-weight&#x27;:600,style:&#x27;fill:var(--sage)&#x27;},sv,&#x27;Gruppo 2 · 11 voti&#x27;);
+var off=g2.length-11,st=(m*off)%g2.length;g2.forEach(function(c,i){var k=(i-st+g2.length)%g2.length,on=k&gt;=off,r=Math.floor(i/6),q=i%6;el(&#x27;rect&#x27;,{x:250+q*42,y:126+r*30,width:38,height:24,rx:5,fill:on?&#x27;var(--sage)&#x27;:&#x27;none&#x27;,stroke:&#x27;var(--sage)&#x27;},sv);el(&#x27;text&#x27;,{x:269+q*42,y:143+r*30,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-size&#x27;:11.5,style:on?&#x27;fill:var(--paper)&#x27;:&#x27;fill:var(--muted)&#x27;},sv,c)});
+var b=el(&#x27;g&#x27;,{style:&#x27;cursor:pointer&#x27;,tabindex:0,role:&#x27;button&#x27;},sv);el(&#x27;rect&#x27;,{x:250,y:232,width:150,height:28,rx:14,fill:&#x27;var(--card)&#x27;,stroke:&#x27;var(--ochre)&#x27;},b);el(&#x27;text&#x27;,{x:325,y:250,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-size&#x27;:12},b,&#x27;Mese successivo →&#x27;);
+b.addEventListener(&#x27;click&#x27;,function(){m++;draw()});b.addEventListener(&#x27;keydown&#x27;,function(e){if(e.key===&#x27;Enter&#x27;||e.key===&#x27; &#x27;){e.preventDefault();m++;draw()}});
+$(&#x27;#rotA&#x27;).textContent=&#x27;4 voti / 5 governatori = 0,80&#x27;;$(&#x27;#rotB&#x27;).textContent=&#x27;11 voti / &#x27;+g2.length+&#x27; governatori = &#x27;+f(11/g2.length,2);
+$(&#x27;#rotC&#x27;).innerHTML=n===20?&#x27;Esempio della slide 48 (20 Stati). Colorati = votano questo mese; vuoti = senza voto. L\&#x27;ordine reale di rotazione è fissato dalla BCE: qui è semplificato.&#x27;:&#x27;&lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt; Dal 1° gennaio 2026 con la Bulgaria i governatori sono 21: il gruppo 2 ha 16 governatori per 11 voti, quindi la frequenza scende a ≈ 0,69. &lt;a href=&quot;https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260206~9124ac61e7.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Blog BCE, febbraio 2026&lt;/a&gt;. Ordine di rotazione semplificato.&#x27;}
+$(&#x27;#rot20&#x27;).addEventListener(&#x27;click&#x27;,function(){n=20;m=0;this.classList.add(&#x27;on&#x27;);$(&#x27;#rot21&#x27;).classList.remove(&#x27;on&#x27;);draw()});
+$(&#x27;#rot21&#x27;).addEventListener(&#x27;click&#x27;,function(){n=21;m=0;this.classList.add(&#x27;on&#x27;);$(&#x27;#rot20&#x27;).classList.remove(&#x27;on&#x27;);draw()});draw()}
+
+// §9 Taylor
+if($(&#x27;#tP&#x27;)){bind([&#x27;tP&#x27;,&#x27;tX&#x27;,&#x27;tR&#x27;,&#x27;tT&#x27;,&#x27;tA&#x27;,&#x27;tB&#x27;],function(){var p=v(&#x27;tP&#x27;),x=v(&#x27;tX&#x27;),r=v(&#x27;tR&#x27;),t=v(&#x27;tT&#x27;),a=v(&#x27;tA&#x27;),b=v(&#x27;tB&#x27;);
+$(&#x27;#tPo&#x27;).textContent=f(p,1);$(&#x27;#tXo&#x27;).textContent=f(x,1);$(&#x27;#tRo&#x27;).textContent=f(r,1);$(&#x27;#tTo&#x27;).textContent=f(t,1);$(&#x27;#tAo&#x27;).textContent=f(a,1);$(&#x27;#tBo&#x27;).textContent=f(b,1);
+var o=r+p+a*(p-t)+b*x;$(&#x27;#tOut&#x27;).textContent=f(o,2)+&#x27;%&#x27;;
+$(&#x27;#tDec&#x27;).textContent=&#x27;= ρ &#x27;+f(r,1)+&#x27; + ṗ &#x27;+f(p,1)+&#x27; + a(ṗ−ṗ*) &#x27;+f(a*(p-t),2)+&#x27; + b·x &#x27;+f(b*x,2)+(o&lt;0?&#x27; → negativo: oltre il lower bound servono strumenti non convenzionali.&#x27;:&#x27;&#x27;)})}
+
+if($(&#x27;#tay&#x27;)){var C=[[&#x27;FIN&#x27;,0,.02],[&#x27;IRL&#x27;,0,.02],[&#x27;ESP&#x27;,.24,.14],[&#x27;NL&#x27;,1.04,.06],[&#x27;FR&#x27;,1.5,.2],[&#x27;DE&#x27;,1.57,.27],[&#x27;IT&#x27;,1.59,.17],[&#x27;PT&#x27;,1.64,.02],[&#x27;AT&#x27;,2.07,.03],[&#x27;LU&#x27;,2.6,0],[&#x27;BE&#x27;,2.8,.04],[&#x27;GR&#x27;,3.97,.03]],eb=false,sv=$(&#x27;#tay&#x27;),X=function(v){return 50+v*105},Y=function(w){return 165-w*480};
+function draw(){sv.innerHTML=&#x27;&#x27;;el(&#x27;path&#x27;,{d:&#x27;M50 165H520M50 165V15&#x27;,stroke:&#x27;var(--muted)&#x27;,fill:&#x27;none&#x27;},sv);
+[0,1,2,3,4].forEach(function(n){el(&#x27;text&#x27;,{x:X(n),y:180,&#x27;font-size&#x27;:10.5,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;class&#x27;:&#x27;mut&#x27;},sv,n+&#x27;%&#x27;)});[.1,.2,.3].forEach(function(w){el(&#x27;text&#x27;,{x:44,y:Y(w)+4,&#x27;font-size&#x27;:10.5,&#x27;text-anchor&#x27;:&#x27;end&#x27;,&#x27;class&#x27;:&#x27;mut&#x27;},sv,f(w,1))});
+el(&#x27;text&#x27;,{x:56,y:16,&#x27;font-size&#x27;:11,&#x27;class&#x27;:&#x27;mut&#x27;},sv,&#x27;peso economico&#x27;);
+el(&#x27;path&#x27;,{d:&#x27;M&#x27;+X(1.41)+&#x27; 15V165&#x27;,stroke:&#x27;var(--brick)&#x27;,&#x27;stroke-dasharray&#x27;:&#x27;5 4&#x27;,&#x27;stroke-width&#x27;:1.6},sv);el(&#x27;text&#x27;,{x:X(1.41)-4,y:26,&#x27;font-size&#x27;:11,&#x27;text-anchor&#x27;:&#x27;end&#x27;,style:&#x27;fill:var(--brick)&#x27;},sv,&#x27;BCE 1,41&#x27;);
+var ys={};C.forEach(function(c){var k=c[1].toFixed(2),dy=ys[k]?-14:0;ys[k]=1;el(&#x27;circle&#x27;,{cx:X(c[1]),cy:Y(c[2]),r:5.5,fill:&#x27;var(--ochre)&#x27;},sv);el(&#x27;text&#x27;,{x:X(c[1])+8,y:Y(c[2])+4+dy,&#x27;font-size&#x27;:11},sv,c[0])});
+var I=[[-1,1,&#x27;&lt;1&#x27;],[1,1.5,&#x27;1–1,5&#x27;],[1.5,2,&#x27;1,5–2&#x27;],[2,2.5,&#x27;2–2,5&#x27;],[2.5,9,&#x27;&gt;2,5&#x27;]],cnt=I.map(function(r){return C.filter(function(c){return c[1]&gt;=r[0]&amp;&amp;c[1]&lt;r[1]}).length});if(eb)cnt[1]+=6;
+I.forEach(function(r,i){var x=75+i*92,h=cnt[i]*9;el(&#x27;rect&#x27;,{x:x,y:310-h,width:60,height:h,rx:3,fill:(eb&amp;&amp;i===1)?&#x27;var(--brick)&#x27;:&#x27;var(--ochre)&#x27;},sv);el(&#x27;text&#x27;,{x:x+30,y:305-h,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-size&#x27;:11.5,&#x27;font-weight&#x27;:600},sv,cnt[i]);el(&#x27;text&#x27;,{x:x+30,y:325,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;font-size&#x27;:11},sv,r[2])});
+el(&#x27;text&#x27;,{x:52,y:202,&#x27;font-size&#x27;:11,&#x27;class&#x27;:&#x27;mut&#x27;},sv,&#x27;voti per intervallo di tasso desiderato&#x27;);
+var vs=C.map(function(c){return c[1]});if(eb)for(var i=0;i&lt;6;i++)vs.push(1.41);vs.sort(function(a,b){return a-b});var h=vs.length/2,md=vs.length%2?vs[Math.floor(h)]:(vs[h-1]+vs[h])/2;
+$(&#x27;#tayMed&#x27;).textContent=f(md,2)+&#x27;% (&#x27;+vs.length+&#x27; voti&#x27;+(eb?&#x27;; distribuzione unimodale)&#x27;:&#x27;; distribuzione multimodale)&#x27;)}
+$(&#x27;#ebOff&#x27;).addEventListener(&#x27;click&#x27;,function(){eb=false;this.classList.add(&#x27;on&#x27;);$(&#x27;#ebOn&#x27;).classList.remove(&#x27;on&#x27;);draw()});
+$(&#x27;#ebOn&#x27;).addEventListener(&#x27;click&#x27;,function(){eb=true;this.classList.add(&#x27;on&#x27;);$(&#x27;#ebOff&#x27;).classList.remove(&#x27;on&#x27;);draw()});draw()}
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></body></html>
