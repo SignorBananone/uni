@@ -1,0 +1,969 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Riassunto · 13_ECB_monetaryPolicyInstruments and QE_26-27.pdf</title><link rel="icon" href="data:,">
+<style>html,body{margin:0;height:100%}body{display:flex;flex-direction:column}iframe{flex:1;border:0;width:100%}</style>
+</head><body><nav style="font:14px/1.4 system-ui,sans-serif;padding:6px 12px;text-align:right"><a href="../../../../riassunti/EUROPEAN%20ECONOMIC%20POLICY%20-%20149006-ENG%20-%202026-27/Slides/13-EEP/13_ECB_monetaryPolicyInstruments%20and%20QE_26-27.html" style="color:inherit;margin-right:.8em;font-weight:700">Italiano</a></nav><iframe sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" title="Riassunto · 13_ECB_monetaryPolicyInstruments and QE_26-27.pdf"
+srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;it&quot;&gt;
+&lt;head&gt;&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; font-src &#x27;self&#x27;; img-src data:; form-action &#x27;none&#x27;; base-uri &#x27;none&#x27;&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;BCE: strumenti di politica monetaria, operational framework e QE — canvas di studio&lt;/title&gt;
+&lt;style&gt;
+@font-face{font-family:&quot;Newsreader&quot;;src:url(&quot;../../../../static/fonts/newsreader-latin-wght-normal.woff2&quot;) format(&quot;woff2&quot;);font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:&quot;IBM Plex Sans&quot;;src:url(&quot;../../../../static/fonts/ibm-plex-sans-latin-wght-normal.woff2&quot;) format(&quot;woff2&quot;);font-weight:100 700;font-style:normal;font-display:swap}
+:root{
+--paper:oklch(97% 0.012 80);--ink:oklch(21% 0.014 60);--muted:oklch(45% 0.014 60);--rule:oklch(86% 0.014 75);--card:oklch(99% 0.006 80);
+--accent:oklch(50% 0.15 35);--accbg:oklch(94% 0.035 35);
+--sage:oklch(48% 0.08 150);--sagebg:oklch(94% 0.03 150);
+--ochre:oklch(52% 0.11 85);--ochrebg:oklch(94% 0.045 85);
+--slate:oklch(47% 0.07 250);--slatebg:oklch(94% 0.025 250);
+--brick:oklch(48% 0.13 25);--brickbg:oklch(94% 0.03 25);
+--c:var(--accent);--cbg:var(--accbg);
+--serif:&quot;Newsreader&quot;,Georgia,&quot;Times New Roman&quot;,serif;--sans:&quot;IBM Plex Sans&quot;,system-ui,-apple-system,&quot;Segoe UI&quot;,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+--paper:oklch(19% 0.012 60);--ink:oklch(92% 0.012 80);--muted:oklch(72% 0.012 75);--rule:oklch(35% 0.014 70);--card:oklch(23% 0.012 60);
+--accent:oklch(70% 0.14 35);--accbg:oklch(28% 0.045 35);
+--sage:oklch(74% 0.09 150);--sagebg:oklch(26% 0.035 150);
+--ochre:oklch(78% 0.11 85);--ochrebg:oklch(27% 0.04 85);
+--slate:oklch(74% 0.07 250);--slatebg:oklch(26% 0.035 250);
+--brick:oklch(72% 0.12 25);--brickbg:oklch(27% 0.04 25);
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.15;margin:1.4em 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);font-weight:400;letter-spacing:-.01em;margin:.2em 0 .3em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-top:0}
+h3{font-size:1.4rem;color:var(--c)}
+h4{font-size:1.12rem}
+p{margin:.6em 0}
+a{color:var(--accent)}
+em.t,.term{font-style:normal;font-weight:600;color:var(--c)}
+.gloss{font-size:.92em;color:var(--muted)}
+header.hero{padding:56px 0 24px;border-bottom:1px solid var(--rule)}
+.kicker{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.lede{font-family:var(--serif);font-size:1.25rem;max-width:44em;color:var(--muted)}
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in oklch,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 20px;scrollbar-width:thin}
+nav.toc a{flex:none;text-decoration:none;color:var(--ink);font-size:.85rem;padding:4px 10px;border-radius:99px;border:1px solid var(--rule);white-space:nowrap}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section.part{padding:48px 0 30px;border-bottom:1px solid var(--rule)}
+.s-sage{--c:var(--sage);--cbg:var(--sagebg)}.s-ochre{--c:var(--ochre);--cbg:var(--ochrebg)}.s-slate{--c:var(--slate);--cbg:var(--slatebg)}.s-brick{--c:var(--brick);--cbg:var(--brickbg)}
+.partnum{font-family:var(--serif);font-size:1rem;color:var(--c);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.band{height:6px;width:72px;background:var(--c);border-radius:3px;margin:6px 0 14px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin:16px 0}
+.tint{background:var(--cbg);border-color:transparent}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.def{border-left:4px solid var(--c);background:var(--cbg);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+.def b:first-child{color:var(--c)}
+.formula{font-family:var(--serif);font-size:1.2rem;text-align:center;padding:14px;background:var(--card);border:1px dashed var(--rule);border-radius:10px;margin:12px 0;overflow-x:auto}
+.src{font-size:.78rem;color:var(--muted);margin-top:6px}
+.src::before{content:&quot;▸ &quot;}
+.ext{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:1px 7px;border-radius:99px;background:var(--accbg);color:var(--accent);border:1px solid color-mix(in oklch,var(--accent) 40%,transparent);vertical-align:middle}
+.slide{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:1px 7px;border-radius:99px;background:var(--cbg);color:var(--c);vertical-align:middle}
+blockquote{font-family:var(--serif);font-size:1.18rem;font-style:italic;margin:16px 0;padding:6px 0 6px 18px;border-left:3px solid var(--accent)}
+blockquote cite{display:block;font-style:normal;font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:6px}
+details{border:1px solid var(--rule);border-radius:12px;background:var(--card);margin:10px 0;padding:0 16px}
+details&gt;summary{cursor:pointer;padding:12px 0;font-weight:600;list-style:none;display:flex;gap:10px;align-items:baseline}
+details&gt;summary::-webkit-details-marker{display:none}
+details&gt;summary::before{content:&quot;+&quot;;font-family:var(--serif);color:var(--c);font-size:1.3rem;line-height:1;width:14px;flex:none}
+details[open]&gt;summary::before{content:&quot;–&quot;}
+details&gt;div{padding:0 0 14px}
+.tabs{margin:16px 0}
+.tablist{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--rule)}
+.tablist button{font:inherit;font-size:.9rem;background:none;border:1px solid transparent;border-bottom:none;padding:8px 14px;border-radius:10px 10px 0 0;cursor:pointer;color:var(--muted)}
+.tablist button[aria-selected=&quot;true&quot;]{background:var(--cbg);color:var(--c);border-color:var(--rule);font-weight:600}
+.tabpanel{padding:16px 4px}
+.tabpanel[hidden]{display:none}
+.stepper .stepnav{display:flex;align-items:center;gap:10px;margin-top:10px}
+.stepper button,.btn{font:inherit;font-size:.9rem;padding:6px 14px;border-radius:99px;border:1px solid var(--c);background:var(--card);color:var(--c);cursor:pointer}
+.stepper button:hover,.btn:hover{background:var(--cbg)}
+.stepper button:disabled{opacity:.35;cursor:default}
+.step{display:none}.step.on{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1}}
+.dots{display:flex;gap:5px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--rule)}.dots i.on{background:var(--c)}
+.timeline{position:relative;margin:18px 0;padding-left:26px}
+.timeline::before{content:&quot;&quot;;position:absolute;left:8px;top:4px;bottom:4px;width:2px;background:var(--rule)}
+.tl{position:relative;margin:0 0 14px}
+.tl::before{content:&quot;&quot;;position:absolute;left:-23px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--c)}
+.tl b.d{font-family:var(--serif);color:var(--c);font-size:1.05rem}
+svg{max-width:100%;height:auto;display:block}
+svg text{font-family:var(--sans);fill:var(--ink)}
+.fig{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px;margin:16px 0}
+.fig figcaption,.cap{font-size:.85rem;color:var(--muted);margin-top:8px}
+.ctrl{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:10px 0;font-size:.9rem}
+.ctrl label{display:flex;flex-direction:column;gap:2px;min-width:180px;flex:1}
+.ctrl output{font-weight:600;color:var(--c)}
+input[type=range]{width:100%;accent-color:var(--c)}
+.readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0}
+.readout div{background:var(--cbg);border-radius:10px;padding:8px 12px;font-size:.85rem}
+.readout b{display:block;font-family:var(--serif);font-size:1.35rem;color:var(--c);font-weight:500}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}
+th,td{border-bottom:1px solid var(--rule);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-family:var(--serif);font-weight:600;font-size:1rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.quiz{background:var(--cbg);border-radius:16px;padding:18px 20px;margin:26px 0 6px}
+.quiz h4{margin:0 0 8px;color:var(--c)}
+.quiz details{background:var(--card)}
+.quiz details&gt;summary{font-weight:500}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--cbg);color:var(--c);font-size:.8rem;font-weight:600;margin:2px 4px 2px 0}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule);border-radius:14px;overflow:hidden;margin:14px 0}
+.vs&gt;div{padding:14px 16px}.vs&gt;div:first-child{border-right:1px solid var(--rule)}
+.vs h4{margin:0 0 6px}
+@media (max-width:640px){.vs{grid-template-columns:1fr}.vs&gt;div:first-child{border-right:none;border-bottom:1px solid var(--rule)}body{font-size:16px}}
+.map a{cursor:pointer}
+.map .node rect{stroke-width:1.5;transition:transform .2s}
+.map a:hover rect,.map a:focus rect{stroke-width:3}
+.map .edge{fill:none;stroke:var(--muted);stroke-width:1.4;opacity:.6}
+.map .elab{font-size:11px;fill:var(--muted)}
+.f-sage{fill:var(--sagebg);stroke:var(--sage)}.f-ochre{fill:var(--ochrebg);stroke:var(--ochre)}.f-slate{fill:var(--slatebg);stroke:var(--slate)}.f-brick{fill:var(--brickbg);stroke:var(--brick)}.f-acc{fill:var(--accbg);stroke:var(--accent)}
+.t-c{fill:var(--c)}.t-m{fill:var(--muted)}.t-acc{fill:var(--accent)}
+.st-sage{stroke:var(--sage)}.st-ochre{stroke:var(--ochre)}.st-slate{stroke:var(--slate)}.st-brick{stroke:var(--brick)}.st-acc{stroke:var(--accent)}.st-ink{stroke:var(--ink)}.st-rule{stroke:var(--rule)}.st-m{stroke:var(--muted)}
+.fl-sage{fill:var(--sage)}.fl-ochre{fill:var(--ochre)}.fl-slate{fill:var(--slate)}.fl-brick{fill:var(--brick)}.fl-acc{fill:var(--accent)}.fl-c{fill:var(--c)}.fl-cbg{fill:var(--cbg)}.fl-card{fill:var(--card)}.fl-rule{fill:var(--rule)}
+.loop .ln{opacity:.25;transition:opacity .3s}.loop .ln.on{opacity:1}
+.note{font-size:.88rem;color:var(--muted);border-top:1px dashed var(--rule);padding-top:8px;margin-top:14px}
+.refs .card{margin:12px 0}
+.refs h4{margin:0 0 4px}
+.refs .meta{font-size:.85rem;color:var(--muted)}
+footer{padding:36px 0 60px;text-align:center;color:var(--muted);font-size:.92rem}
+.bars rect{transition:height .25s,y .25s}
+.toggle{display:inline-flex;gap:8px;align-items:center;font-size:.9rem;cursor:pointer}
+.toggle input{accent-color:var(--c);width:18px;height:18px}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header class=&quot;hero&quot;&gt;
+&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;kicker&quot;&gt;European Economic Policy 2026-27 · Lezione 13 · canvas di studio&lt;/div&gt;
+&lt;h1&gt;La BCE in azione: strumenti, operational framework e QE&lt;/h1&gt;
+&lt;p class=&quot;lede&quot;&gt;Come la Banca Centrale Europea “tocca” l’economia: dai tre strumenti classici al passaggio dal &lt;i&gt;corridor&lt;/i&gt; al &lt;i&gt;floor system&lt;/i&gt;; dalla crisi del 2008 al debito sovrano (SMP, OMT, “whatever it takes”); dal quantitative easing alla pandemia (PEPP, TPI); infine la banking union.&lt;/p&gt;
+&lt;p class=&quot;gloss&quot;&gt;Fonte principale: &lt;code&gt;corso/Slides/13-EEP/13_ECB_monetaryPolicyInstruments and QE_26-27.pdf&lt;/code&gt; (89 slide). Le parti marcate &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt; vengono da ricerche web e riportano il link; tutto il resto riassume o spiega le slide.&lt;/p&gt;
+
+&lt;figure class=&quot;fig map&quot; aria-label=&quot;Mappa concettuale della lezione&quot;&gt;
+&lt;svg viewBox=&quot;0 0 900 430&quot; role=&quot;img&quot; aria-labelledby=&quot;maptitle&quot;&gt;
+&lt;title id=&quot;maptitle&quot;&gt;Mappa concettuale: clicca un riquadro per andare alla sezione&lt;/title&gt;
+&lt;defs&gt;&lt;marker id=&quot;ar&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;7&quot; markerHeight=&quot;7&quot; orient=&quot;auto-start-reverse&quot;&gt;&lt;path d=&quot;M0 0L10 5L0 10z&quot; class=&quot;fl-rule&quot; style=&quot;fill:var(--muted)&quot;/&gt;&lt;/marker&gt;&lt;/defs&gt;
+&lt;!-- edges --&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M255 70 L325 70&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;262&quot; y=&quot;60&quot;&gt;tassi = pareti&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M635 70 L575 70&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;578&quot; y=&quot;60&quot;&gt;eccesso liquidità&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M745 105 L745 180&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;752&quot; y=&quot;148&quot;&gt;frammentazione&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M640 215 L575 215&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;578&quot; y=&quot;205&quot;&gt;ZLB&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M450 180 L450 105&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;456&quot; y=&quot;148&quot;&gt;floor dal 2015&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M325 215 L255 215&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;262&quot; y=&quot;205&quot;&gt;PEPP&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M745 250 C745 330 560 300 470 330&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;600&quot; y=&quot;300&quot;&gt;doom loop → SRM&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M745 250 C700 290 300 270 160 250&quot; marker-end=&quot;url(#ar)&quot; style=&quot;stroke-dasharray:4 4&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;300&quot; y=&quot;268&quot;&gt;OMT → TPI&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M130 105 L130 180&quot; marker-end=&quot;url(#ar)&quot; style=&quot;stroke-dasharray:4 4&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;136&quot; y=&quot;148&quot;&gt;TLTRO, PELTRO&lt;/text&gt;
+&lt;path class=&quot;edge&quot; d=&quot;M575 360 L640 360&quot; marker-end=&quot;url(#ar)&quot;/&gt;&lt;text class=&quot;elab&quot; x=&quot;580&quot; y=&quot;350&quot;&gt;stabilità fin.&lt;/text&gt;
+&lt;!-- nodes --&gt;
+&lt;a href=&quot;#strumenti&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;20&quot; y=&quot;35&quot; width=&quot;235&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-sage&quot;/&gt;&lt;text x=&quot;38&quot; y=&quot;62&quot; style=&quot;font-weight:600&quot;&gt;1 · Strumenti&lt;/text&gt;&lt;text x=&quot;38&quot; y=&quot;84&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;OMO · MRO · facilities · riserve&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#framework&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;330&quot; y=&quot;35&quot; width=&quot;245&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-ochre&quot;/&gt;&lt;text x=&quot;348&quot; y=&quot;62&quot; style=&quot;font-weight:600&quot;&gt;2 · Operational framework&lt;/text&gt;&lt;text x=&quot;348&quot; y=&quot;84&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;corridor → floor system&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#crisi2008&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;640&quot; y=&quot;35&quot; width=&quot;240&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-slate&quot;/&gt;&lt;text x=&quot;658&quot; y=&quot;62&quot; style=&quot;font-weight:600&quot;&gt;3 · Crisi 2008&lt;/text&gt;&lt;text x=&quot;658&quot; y=&quot;84&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;FRFA · EONIA · liquidità&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#sovrano&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;640&quot; y=&quot;180&quot; width=&quot;240&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-brick&quot;/&gt;&lt;text x=&quot;658&quot; y=&quot;207&quot; style=&quot;font-weight:600&quot;&gt;4 · Debito sovrano&lt;/text&gt;&lt;text x=&quot;658&quot; y=&quot;229&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;SMP · doom loop · OMT&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#qe&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;330&quot; y=&quot;180&quot; width=&quot;245&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-sage&quot;/&gt;&lt;text x=&quot;348&quot; y=&quot;207&quot; style=&quot;font-weight:600&quot;&gt;5 · ZLB, APP e QE&lt;/text&gt;&lt;text x=&quot;348&quot; y=&quot;229&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;tassi negativi · forward guidance&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#pandemia&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;20&quot; y=&quot;180&quot; width=&quot;235&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-ochre&quot;/&gt;&lt;text x=&quot;38&quot; y=&quot;207&quot; style=&quot;font-weight:600&quot;&gt;6 · Pandemia&lt;/text&gt;&lt;text x=&quot;38&quot; y=&quot;229&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;PEPP · TLTRO III · TPI&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#vigilanza&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;330&quot; y=&quot;325&quot; width=&quot;245&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-slate&quot;/&gt;&lt;text x=&quot;348&quot; y=&quot;352&quot; style=&quot;font-weight:600&quot;&gt;7 · Banking union&lt;/text&gt;&lt;text x=&quot;348&quot; y=&quot;374&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;SSM · SRM · EDIS&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#strategia&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;640&quot; y=&quot;325&quot; width=&quot;240&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-brick&quot;/&gt;&lt;text x=&quot;658&quot; y=&quot;352&quot; style=&quot;font-weight:600&quot;&gt;8 · Bilancio finale&lt;/text&gt;&lt;text x=&quot;658&quot; y=&quot;374&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;M3 · stabilità finanziaria&lt;/text&gt;&lt;/a&gt;
+&lt;a href=&quot;#approfondire&quot; class=&quot;node&quot;&gt;&lt;rect x=&quot;20&quot; y=&quot;325&quot; width=&quot;235&quot; height=&quot;70&quot; rx=&quot;14&quot; class=&quot;f-acc&quot;/&gt;&lt;text x=&quot;38&quot; y=&quot;352&quot; style=&quot;font-weight:600&quot;&gt;Per approfondire&lt;/text&gt;&lt;text x=&quot;38&quot; y=&quot;374&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;paper, sentenze, norme&lt;/text&gt;&lt;/a&gt;
+&lt;/svg&gt;
+&lt;figcaption&gt;Mappa concettuale. Clicca un riquadro per saltare alla sezione. Le frecce tratteggiate indicano un&#x27;eredità: strumenti del 2012-14 riusati nel 2020-22.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+
+&lt;nav class=&quot;toc&quot; aria-label=&quot;Sezioni&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;a href=&quot;#strumenti&quot;&gt;1 Strumenti&lt;/a&gt;&lt;a href=&quot;#framework&quot;&gt;2 Framework&lt;/a&gt;&lt;a href=&quot;#crisi2008&quot;&gt;3 Crisi 2008&lt;/a&gt;&lt;a href=&quot;#sovrano&quot;&gt;4 Debito sovrano&lt;/a&gt;&lt;a href=&quot;#qe&quot;&gt;5 ZLB e QE&lt;/a&gt;&lt;a href=&quot;#pandemia&quot;&gt;6 Pandemia&lt;/a&gt;&lt;a href=&quot;#vigilanza&quot;&gt;7 Banking union&lt;/a&gt;&lt;a href=&quot;#strategia&quot;&gt;8 Bilancio&lt;/a&gt;&lt;a href=&quot;#approfondire&quot;&gt;Approfondire&lt;/a&gt;
+&lt;/div&gt;&lt;/nav&gt;
+
+&lt;main&gt;
+&lt;!-- ============ 1 STRUMENTI ============ --&gt;
+&lt;section id=&quot;strumenti&quot; class=&quot;part s-sage&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 1&lt;/div&gt;&lt;h2&gt;I tre strumenti classici della BCE&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;p&gt;Prima del 2008 la BCE governava la liquidità dell&#x27;area euro con tre leve (slide 2). Dopo il 2008 ne sono state aggiunte molte altre, che vedremo nelle parti 3-6.&lt;/p&gt;
+&lt;div class=&quot;def&quot;&gt;&lt;b&gt;Liquidità (money market liquidity)&lt;/b&gt;: è la moneta di banca centrale, cioè le riserve che le banche detengono sui conti presso l&#x27;Eurosistema (BCE + banche centrali nazionali, le &lt;b&gt;NCBs&lt;/b&gt;). Le banche se la scambiano tra loro sul &lt;em class=&quot;t&quot;&gt;money market&lt;/em&gt; (mercato monetario interbancario) a brevissimo termine: il prezzo di questo prestito “overnight” (da oggi a domani) è il tasso che la BCE vuole guidare.&lt;/div&gt;
+
+&lt;div class=&quot;grid3&quot;&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;span class=&quot;pill&quot;&gt;1&lt;/span&gt;&lt;h4 style=&quot;margin:.3em 0&quot;&gt;Open market operations&lt;/h4&gt;Compravendita di titoli o prestiti contro garanzia per aumentare/ridurre la liquidità. Lo strumento &lt;b&gt;principale&lt;/b&gt;.&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;span class=&quot;pill&quot;&gt;2&lt;/span&gt;&lt;h4 style=&quot;margin:.3em 0&quot;&gt;Standing facilities&lt;/h4&gt;“Linee di credito” sempre aperte, overnight, su iniziativa delle banche: una per prendere, una per depositare.&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;span class=&quot;pill&quot;&gt;3&lt;/span&gt;&lt;h4 style=&quot;margin:.3em 0&quot;&gt;Minimum reserves&lt;/h4&gt;Obbligo di detenere una quota dei depositi come riserva presso la banca centrale.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;1 · Open market operations (OMO)&lt;/h3&gt;
+&lt;p&gt;Le &lt;em class=&quot;t&quot;&gt;open market operations&lt;/em&gt; (operazioni di mercato aperto) consistono nel comprare o vendere &lt;em class=&quot;t&quot;&gt;marketable securities&lt;/em&gt; (titoli negoziabili) per aumentare o ridurre la liquidità. Le slide distinguono due modalità:&lt;/p&gt;
+&lt;div class=&quot;tabs&quot; data-tabs&gt;
+&lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;Acquisti diretti (outright)&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Main refinancing operations&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;LTRO, TLTRO, FTO&lt;/button&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot;&gt;
+&lt;p&gt;&lt;b&gt;Classical way&lt;/b&gt;: la banca centrale compra o vende titoli direttamente sul &lt;em class=&quot;t&quot;&gt;secondary market&lt;/em&gt; (mercato secondario, dove si scambiano titoli già emessi, a differenza del &lt;em class=&quot;t&quot;&gt;primary market&lt;/em&gt; dove lo Stato li colloca la prima volta).&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Per Fed e Bank of England (BoE) è lo strumento tradizionale. Per la BCE no.&lt;/li&gt;
+&lt;li&gt;La BCE lo adotta nel &lt;b&gt;2010-2011&lt;/b&gt; con il &lt;b&gt;Securities Markets Programme (SMP)&lt;/b&gt;, acquistando titoli di Stato sul secondario.&lt;/li&gt;
+&lt;li&gt;Da &lt;b&gt;gennaio 2015&lt;/b&gt; lo usa in modo massiccio: è il &lt;b&gt;QE&lt;/b&gt; (parte 5).&lt;/li&gt;&lt;/ul&gt;
+&lt;p class=&quot;note&quot;&gt;Nota: le slide indicano il 2011 come inizio a p. 4, ma più avanti (p. 26 e 49) datano il lancio dell&#x27;SMP al 10 maggio 2010.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+&lt;p&gt;Le &lt;b&gt;MROs&lt;/b&gt; (&lt;em class=&quot;t&quot;&gt;main refinancing operations&lt;/em&gt;, operazioni di rifinanziamento principali) sono la fonte tradizionale di moneta BCE:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;sono &lt;em class=&quot;t&quot;&gt;reverse operations&lt;/em&gt;: la BCE presta liquidità e la banca dà in garanzia un titolo, che torna alla banca alla scadenza. È un prestito garantito, non un acquisto definitivo;&lt;/li&gt;
+&lt;li&gt;si svolgono &lt;b&gt;una volta a settimana&lt;/b&gt; e hanno di norma &lt;b&gt;durata una settimana&lt;/b&gt;;&lt;/li&gt;
+&lt;li&gt;il Governing Council (Consiglio direttivo) fissa il tasso applicato, il &lt;b&gt;MROR&lt;/b&gt; (&lt;i&gt;MRO rate&lt;/i&gt;), che è il “tasso ufficiale” più noto;&lt;/li&gt;
+&lt;li&gt;la liquidità è assegnata tramite &lt;em class=&quot;t&quot;&gt;tender&lt;/em&gt; (asta). Il simulatore qui sotto ne mostra il funzionamento.&lt;/li&gt;&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; role=&quot;tabpanel&quot; hidden&gt;
+&lt;ul&gt;&lt;li&gt;&lt;b&gt;LTRO&lt;/b&gt; (&lt;em class=&quot;t&quot;&gt;longer-term refinancing operations&lt;/em&gt;): mensili, durata &lt;b&gt;3 mesi&lt;/b&gt;, importo fissato in anticipo dal Governing Council. Durante le crisi la durata è salita a 6 mesi (2009) e a &lt;b&gt;3 anni&lt;/b&gt; (dicembre 2011 e febbraio 2012).&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;TLTRO&lt;/b&gt; (&lt;em class=&quot;t&quot;&gt;targeted&lt;/em&gt; LTRO): quanto una banca può prendere in prestito dipende dai suoi &lt;b&gt;prestiti a imprese non finanziarie e famiglie&lt;/b&gt;. Serie I (annunciata il 5 giugno 2014), II (10 marzo 2016), III (7 marzo 2019) e altre durante la pandemia.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;FTOs&lt;/b&gt; (&lt;em class=&quot;t&quot;&gt;fine-tuning operations&lt;/em&gt;): operazioni discrezionali, anche giornaliere. Avevano un ruolo minore, salvo eventi eccezionali come il cambio di millennio o l&#x27;11 settembre 2001.&lt;/li&gt;&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Come funziona un tender: fixed rate vs variable rate&lt;/h3&gt;
+&lt;div class=&quot;stepper card&quot; data-stepper&gt;
+&lt;div class=&quot;step on&quot;&gt;&lt;b&gt;Passo 1 · Annuncio.&lt;/b&gt; La BCE annuncia un&#x27;asta. Può essere a &lt;b&gt;tasso fisso&lt;/b&gt; (&lt;i&gt;fixed rate tender&lt;/i&gt;, il tasso è il MROR deciso dal Governing Council) o a &lt;b&gt;tasso variabile&lt;/b&gt; (&lt;i&gt;variable rate tender&lt;/i&gt;, le banche offrono anche un tasso).&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Passo 2 · Offerte.&lt;/b&gt; Le banche presentano le loro richieste (&lt;i&gt;bids&lt;/i&gt;) alle rispettive banche centrali nazionali (NCBs), che le raccolgono e le inviano alla BCE.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Passo 3 · Allotment.&lt;/b&gt; La BCE decide l&#x27;importo totale da assegnare (&lt;i&gt;allotment&lt;/i&gt;). Se le richieste superano l&#x27;offerta, assegna a ciascuna banca la &lt;b&gt;stessa percentuale&lt;/b&gt; della sua richiesta: è il riparto &lt;i&gt;pro rata&lt;/i&gt;.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Passo 4 · Storia.&lt;/b&gt; Fino al 2008 la BCE ha usato solo aste a tasso variabile (con una breve parentesi iniziale a tasso fisso, per questo la slide dice “returned”). Da ottobre 2008 usa il &lt;b&gt;tasso fisso con piena aggiudicazione&lt;/b&gt; (&lt;b&gt;FRFA&lt;/b&gt;, &lt;i&gt;Fixed Rate Full Allotment&lt;/i&gt;): ogni banca riceve tutta la liquidità richiesta al tasso prefissato, purché fornisca garanzie.&lt;/div&gt;
+&lt;div class=&quot;stepnav&quot;&gt;&lt;button data-prev&gt;← indietro&lt;/button&gt;&lt;div class=&quot;dots&quot;&gt;&lt;/div&gt;&lt;button data-next&gt;avanti →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;fig&quot; id=&quot;tender&quot;&gt;
+&lt;h4 style=&quot;margin-top:0&quot;&gt;Simulatore: riparto pro rata in un fixed-rate tender&lt;/h4&gt;
+&lt;p class=&quot;gloss&quot;&gt;Dati delle offerte presi dall&#x27;esempio delle slide (Table 9.4, European Monetary Institute 1997): 30, 40, 50, 60, 70 milioni €. Sposta il cursore dell&#x27;importo totale oppure attiva il full allotment.&lt;/p&gt;
+&lt;div class=&quot;ctrl&quot;&gt;&lt;label&gt;Importo che la BCE decide di assegnare: &lt;output id=&quot;tAllot&quot;&gt;150&lt;/output&gt; mln €&lt;input type=&quot;range&quot; id=&quot;tRange&quot; min=&quot;25&quot; max=&quot;250&quot; step=&quot;5&quot; value=&quot;150&quot;&gt;&lt;/label&gt;
+&lt;label class=&quot;toggle&quot;&gt;&lt;input type=&quot;checkbox&quot; id=&quot;tFull&quot;&gt; Full allotment (FRFA, dal 2008)&lt;/label&gt;&lt;/div&gt;
+&lt;svg id=&quot;tSvg&quot; viewBox=&quot;0 0 640 230&quot; aria-label=&quot;Grafico offerte e assegnazioni&quot;&gt;&lt;/svg&gt;
+&lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Quota di riparto&lt;b id=&quot;tRatio&quot;&gt;60%&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Totale richiesto&lt;b&gt;250&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Banca 5 riceve&lt;b id=&quot;tB5&quot;&gt;42&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;formula&quot;&gt;allotment&lt;sub&gt;i&lt;/sub&gt; = bid&lt;sub&gt;i&lt;/sub&gt; × (allotment totale / bid totali) &amp;nbsp;→&amp;nbsp; 70 × 150/250 = 70 × 0,6 = 42&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Il messaggio chiave sulle OMO&lt;/h3&gt;
+&lt;div class=&quot;card tint&quot;&gt;
+&lt;p&gt;Le OMO danno alla BCE &lt;b&gt;due canali&lt;/b&gt;:&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;&lt;b&gt;prezzo&lt;/b&gt;: alzando o abbassando il tasso sulle MRO influenza i tassi di mercato;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;quantità&lt;/b&gt;: variando l&#x27;allotment cambia &lt;b&gt;direttamente&lt;/b&gt; la quantità di liquidità.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;Le slide avvertono che tra il 2011 e il 2022 i canali principali per fornire liquidità sono stati LTRO e APP, più delle MRO.&lt;/p&gt;&lt;/div&gt;
+
+&lt;h3&gt;2 · Standing facilities: il soffitto e il pavimento&lt;/h3&gt;
+&lt;p&gt;Sono sempre disponibili e le attiva la banca, non la BCE. Fissano i limiti entro cui si muove il tasso overnight.&lt;/p&gt;
+&lt;div class=&quot;vs&quot;&gt;
+&lt;div&gt;&lt;h4&gt;Marginal lending facility (MLF)&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;La banca ottiene liquidità &lt;b&gt;overnight&lt;/b&gt; dalla propria NCB.&lt;/li&gt;&lt;li&gt;Tasso fissato dal Governing Council.&lt;/li&gt;&lt;li&gt;Nessun limite di importo, purché ci sia &lt;b&gt;collateral&lt;/b&gt; (garanzia).&lt;/li&gt;&lt;li&gt;È il &lt;b&gt;tetto&lt;/b&gt; (&lt;i&gt;ceiling&lt;/i&gt;) del tasso overnight: nessuna banca pagherebbe di più sul mercato, visto che può avere fondi dalla BCE a quel tasso.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div&gt;&lt;h4&gt;Deposit facility (DF)&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;La banca deposita overnight la liquidità in eccesso.&lt;/li&gt;&lt;li&gt;Tasso (&lt;b&gt;DFR&lt;/b&gt;, &lt;i&gt;deposit facility rate&lt;/i&gt;) fissato dal Governing Council.&lt;/li&gt;&lt;li&gt;È il &lt;b&gt;pavimento&lt;/b&gt; (&lt;i&gt;floor&lt;/i&gt;): nessuna banca presterebbe a meno di quanto ottiene depositando alla BCE.&lt;/li&gt;&lt;li&gt;Nel 2014-2015 il DFR è sceso sotto zero e lì è rimasto fino a &lt;b&gt;luglio 2022&lt;/b&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class=&quot;note&quot;&gt;La slide 11 lega il DFR negativo al 2015, quando il MRO era allo 0,05%. Le slide 51 e 61 indicano come inizio &lt;b&gt;giugno 2014&lt;/b&gt;. Le date corrette sono: DFR negativo da giugno 2014, MRO allo 0,05% da settembre 2014.&lt;/p&gt;
+
+&lt;h3&gt;Collateral: la BCE presta solo contro garanzia&lt;/h3&gt;
+&lt;div class=&quot;grid2&quot;&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Marketable assets&lt;/h4&gt;Titoli negoziati sui mercati. Per stabilire se sono ammissibili si usano di solito i &lt;b&gt;credit ratings&lt;/b&gt;, cioè i giudizi delle agenzie di rating.&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Non-marketable assets&lt;/h4&gt;Attività non negoziate, ad esempio ABS (&lt;i&gt;asset-backed securities&lt;/i&gt;, titoli garantiti da pacchetti di prestiti) non quotati. Qui l&#x27;Eurosistema fa una &lt;b&gt;propria valutazione del rischio&lt;/b&gt;.&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;Lo scopo è ridurre il rischio per l&#x27;Eurosistema quando acquisisce attività dalle banche. Nel 2008 la &lt;b&gt;lista del collateral ammesso è stata ampliata&lt;/b&gt;: è stato uno strumento anti-crisi a pieno titolo.&lt;/p&gt;
+
+&lt;h3&gt;3 · Minimum reserves&lt;/h3&gt;
+&lt;div class=&quot;card&quot;&gt;
+&lt;ul&gt;&lt;li&gt;Riserva obbligatoria pari al &lt;b&gt;2%&lt;/b&gt; dei depositi e delle passività a breve fino al 2012, poi &lt;b&gt;1%&lt;/b&gt;.&lt;/li&gt;
+&lt;li&gt;Va rispettata &lt;b&gt;in media&lt;/b&gt; sul periodo di mantenimento (6-7 settimane), non giorno per giorno. Le banche possono quindi assorbire gli shock di liquidità giornalieri.&lt;/li&gt;
+&lt;li&gt;La BCE &lt;b&gt;remunera&lt;/b&gt; le riserve obbligatorie, cioè paga un interesse su di esse.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Uso potenziale&lt;/b&gt;: alzare l&#x27;obbligo quando il credito bancario cresce troppo in fretta, dato che il credito è fortemente correlato ai prezzi delle attività (bolle).&lt;/li&gt;&lt;/ul&gt;
+&lt;p class=&quot;cap&quot;&gt;Meccanismo implicito: con una riserva più alta, ogni euro di depositi “immobilizza” più moneta di banca centrale. Aumenta così il fabbisogno di liquidità delle banche e la BCE ha più presa sul mercato monetario.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 1&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;In un fixed-rate tender le banche chiedono 400 mln, la BCE assegna 100 mln. Quanto riceve una banca che ne ha chiesti 80?&lt;/summary&gt;&lt;div&gt;Rapporto 100/400 = 0,25, quindi 80 × 0,25 = &lt;b&gt;20 mln&lt;/b&gt;. Con FRFA riceverebbe tutti gli 80.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Perché il tasso della marginal lending facility fa da “tetto” al tasso overnight?&lt;/summary&gt;&lt;div&gt;Perché la banca può sempre ottenere fondi overnight dalla NCB a quel tasso, senza limiti se ha collateral. Non ha senso pagare di più sul mercato interbancario.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Che differenza c&#x27;è tra un&#x27;operazione “reverse” (MRO) e un acquisto “outright” (SMP, QE)?&lt;/summary&gt;&lt;div&gt;Nella reverse la BCE presta contro garanzia e alla scadenza il titolo torna alla banca (prestito temporaneo). Nell&#x27;outright la BCE compra il titolo in via definitiva e lo tiene in bilancio, spesso fino a scadenza.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Come potrebbero essere usate le riserve obbligatorie per la stabilità finanziaria?&lt;/summary&gt;&lt;div&gt;Alzando l&#x27;obbligo quando il credito bancario si espande troppo rapidamente. Credito e prezzi delle attività sono correlati, quindi si frenerebbero le bolle.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ 2 FRAMEWORK ============ --&gt;
+&lt;section id=&quot;framework&quot; class=&quot;part s-ochre&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 2&lt;/div&gt;&lt;h2&gt;L&#x27;operational framework: dal corridor al floor system&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;def&quot;&gt;&lt;b&gt;Operational framework&lt;/b&gt;: è l&#x27;insieme degli strumenti con cui la BCE attua la &lt;em class=&quot;t&quot;&gt;monetary policy stance&lt;/em&gt; (orientamento di politica monetaria, cioè quanto è espansiva o restrittiva) decisa dal Governing Council. Con operazioni finanziarie dentro questo quadro la BCE guida i &lt;b&gt;tassi a breve&lt;/b&gt; per mantenere la stabilità dei prezzi.&lt;/div&gt;
+
+&lt;div class=&quot;vs&quot;&gt;
+&lt;div&gt;&lt;h4&gt;Prima della GFC: &lt;span style=&quot;color:var(--ochre)&quot;&gt;corridor approach&lt;/span&gt;&lt;/h4&gt;
+&lt;p&gt;La GFC è la &lt;em class=&quot;t&quot;&gt;Great Financial Crisis&lt;/em&gt;, la crisi finanziaria globale del 2007-09. Prima di essa il framework aveva tre componenti: &lt;b&gt;tre tassi ufficiali&lt;/b&gt;, operazioni di credito di mercato aperto e riserve obbligatorie remunerate. MLF e DF fanno da pareti di un corridoio largo &lt;b&gt;200 punti base&lt;/b&gt; e il tasso di mercato resta vicino al centro (il MRO).&lt;/p&gt;&lt;/div&gt;
+&lt;div&gt;&lt;h4&gt;Dopo la GFC: &lt;span style=&quot;color:var(--ochre)&quot;&gt;floor system&lt;/span&gt;&lt;/h4&gt;
+&lt;p&gt;Le misure anti-crisi creano un&#x27;esplosione di &lt;b&gt;excess liquidity&lt;/b&gt; (riserve oltre il necessario). Le banche hanno più liquidità di quanta ne servano, il tasso di mercato scende sul &lt;b&gt;pavimento&lt;/b&gt; (DFR) e il tasso che conta diventa il DFR.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class=&quot;gloss&quot;&gt;1 punto base (basis point, bp) = 0,01 punti percentuali. 200 bp = 2 punti.&lt;/p&gt;
+
+&lt;div class=&quot;fig&quot; id=&quot;corr&quot;&gt;
+&lt;h4 style=&quot;margin-top:0&quot;&gt;Simulatore: cosa succede al tasso overnight se cresce l&#x27;eccesso di liquidità&lt;/h4&gt;
+&lt;div class=&quot;ctrl&quot;&gt;&lt;label&gt;Excess liquidity nel sistema: &lt;output id=&quot;cOut&quot;&gt;0&lt;/output&gt; mld €&lt;input type=&quot;range&quot; id=&quot;cRange&quot; min=&quot;0&quot; max=&quot;4500&quot; step=&quot;50&quot; value=&quot;0&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+&lt;svg id=&quot;cSvg&quot; viewBox=&quot;0 0 640 260&quot; aria-label=&quot;Corridoio dei tassi&quot;&gt;&lt;/svg&gt;
+&lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Tasso overnight&lt;b id=&quot;cRate&quot;&gt;3,00%&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Regime&lt;b id=&quot;cReg&quot;&gt;corridor&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;figcaption&gt;Modello stilizzato con tassi del corridoio pre-2008 (DF 2%, MRO 3%, MLF 4%). Con liquidità scarsa il tasso sta vicino al MRO perché la BCE fornisce “solo il necessario”. Con molta liquidità in eccesso le banche cercano di prestarla, il tasso scende, ma non va sotto il DFR perché a quel tasso si può depositare alla BCE. L&#x27;eccesso di liquidità reale ha superato i 4.000 mld € nel 2021-22 (grafico Bruegel, slide 57).&lt;/figcaption&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Perché il corridoio funzionava (fino al 2007)&lt;/h3&gt;
+&lt;div class=&quot;stepper card&quot; data-stepper&gt;
+&lt;div class=&quot;step on&quot;&gt;&lt;b&gt;1 · Liquidità “su misura”.&lt;/b&gt; La BCE forniva esattamente la liquidità necessaria alle banche, cioè riserve obbligatorie più fattori autonomi come banconote e conti dello Stato. L&#x27;&lt;b&gt;offerta in eccesso&lt;/b&gt; era quindi zero.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;2 · Niente domanda in eccesso.&lt;/b&gt; Le banche coprivano il fabbisogno con quella liquidità e detenere riserve in più era costoso (il DFR era 100 bp sotto il MRO). Anche la &lt;b&gt;domanda in eccesso&lt;/b&gt; era zero.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;3 · Tasso al centro.&lt;/b&gt; Con domanda e offerta in equilibrio l&#x27;EONIA (&lt;i&gt;Euro OverNight Index Average&lt;/i&gt;, il tasso medio interbancario overnight) restava vicino al MRO, al centro del corridoio.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;4 · Trasmissione.&lt;/b&gt; Controllando il tasso a breve la BCE influenzava i tassi più lunghi e più rischiosi, quelli che contano per famiglie e imprese. Si parla di &lt;em class=&quot;t&quot;&gt;smooth transmission of monetary policy to the real economy&lt;/em&gt;, cioè di una trasmissione regolare della politica monetaria all&#x27;economia reale.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;5 · La rottura.&lt;/b&gt; Con la GFC queste condizioni vengono meno. Le misure d&#x27;emergenza portano all&#x27;abbandono del corridoio (Bruegel, 2024).&lt;/div&gt;
+&lt;div class=&quot;stepnav&quot;&gt;&lt;button data-prev&gt;← indietro&lt;/button&gt;&lt;div class=&quot;dots&quot;&gt;&lt;/div&gt;&lt;button data-next&gt;avanti →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;fig&quot; id=&quot;rates&quot;&gt;
+&lt;h4 style=&quot;margin-top:0&quot;&gt;I tre tassi ufficiali BCE, 1999-2025 &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;/h4&gt;
+&lt;div class=&quot;ctrl&quot;&gt;&lt;label&gt;Scorri la data: &lt;output id=&quot;rDate&quot;&gt;1999&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;rRange&quot; min=&quot;1999&quot; max=&quot;2025.9&quot; step=&quot;0.04&quot; value=&quot;2001&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+&lt;svg id=&quot;rSvg&quot; viewBox=&quot;0 0 700 300&quot; aria-label=&quot;Grafico dei tassi ufficiali BCE&quot;&gt;&lt;/svg&gt;
+&lt;div class=&quot;readout&quot;&gt;&lt;div&gt;MLF (tetto)&lt;b id=&quot;rMLF&quot;&gt;–&lt;/b&gt;&lt;/div&gt;&lt;div&gt;MRO&lt;b id=&quot;rMRO&quot;&gt;–&lt;/b&gt;&lt;/div&gt;&lt;div&gt;DFR (pavimento)&lt;b id=&quot;rDFR&quot;&gt;–&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Larghezza corridoio&lt;b id=&quot;rW&quot;&gt;–&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;figcaption&gt;Ricostruzione semplificata dei tassi a gradini dalla tabella ufficiale BCE (&lt;a href=&quot;https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB, Key ECB interest rates&lt;/a&gt;), che corrisponde al grafico delle slide 17 e 20. Fatti da notare: la larghezza di 200 bp fino al 2008; il corridoio ristretto nel 2008-09; il DFR negativo dal 2014 al 2022; la riduzione dello spread MRO-DFR a &lt;b&gt;15 bp&lt;/b&gt; da settembre 2024 con la revisione del framework (vedi parte “Per approfondire”); i tagli fino a 2,00 / 2,15 / 2,40% di giugno 2025, ultimi valori citati nelle slide (p. 20).&lt;/figcaption&gt;
+&lt;/div&gt;
+&lt;details&gt;&lt;summary&gt;Dopo la slide 20: cosa è successo ai tassi nel 2026? &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;/summary&gt;&lt;div&gt;
+&lt;p&gt;La slide 20 si ferma ai tassi 2,00% (DF), 2,15% (MRO), 2,40% (MLF), in vigore dall&#x27;11 giugno 2025, e cita la riunione del “18 dicembre”. Le tabelle pubblicate da banche centrali nazionali, consultate per questo riassunto, riportano &lt;b&gt;rialzi nel 2026&lt;/b&gt;: DF 2,25% da giugno 2026 e 2,50% da settembre 2026, con lo spread di 15 e 25 bp invariato. Non ho potuto verificare le decisioni successive. Controlla sempre la &lt;a href=&quot;https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;tabella ufficiale BCE&lt;/a&gt; o la pagina &lt;a href=&quot;https://www.banque-france.fr/en/policy-rates&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Banque de France – Key ECB interest rates&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 2&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;Cos&#x27;è l&#x27;operational framework?&lt;/summary&gt;&lt;div&gt;L&#x27;insieme degli strumenti con cui si attua la stance decisa dal Governing Council, guidando i tassi a breve per la stabilità dei prezzi.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Perché nel corridor system il tasso di mercato stava al centro?&lt;/summary&gt;&lt;div&gt;La BCE forniva solo la liquidità necessaria (zero offerta in eccesso) e per le banche detenere riserve extra era costoso (zero domanda in eccesso). Il mercato era in equilibrio al livello del MRO.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Perché in un floor system il tasso rilevante è il DFR?&lt;/summary&gt;&lt;div&gt;Con abbondante eccesso di liquidità le banche vogliono prestarla e il tasso scende fino al livello a cui conviene depositarla alla BCE, cioè il DFR. Il MRO diventa poco rilevante perché quasi nessuno ha bisogno di prendere fondi.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Quanto era largo il corridoio prima della crisi, in punti percentuali?&lt;/summary&gt;&lt;div&gt;200 bp = 2 punti percentuali (es. DF 2%, MLF 4%, MRO 3% al centro).&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ 3 CRISI 2008 ============ --&gt;
+&lt;section id=&quot;crisi2008&quot; class=&quot;part s-slate&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 3&lt;/div&gt;&lt;h2&gt;La crisi finanziaria 2007-2009&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;timeline&quot;&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;7 agosto 2007&lt;/b&gt; · BNP Paribas sospende tre fondi comuni perché i gestori non riescono a valutarne le attività. È il primo segnale del crollo del mercato dei mutui &lt;em class=&quot;t&quot;&gt;subprime&lt;/em&gt; USA. Da quell&#x27;estate la domanda di liquidità della banca centrale sale bruscamente.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;15 settembre 2008&lt;/b&gt; · Fallisce Lehman Brothers. Cresce l&#x27;incertezza sulla solidità delle grandi banche e il &lt;b&gt;money market&lt;/b&gt;, il mercato dove le banche si scambiano titoli a breve, si blocca quasi del tutto.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;8 ottobre 2008&lt;/b&gt; · Taglio di 50 bp &lt;b&gt;concertato&lt;/b&gt; con Bank of Canada, Bank of England, Fed, Sveriges Riksbank e Swiss National Bank. Lo stesso giorno la BCE adotta il &lt;b&gt;FRFA&lt;/b&gt; in tutte le operazioni di rifinanziamento.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;ott. 2008 – mag. 2009&lt;/b&gt; · Tagli per &lt;b&gt;325 bp&lt;/b&gt; in totale, fino all&#x27;1,00%. È una riduzione senza precedenti.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;mag. 2009&lt;/b&gt; · Programma da 60 mld € per l&#x27;acquisto di &lt;em class=&quot;t&quot;&gt;covered bonds&lt;/em&gt; (CBPP1, fino a giugno 2010).&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;dic. 2009&lt;/b&gt; · La BCE annuncia il &lt;em class=&quot;t&quot;&gt;phasing out&lt;/em&gt; (ritiro graduale) delle misure straordinarie. La crisi del debito sovrano lo interromperà.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;def&quot;&gt;&lt;b&gt;Due tipi di liquidità&lt;/b&gt;. La &lt;em class=&quot;t&quot;&gt;market liquidity&lt;/em&gt; è la facilità di vendere un&#x27;attività senza perdite: dopo i subprime le banche non riuscivano a liquidare i loro titoli. La &lt;em class=&quot;t&quot;&gt;funding liquidity&lt;/em&gt; è la capacità di finanziarsi per coprire gli sfasamenti di scadenze tra attivo e passivo. Con &lt;b&gt;entrambe congelate&lt;/b&gt; le banche si rivolgono alla banca centrale come &lt;b&gt;fonte primaria di liquidità&lt;/b&gt;.&lt;/div&gt;
+
+&lt;h3&gt;Strumenti convenzionali e non convenzionali&lt;/h3&gt;
+&lt;div class=&quot;tabs&quot; data-tabs&gt;
+&lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;Convenzionali&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Non convenzionali: enhanced credit support&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Primi risultati&lt;/button&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot;&gt;&lt;p&gt;Tagli dei tassi ufficiali: −50 bp l&#x27;8 ottobre 2008 e −325 bp in tutto fino a maggio 2009, con MRO all&#x27;1%. Sono strumenti “di prezzo”, che però funzionano solo se la trasmissione regge.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;FRFA&lt;/b&gt; in tutte le operazioni di rifinanziamento contro collateral.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Lista del collateral ampliata&lt;/b&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;LTRO fino a 6 mesi&lt;/b&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;em class=&quot;t&quot;&gt;Swap lines&lt;/em&gt; con altre banche centrali: la BCE scambia euro con valute estere, soprattutto dollari, e le presta alle banche dell&#x27;area euro.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;CBPP1&lt;/b&gt;: 60 mld € di covered bonds in euro (maggio 2009 – giugno 2010). I covered bond sono obbligazioni bancarie garantite da un pacchetto di mutui o prestiti pubblici.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;ul&gt;
+&lt;li&gt;Forte pressione al ribasso sui tassi del mercato monetario e calo dei rendimenti anche sulle scadenze un po&#x27; più lunghe.&lt;/li&gt;
+&lt;li&gt;La BCE diventa &lt;b&gt;intermediario&lt;/b&gt; tra le istituzioni finanziarie: molta liquidità presa nelle operazioni, più uso della deposit facility, bilancio dell&#x27;Eurosistema molto più grande.&lt;/li&gt;
+&lt;li&gt;Le banche chiedono &lt;b&gt;più liquidità del necessario&lt;/b&gt; e non la prestano sull&#x27;interbancario: la ridepositano alla BCE. Nasce così l&#x27;&lt;b style=&quot;color:var(--accent)&quot;&gt;excess liquidity&lt;/b&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Effetti sul tasso a breve: EONIA si stacca dal MRO&lt;/h3&gt;
+&lt;div class=&quot;fig&quot;&gt;
+&lt;svg viewBox=&quot;0 0 680 250&quot; aria-label=&quot;Schema dello spread EONIA meno MRO&quot;&gt;
+&lt;line x1=&quot;50&quot; y1=&quot;20&quot; x2=&quot;50&quot; y2=&quot;220&quot; class=&quot;st-m&quot;/&gt;&lt;line x1=&quot;50&quot; y1=&quot;110&quot; x2=&quot;660&quot; y2=&quot;110&quot; class=&quot;st-m&quot; stroke-dasharray=&quot;3 3&quot;/&gt;
+&lt;rect x=&quot;330&quot; y=&quot;20&quot; width=&quot;330&quot; height=&quot;200&quot; class=&quot;fl-cbg&quot; opacity=&quot;.8&quot;/&gt;
+&lt;text x=&quot;340&quot; y=&quot;38&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;dopo l&#x27;inizio della GFC&lt;/text&gt;
+&lt;text x=&quot;8&quot; y=&quot;114&quot; font-size=&quot;11&quot;&gt;0 bp&lt;/text&gt;&lt;text x=&quot;4&quot; y=&quot;48&quot; font-size=&quot;11&quot;&gt;+20&lt;/text&gt;&lt;text x=&quot;4&quot; y=&quot;200&quot; font-size=&quot;11&quot;&gt;−80&lt;/text&gt;
+&lt;path d=&quot;M60 108 L90 104 L110 100 L140 98 L170 96 L200 92 L215 80 L230 90 L245 82 L260 88 L275 80 L290 92 L305 100 L318 96 L330 104 L345 160 L360 205 L375 150 L390 168 L410 168 L430 170 L450 150 L465 115 L480 140 L495 178 L515 172 L535 174 L555 172 L570 125 L585 112 L600 124 L620 132 L640 145 L655 150&quot; fill=&quot;none&quot; class=&quot;st-slate&quot; stroke-width=&quot;2.2&quot;/&gt;
+&lt;text x=&quot;70&quot; y=&quot;80&quot; font-size=&quot;12&quot;&gt;EONIA ≈ MRO (+ pochi bp)&lt;/text&gt;
+&lt;text x=&quot;400&quot; y=&quot;235&quot; font-size=&quot;12&quot;&gt;EONIA molto sotto il MRO, spread volatile&lt;/text&gt;
+&lt;text x=&quot;60&quot; y=&quot;240&quot; font-size=&quot;11&quot; class=&quot;t-m&quot;&gt;2003&lt;/text&gt;&lt;text x=&quot;320&quot; y=&quot;240&quot; font-size=&quot;11&quot; class=&quot;t-m&quot;&gt;2008&lt;/text&gt;&lt;text x=&quot;630&quot; y=&quot;240&quot; font-size=&quot;11&quot; class=&quot;t-m&quot;&gt;2016&lt;/text&gt;
+&lt;/svg&gt;
+&lt;figcaption&gt;Schema stilizzato del grafico delle slide 25 (Bruegel su dati Bloomberg). Prima della crisi lo spread EONIA−MRO oscillava attorno a 0-20 bp. Dopo è sceso fino a −60/−90 bp. La liquidità in eccesso spinge l&#x27;EONIA verso il pavimento e la relazione stabile tra EONIA e MROR non tiene più.&lt;/figcaption&gt;
+&lt;/div&gt;
+&lt;p&gt;La crisi di liquidità rende i tassi a breve &lt;b&gt;instabili&lt;/b&gt;. La domanda di liquidità delle banche è &lt;b&gt;imprevedibile&lt;/b&gt;, quindi la BCE fatica a compensare le oscillazioni.&lt;/p&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 3&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;Che cosa significa “market e funding liquidity congelate”?&lt;/summary&gt;&lt;div&gt;Le banche non riescono né a vendere le attività senza grosse perdite (market liquidity) né a finanziarsi sul mercato (funding liquidity). L&#x27;unica fonte rimasta è la banca centrale.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Perché con il FRFA l&#x27;EONIA scende verso il DFR?&lt;/summary&gt;&lt;div&gt;Le banche ottengono tutta la liquidità che chiedono e per precauzione ne chiedono più del necessario. L&#x27;eccesso viene ridepositato alla BCE, quindi il tasso overnight si avvicina al pavimento.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Elenca tre misure di “enhanced credit support”.&lt;/summary&gt;&lt;div&gt;Tre a scelta tra: FRFA, collateral ampliato, LTRO a 6 mesi, swap lines in valuta, CBPP1 da 60 mld.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ 4 DEBITO SOVRANO ============ --&gt;
+&lt;section id=&quot;sovrano&quot; class=&quot;part s-brick&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 4&lt;/div&gt;&lt;h2&gt;Crisi del debito sovrano: SMP, doom loop, OMT&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;def&quot;&gt;&lt;b&gt;Spread sovrano&lt;/b&gt;: è la differenza tra il rendimento di un titolo di Stato (es. BTP decennale) e quello del Bund tedesco di pari durata. Misura il premio che gli investitori chiedono per il rischio di quel paese.&lt;/div&gt;
+&lt;div class=&quot;timeline&quot;&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;inizio 2010&lt;/b&gt; · Gli spread salgono e accelerano ad aprile e inizio maggio. Il &lt;b&gt;6-7 maggio&lt;/b&gt; toccano livelli record.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;9-10 maggio 2010&lt;/b&gt; · I governi annunciano un pacchetto che comprende l&#x27;&lt;b&gt;EFSF&lt;/b&gt; (European Financial Stability Facility, fondo salva-Stati temporaneo poi sostituito dall&#x27;ESM). Il &lt;b&gt;10 maggio&lt;/b&gt; la BCE lancia il &lt;b&gt;Securities Markets Programme (SMP)&lt;/b&gt;.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;mag. 2010 – mar. 2011; ago. 2011 – feb. 2012&lt;/b&gt; · Le due ondate di acquisti SMP. Il picco di titoli detenuti è di &lt;b&gt;219,5 mld €&lt;/b&gt; (208,7 a fine 2012). Le slide citano anche “circa 165 mld” per il 2011-12.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;dic. 2011 / feb. 2012&lt;/b&gt; · Due &lt;b&gt;LTRO a 3 anni&lt;/b&gt; da &lt;b&gt;489&lt;/b&gt; e &lt;b&gt;530 mld €&lt;/b&gt;, oltre 1.000 mld di liquidità in tutto.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;26 luglio 2012&lt;/b&gt; · Draghi a Londra: “&lt;b&gt;whatever it takes&lt;/b&gt;”.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;2 agosto / 6 settembre 2012&lt;/b&gt; · Annuncio e dettagli tecnici delle &lt;b&gt;OMT&lt;/b&gt;. L&#x27;SMP si chiude.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Perché gli spread inceppano la politica monetaria&lt;/h3&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;p&gt;Dal 2008 si allargano gli spread tra i tassi a breve e quelli lunghi o più rischiosi. Nei paesi periferici il costo del debito pubblico sale e trascina con sé tutti i tassi (prestiti a famiglie e imprese). Ne risulta una &lt;b&gt;stretta monetaria in quei paesi&lt;/b&gt;, anche se la BCE sta allentando.&lt;/p&gt;
+&lt;p style=&quot;color:var(--brick);font-weight:600&quot;&gt;Crollo del mercato monetario e spread alle stelle impediscono che i tagli dei tassi arrivino all&#x27;economia. La BCE perde il controllo del tasso a breve e la catena di trasmissione si rompe.&lt;/p&gt;
+&lt;p&gt;Con una politica monetaria unica, una trasmissione disordinata significa che la stessa decisione BCE produce effetti diversi nei diversi paesi. Questo è il problema della &lt;em class=&quot;t&quot;&gt;fragmentation&lt;/em&gt; (frammentazione) dei mercati sovrani.&lt;/p&gt;&lt;/div&gt;
+
+&lt;h3&gt;SMP: un aiuto di breve durata. Perché?&lt;/h3&gt;
+&lt;div class=&quot;grid2&quot;&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Come era fatto&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Acquisti di titoli di Stato &lt;b&gt;solo sul mercato secondario&lt;/b&gt;, come impone il TFUE (Trattato sul funzionamento dell&#x27;UE).&lt;/li&gt;&lt;li&gt;&lt;b&gt;Sterilizzati&lt;/b&gt;: per ogni euro immesso la BCE ne riassorbiva uno con operazioni di assorbimento (es. depositi a tempo), senza effetto sulla quantità di moneta.&lt;/li&gt;&lt;li&gt;Titoli tenuti fino a scadenza. L&#x27;obiettivo era “ensure depth and liquidity” e ripristinare la trasmissione.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Cosa è andato storto&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Il 10 maggio 2010 gli spread crollano, ma entro fine mese Grecia, Portogallo e Spagna tornano ad allargarsi e la tensione passa ai corporate bond.&lt;/li&gt;&lt;li&gt;L&#x27;acquisto era &lt;b&gt;limitato&lt;/b&gt; per importo e durata. Per chi deteneva titoli era il segnale di &lt;b&gt;vendere il prima possibile&lt;/b&gt; finché c&#x27;era un compratore, e la BCE finì per comprare moltissimo.&lt;/li&gt;&lt;li&gt;Gli investitori temevano che la scala fosse sotto la “minimal scale” necessaria a eliminare la paura.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class=&quot;cap&quot;&gt;Il grafico delle slide 29 (Falagiarda e Reitz 2015) mostra gli acquisti settimanali: CBPP1 nel 2009-10, picchi SMP a maggio 2010 (circa 16 mld a settimana) e agosto 2011 (circa 22 mld), poi CBPP2 nel 2012.&lt;/p&gt;
+
+&lt;h3&gt;Il doom loop (deadly embrace) tra banche e Stati&lt;/h3&gt;
+&lt;div class=&quot;grid2&quot; style=&quot;align-items:center&quot;&gt;
+&lt;figure class=&quot;fig loop&quot; id=&quot;loopSvg&quot; style=&quot;margin:0&quot;&gt;
+&lt;svg viewBox=&quot;0 0 420 380&quot; aria-label=&quot;Circolo vizioso banche-Stati&quot;&gt;
+&lt;defs&gt;&lt;marker id=&quot;ar2&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;7&quot; markerHeight=&quot;7&quot; orient=&quot;auto&quot;&gt;&lt;path d=&quot;M0 0L10 5L0 10z&quot; style=&quot;fill:var(--brick)&quot;/&gt;&lt;/marker&gt;&lt;/defs&gt;
+&lt;g class=&quot;ln&quot; data-s=&quot;0,4&quot;&gt;&lt;rect x=&quot;120&quot; y=&quot;10&quot; width=&quot;180&quot; height=&quot;62&quot; rx=&quot;12&quot; class=&quot;f-brick&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;36&quot; text-anchor=&quot;middle&quot; font-size=&quot;13&quot; font-weight=&quot;600&quot;&gt;Run sul debito&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;55&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;prezzi titoli ↓, rendimenti ↑&lt;/text&gt;&lt;/g&gt;
+&lt;g class=&quot;ln&quot; data-s=&quot;1,4&quot;&gt;&lt;rect x=&quot;270&quot; y=&quot;155&quot; width=&quot;145&quot; height=&quot;70&quot; rx=&quot;12&quot; class=&quot;f-brick&quot;/&gt;&lt;text x=&quot;342&quot; y=&quot;183&quot; text-anchor=&quot;middle&quot; font-size=&quot;13&quot; font-weight=&quot;600&quot;&gt;Perdite&lt;/text&gt;&lt;text x=&quot;342&quot; y=&quot;202&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;nei portafogli&lt;/text&gt;&lt;text x=&quot;342&quot; y=&quot;217&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;delle banche&lt;/text&gt;&lt;/g&gt;
+&lt;g class=&quot;ln&quot; data-s=&quot;2,4&quot;&gt;&lt;rect x=&quot;120&quot; y=&quot;305&quot; width=&quot;180&quot; height=&quot;66&quot; rx=&quot;12&quot; class=&quot;f-brick&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;330&quot; text-anchor=&quot;middle&quot; font-size=&quot;13&quot; font-weight=&quot;600&quot;&gt;Banche chiedono&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;349&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;garanzie e capitale pubblico&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;363&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;o tagliano i titoli di Stato&lt;/text&gt;&lt;/g&gt;
+&lt;g class=&quot;ln&quot; data-s=&quot;3,4&quot;&gt;&lt;rect x=&quot;5&quot; y=&quot;155&quot; width=&quot;145&quot; height=&quot;70&quot; rx=&quot;12&quot; class=&quot;f-brick&quot;/&gt;&lt;text x=&quot;77&quot; y=&quot;183&quot; text-anchor=&quot;middle&quot; font-size=&quot;13&quot; font-weight=&quot;600&quot;&gt;Stato più fragile&lt;/text&gt;&lt;text x=&quot;77&quot; y=&quot;202&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;meno spazio fiscale,&lt;/text&gt;&lt;text x=&quot;77&quot; y=&quot;217&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;più debito&lt;/text&gt;&lt;/g&gt;
+&lt;path class=&quot;ln&quot; data-s=&quot;0,4&quot; d=&quot;M300 60 Q350 90 345 150&quot; fill=&quot;none&quot; stroke-width=&quot;2.5&quot; style=&quot;stroke:var(--brick)&quot; marker-end=&quot;url(#ar2)&quot;/&gt;
+&lt;path class=&quot;ln&quot; data-s=&quot;1,4&quot; d=&quot;M345 228 Q345 300 303 325&quot; fill=&quot;none&quot; stroke-width=&quot;2.5&quot; style=&quot;stroke:var(--brick)&quot; marker-end=&quot;url(#ar2)&quot;/&gt;
+&lt;path class=&quot;ln&quot; data-s=&quot;2,4&quot; d=&quot;M118 330 Q75 300 75 230&quot; fill=&quot;none&quot; stroke-width=&quot;2.5&quot; style=&quot;stroke:var(--brick)&quot; marker-end=&quot;url(#ar2)&quot;/&gt;
+&lt;path class=&quot;ln&quot; data-s=&quot;3,4&quot; d=&quot;M75 152 Q80 80 117 50&quot; fill=&quot;none&quot; stroke-width=&quot;2.5&quot; style=&quot;stroke:var(--brick)&quot; marker-end=&quot;url(#ar2)&quot;/&gt;
+&lt;text x=&quot;210&quot; y=&quot;185&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;CDS banche&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;201&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; class=&quot;t-m&quot;&gt;≈ CDS Stato&lt;/text&gt;
+&lt;/svg&gt;&lt;/figure&gt;
+&lt;div class=&quot;stepper card&quot; data-stepper data-hl=&quot;loopSvg&quot;&gt;
+&lt;div class=&quot;step on&quot;&gt;&lt;b&gt;1.&lt;/b&gt; Gli investitori scappano dal debito di un paese: i prezzi dei titoli scendono e i rendimenti salgono.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;2.&lt;/b&gt; Le banche di quel paese ne detengono molti titoli e registrano perdite di bilancio.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;3.&lt;/b&gt; Le banche ricorrono alle &lt;b&gt;garanzie pubbliche&lt;/b&gt; o chiedono iniezioni di capitale. Oppure, per proteggere il proprio merito di credito, riducono l&#x27;esposizione verso lo Stato e alimentano così la vendita.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;4.&lt;/b&gt; Lo Stato, già colpito dalla corsa agli sportelli sul suo debito, ha meno capacità fiscale e poco spazio per salvare le banche. Il rischio torna al punto 1.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Risultato.&lt;/b&gt; Banche e Stati sono chiusi in un &lt;b&gt;deadly embrace&lt;/b&gt;. I &lt;em class=&quot;t&quot;&gt;CDS&lt;/em&gt; delle banche si muovono uno a uno con quelli del loro Stato. I CDS (credit default swap) sono contratti assicurativi contro l&#x27;insolvenza e il loro prezzo misura il rischio percepito. Il grafico ECB 2019 delle slide 35 mostra punti allineati sulla diagonale in area euro, mentre negli USA i CDS bancari non seguono quelli sovrani.&lt;/div&gt;
+&lt;div class=&quot;stepnav&quot;&gt;&lt;button data-prev&gt;← indietro&lt;/button&gt;&lt;div class=&quot;dots&quot;&gt;&lt;/div&gt;&lt;button data-next&gt;avanti →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Dal credit risk al redenomination risk&lt;/h3&gt;
+&lt;div class=&quot;vs&quot;&gt;
+&lt;div&gt;&lt;h4&gt;Credit risk&lt;/h4&gt;Rischio che lo Stato paghi i titoli &lt;b&gt;in euro, ma non per intero&lt;/b&gt; (default parziale).&lt;/div&gt;
+&lt;div&gt;&lt;h4&gt;Redenomination (convertibility) risk&lt;/h4&gt;Rischio che il paese &lt;b&gt;esca dall&#x27;euro&lt;/b&gt; e converta i debiti in una nuova valuta svalutata. È il premio richiesto per il rischio di break-up. Cresce a fine 2011 ed esplode nella prima metà del 2012.&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;Come misurarlo? De Santis (2015, ECB WP 1785) usa i CDS sullo stesso Stato denominati in dollari e in euro, i cosiddetti &lt;em class=&quot;t&quot;&gt;quanto CDS&lt;/em&gt;. Se l&#x27;Italia fa default, una protezione pagata in euro vale molto meno, perché l&#x27;euro (o la nuova lira) si svaluta. Per questo la protezione in dollari costa di più. Sottraendo la stessa differenza per la Germania si isola la parte legata all&#x27;euro.&lt;/p&gt;
+&lt;div class=&quot;formula&quot;&gt;Redenomination risk&lt;sub&gt;IT&lt;/sub&gt; = (CDS&lt;sub&gt;IT&lt;/sub&gt; − CDS&lt;sub&gt;DE&lt;/sub&gt;)&lt;sub&gt;$&lt;/sub&gt; − (CDS&lt;sub&gt;IT&lt;/sub&gt; − CDS&lt;sub&gt;DE&lt;/sub&gt;)&lt;sub&gt;€&lt;/sub&gt;&lt;/div&gt;
+&lt;div class=&quot;fig&quot;&gt;
+&lt;h4 style=&quot;margin-top:0&quot;&gt;Calcolatore (valori ipotetici in bp)&lt;/h4&gt;
+&lt;div class=&quot;ctrl&quot;&gt;
+&lt;label&gt;CDS Italia in $: &lt;output id=&quot;rdIso&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;rdIs&quot; min=&quot;0&quot; max=&quot;600&quot; step=&quot;5&quot; value=&quot;480&quot;&gt;&lt;/label&gt;
+&lt;label&gt;CDS Italia in €: &lt;output id=&quot;rdIeo&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;rdIe&quot; min=&quot;0&quot; max=&quot;600&quot; step=&quot;5&quot; value=&quot;400&quot;&gt;&lt;/label&gt;
+&lt;label&gt;CDS Germania in $: &lt;output id=&quot;rdGso&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;rdGs&quot; min=&quot;0&quot; max=&quot;200&quot; step=&quot;5&quot; value=&quot;80&quot;&gt;&lt;/label&gt;
+&lt;label&gt;CDS Germania in €: &lt;output id=&quot;rdGeo&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;rdGe&quot; min=&quot;0&quot; max=&quot;200&quot; step=&quot;5&quot; value=&quot;60&quot;&gt;&lt;/label&gt;
+&lt;/div&gt;
+&lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Differenza in $&lt;b id=&quot;rdUsd&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Differenza in €&lt;b id=&quot;rdEur&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Redenomination risk&lt;b id=&quot;rdRes&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p id=&quot;rdMsg&quot; class=&quot;cap&quot;&gt;&lt;/p&gt;
+&lt;p class=&quot;cap&quot;&gt;Nel grafico reale (slide 38, ECB 2019 su dati De Santis) il rischio a 3 anni arriva a circa 100 bp per la Spagna e 55 per l&#x27;Italia a metà 2012, poi crolla dopo l&#x27;estate 2012. Le ricerche Google su “euro collapse” hanno un picco a fine 2011 (slide 39).&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;“Whatever it takes” e le OMT&lt;/h3&gt;
+&lt;blockquote&gt;“Within our mandate, the ECB is ready to do whatever it takes to preserve the euro. And believe me, it will be enough.”&lt;cite&gt;Mario Draghi, Global Investment Conference, Londra, 26 luglio 2012 · testo completo: &lt;a href=&quot;https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB&lt;/a&gt; &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;&lt;/cite&gt;&lt;/blockquote&gt;
+&lt;p&gt;Draghi riconosce che i rendimenti record di Italia e Spagna riflettono un rischio di &lt;b&gt;convertibilità&lt;/b&gt;: i mercati prezzano la rottura dell&#x27;euro. Il 2 agosto annuncia possibili &lt;em class=&quot;t&quot;&gt;outright open market operations&lt;/em&gt;, il 6 settembre ne fissa i dettagli. I rendimenti a 2 e 10 anni di Italia e Spagna scendono subito dopo il discorso (slide 41).&lt;/p&gt;
+&lt;blockquote&gt;“You have large parts of the euro area in a bad equilibrium in which you may have self-fulfilling expectations that feed on themselves… there is a case for intervening… to ‘break’ these expectations.”&lt;cite&gt;Draghi a difesa delle OMT (slide 42)&lt;/cite&gt;&lt;/blockquote&gt;
+&lt;div class=&quot;def&quot;&gt;&lt;b&gt;Self-fulfilling expectations e cattivo equilibrio&lt;/b&gt;: se gli investitori temono il default chiedono tassi alti, e i tassi alti rendono il debito davvero insostenibile. La paura si autoavvera. Con le stesse condizioni economiche esistono due equilibri possibili, uno “buono” (tassi bassi) e uno “cattivo”. Una banca centrale che si impegna ad acquistare &lt;b&gt;senza limiti&lt;/b&gt; elimina l&#x27;equilibrio cattivo, e spesso non deve neppure comprare nulla. Infatti le OMT &lt;b&gt;non sono mai state attivate&lt;/b&gt;.&lt;/div&gt;
+
+&lt;div class=&quot;tabs&quot; data-tabs&gt;
+&lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;SMP vs OMT&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Caratteristiche OMT&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Condizioni&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Il paradosso (De Grauwe e Ji)&lt;/button&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;SMP (2010-12)&lt;/th&gt;&lt;th&gt;OMT (da set. 2012)&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Importo&lt;/td&gt;&lt;td&gt;&lt;b&gt;Limitato&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Illimitato&lt;/b&gt; (no ex ante limits)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Durata&lt;/td&gt;&lt;td&gt;Limitata&lt;/td&gt;&lt;td&gt;Finché serve, in tempi di crisi&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Condizionalità&lt;/td&gt;&lt;td&gt;Nessuna formale&lt;/td&gt;&lt;td&gt;Programma EFSF/ESM&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Segnale ai mercati&lt;/td&gt;&lt;td&gt;“vendete finché c&#x27;è chi compra”&lt;/td&gt;&lt;td&gt;“non potete vincere contro la BCE”&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Esito&lt;/td&gt;&lt;td&gt;Sollievo breve, grandi acquisti&lt;/td&gt;&lt;td&gt;Grande successo, mercati stabilizzati&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;ul&gt;&lt;li&gt;Nessun &lt;b&gt;limite quantitativo ex ante&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;Solo &lt;b&gt;mercato secondario&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;Titoli con &lt;b&gt;durata residua fino a 3 anni&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;&lt;em class=&quot;t&quot;&gt;Pari passu&lt;/em&gt;: la BCE non pretende di essere rimborsata prima degli investitori privati (nessuna seniority). Così i privati non temono di essere “scavalcati”.&lt;/li&gt;&lt;li&gt;Liquidità &lt;b&gt;interamente sterilizzata&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Condizionale&lt;/b&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;ol&gt;&lt;li&gt;Lo Stato in crisi deve &lt;b&gt;chiedere formalmente assistenza a EFSF/ESM&lt;/b&gt; e rispettare il programma di aggiustamento macroeconomico che ne deriva.&lt;/li&gt;&lt;li&gt;Si coinvolge il &lt;b&gt;FMI&lt;/b&gt; per definire la condizionalità e monitorarla.&lt;/li&gt;&lt;li&gt;Il Governing Council mantiene &lt;b&gt;piena discrezionalità&lt;/b&gt; per avviare, continuare o sospendere le OMT nel rispetto del mandato.&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;blockquote style=&quot;font-size:1.05rem&quot;&gt;Se è una &lt;b&gt;crisi di liquidità&lt;/b&gt;, basta fornire liquidità e l&#x27;austerità non serve. Se è una &lt;b&gt;crisi di solvibilità&lt;/b&gt;, la liquidità non basta: serve ristrutturare il debito e la BCE non dovrebbe intervenire. Imporre austerità &lt;i&gt;prima&lt;/i&gt; della liquidità crea ambiguità sugli obiettivi, e questa ambiguità ne &lt;b&gt;mina la credibilità&lt;/b&gt;.&lt;cite&gt;De Grauwe e Ji (2022), citati nella slide 44&lt;/cite&gt;&lt;/blockquote&gt;
+&lt;p class=&quot;cap&quot;&gt;&lt;b&gt;Liquidity crisis&lt;/b&gt;: lo Stato è solvibile ma non trova chi gli presti a breve. &lt;b&gt;Solvency crisis&lt;/b&gt;: il debito è insostenibile qualunque sia il tasso.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;La BCE ha violato i Trattati comprando titoli di Stato?&lt;/h3&gt;
+&lt;div class=&quot;stepper card&quot; data-stepper&gt;
+&lt;div class=&quot;step on&quot;&gt;&lt;b&gt;Il dubbio.&lt;/b&gt; La Corte costituzionale tedesca chiede alla &lt;b&gt;Corte di giustizia UE (ECJ)&lt;/b&gt; se le OMT rientrino nei poteri del SEBC (Sistema europeo di banche centrali) e se rispettino il &lt;b&gt;divieto di finanziamento monetario&lt;/b&gt; degli Stati.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Cosa permette lo Statuto.&lt;/b&gt; L&#x27;&lt;b&gt;art. 18&lt;/b&gt; del Protocollo sullo Statuto SEBC/BCE autorizza la BCE e le NCB a operare sui mercati finanziari “buying and selling… claims and marketable instruments”. I titoli di Stato sono marketable instruments.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Cosa vieta il Trattato.&lt;/b&gt; Il Trattato (art. 123 TFUE) vieta alla BCE di concedere “overdrafts or any other type of credit facilities” a enti pubblici e di acquistare &lt;b&gt;direttamente&lt;/b&gt; da loro, cioè sul mercato primario, “debt instruments”.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;La distinzione chiave.&lt;/b&gt; Comprando sul &lt;b&gt;secondario&lt;/b&gt; la BCE non presta allo Stato: fornisce liquidità a chi detiene i titoli, di solito istituzioni finanziarie. Non è finanziamento monetario dei deficit. Le slide notano che OMO e finanziamento monetario vengono spesso confusi.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;La sentenza (16 giugno 2015, Gauweiler).&lt;/b&gt; Le OMT mirano a preservare l&#x27;unicità della politica monetaria e la stabilità dei prezzi, quindi &lt;b&gt;rientrano nel mandato&lt;/b&gt;. Lo strumento (acquisti sul secondario) è previsto dai Trattati, quindi è &lt;b&gt;consentito&lt;/b&gt;.&lt;/div&gt;
+&lt;div class=&quot;stepnav&quot;&gt;&lt;button data-prev&gt;← indietro&lt;/button&gt;&lt;div class=&quot;dots&quot;&gt;&lt;/div&gt;&lt;button data-next&gt;avanti →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Riepilogo: le tre fasi post-crisi&lt;/h3&gt;
+&lt;div class=&quot;fig&quot;&gt;&lt;svg viewBox=&quot;0 0 720 190&quot; aria-label=&quot;Le tre fasi&quot;&gt;
+&lt;rect x=&quot;10&quot; y=&quot;20&quot; width=&quot;160&quot; height=&quot;150&quot; rx=&quot;12&quot; class=&quot;f-acc&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;44&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot; font-size=&quot;14&quot;&gt;Prima del 2008&lt;/text&gt;&lt;text x=&quot;90&quot; y=&quot;70&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;quantità prefissata,&lt;/text&gt;&lt;text x=&quot;90&quot; y=&quot;86&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;aste, collateral,&lt;/text&gt;&lt;text x=&quot;90&quot; y=&quot;102&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;interbancario&lt;/text&gt;&lt;text x=&quot;90&quot; y=&quot;130&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; font-weight=&quot;600&quot; class=&quot;t-acc&quot;&gt;corridor&lt;/text&gt;
+&lt;rect x=&quot;190&quot; y=&quot;20&quot; width=&quot;160&quot; height=&quot;150&quot; rx=&quot;12&quot; class=&quot;f-slate&quot;/&gt;&lt;text x=&quot;270&quot; y=&quot;44&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot; font-size=&quot;14&quot;&gt;Fase 1 · 2008-09&lt;/text&gt;&lt;text x=&quot;270&quot; y=&quot;70&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;interbancario secco&lt;/text&gt;&lt;text x=&quot;270&quot; y=&quot;90&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;FRFA&lt;/text&gt;&lt;text x=&quot;270&quot; y=&quot;108&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;collateral ampliato&lt;/text&gt;
+&lt;rect x=&quot;370&quot; y=&quot;20&quot; width=&quot;160&quot; height=&quot;150&quot; rx=&quot;12&quot; class=&quot;f-brick&quot;/&gt;&lt;text x=&quot;450&quot; y=&quot;44&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot; font-size=&quot;14&quot;&gt;Fase 2 · 2010-12&lt;/text&gt;&lt;text x=&quot;450&quot; y=&quot;70&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;debito sovrano&lt;/text&gt;&lt;text x=&quot;450&quot; y=&quot;90&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;SMP · CBPP2&lt;/text&gt;&lt;text x=&quot;450&quot; y=&quot;108&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;LTRO 3 anni · OMT&lt;/text&gt;
+&lt;rect x=&quot;550&quot; y=&quot;20&quot; width=&quot;160&quot; height=&quot;150&quot; rx=&quot;12&quot; class=&quot;f-sage&quot;/&gt;&lt;text x=&quot;630&quot; y=&quot;44&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot; font-size=&quot;14&quot;&gt;Fase 3 · 2014-22&lt;/text&gt;&lt;text x=&quot;630&quot; y=&quot;70&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;credit crunch, deflazione&lt;/text&gt;&lt;text x=&quot;630&quot; y=&quot;90&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;DFR negativo · TLTRO&lt;/text&gt;&lt;text x=&quot;630&quot; y=&quot;108&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;APP · forward guidance&lt;/text&gt;&lt;text x=&quot;630&quot; y=&quot;130&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; font-weight=&quot;600&quot; class=&quot;t-acc&quot;&gt;floor&lt;/text&gt;
+&lt;/svg&gt;
+&lt;figcaption&gt;Dettagli della fase 2 (slide 49-50). &lt;b&gt;CBPP1&lt;/b&gt;: giugno 2009 – giugno 2010, fino a 60 mld, anche sul primario. &lt;b&gt;CBPP2&lt;/b&gt;: annunciato a ottobre 2011 per 40 mld, usati solo 16,4 mld (nov. 2011 – ott. 2012) perché si emettevano pochi covered bond e le LTRO funzionavano.&lt;/figcaption&gt;&lt;/div&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 4&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;Perché l&#x27;SMP ha “incoraggiato” le vendite?&lt;/summary&gt;&lt;div&gt;Era limitato per importo e durata. Gli investitori sapevano che il compratore sarebbe sparito e vendevano finché la BCE comprava.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Descrivi il doom loop in quattro passaggi.&lt;/summary&gt;&lt;div&gt;Run sul debito → perdite per le banche che detengono quei titoli → le banche chiedono aiuto allo Stato o riducono i titoli → lo Stato si indebolisce ulteriormente → di nuovo run.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Con CDS IT$ = 300, IT€ = 250, DE$ = 50, DE€ = 40, quanto vale il redenomination risk?&lt;/summary&gt;&lt;div&gt;(300−50) − (250−40) = 250 − 210 = &lt;b&gt;40 bp&lt;/b&gt;.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Qual è il paradosso della condizionalità delle OMT?&lt;/summary&gt;&lt;div&gt;Se la crisi è di liquidità la condizionalità (austerità) non serve. Se è di solvibilità la liquidità non basta e servirebbe una ristrutturazione. L&#x27;ambiguità sugli obiettivi riduce la credibilità del programma.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Perché comprare titoli sul secondario non è finanziamento monetario?&lt;/summary&gt;&lt;div&gt;La BCE non presta allo Stato né compra all&#x27;emissione: dà liquidità a chi detiene già i titoli. L&#x27;art. 18 dello Statuto consente queste operazioni, l&#x27;art. 123 TFUE vieta solo il credito e gli acquisti diretti.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ 5 ZLB QE ============ --&gt;
+&lt;section id=&quot;qe&quot; class=&quot;part s-sage&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 5&lt;/div&gt;&lt;h2&gt;Zero lower bound, APP e quantitative easing&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;def&quot;&gt;&lt;b&gt;Zero lower bound (ZLB)&lt;/b&gt;: è il limite inferiore effettivo dei tassi. Sotto zero le persone possono tenere contante, che rende 0%, quindi i tassi non possono scendere molto. La BCE porta i tassi dal &lt;b&gt;4,25%&lt;/b&gt; (estate 2008) a &lt;b&gt;zero&lt;/b&gt; (luglio 2012, DFR) e &lt;b&gt;sotto zero&lt;/b&gt; (giugno 2014). Era la seconda grande banca centrale a farlo, dopo la Bank of Japan.&lt;/div&gt;
+&lt;p&gt;Quando l&#x27;inflazione rischia di restare &lt;b&gt;troppo bassa troppo a lungo&lt;/b&gt; e i tassi sono già vicini al limite, i tassi da soli non bastano a riportarla verso il 2%. Servono altri strumenti, inclusi gli acquisti di attività.&lt;/p&gt;
+&lt;p style=&quot;border-left:4px solid var(--accent);padding-left:12px&quot;&gt;&lt;b&gt;Attenzione&lt;/b&gt;: l&#x27;APP serviva a riportare inflazione e aspettative d&#x27;inflazione verso l&#x27;obiettivo &lt;b&gt;nell&#x27;area euro nel suo complesso&lt;/b&gt;. &lt;b&gt;Non riduce il debito&lt;/b&gt; di nessun paese in particolare.&lt;/p&gt;
+
+&lt;h3&gt;Che cosa contiene l&#x27;APP&lt;/h3&gt;
+&lt;div class=&quot;grid2&quot;&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;b&gt;PSPP&lt;/b&gt; · &lt;em class=&quot;t&quot;&gt;public sector purchase programme&lt;/em&gt;: titoli pubblici. È di gran lunga la componente più grande.&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;b&gt;CBPP3&lt;/b&gt; · terzo &lt;em class=&quot;t&quot;&gt;covered bond purchase programme&lt;/em&gt;: obbligazioni bancarie garantite.&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;b&gt;CSPP&lt;/b&gt; · &lt;em class=&quot;t&quot;&gt;corporate sector purchase programme&lt;/em&gt;: obbligazioni di imprese. Nel 2020 è stato esteso alla &lt;i&gt;commercial paper&lt;/i&gt; (titoli di debito a breve delle imprese).&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;b&gt;ABSPP&lt;/b&gt; · &lt;em class=&quot;t&quot;&gt;asset-backed securities purchase programme&lt;/em&gt;: titoli cartolarizzati.&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;Il &lt;b&gt;QE&lt;/b&gt; (&lt;em class=&quot;t&quot;&gt;quantitative easing&lt;/em&gt;) consiste in acquisti mensili di titoli pubblici e privati per un importo prefissato. Con l&#x27;APP la BCE usa la &lt;b&gt;gestione del bilancio come strumento principale&lt;/b&gt;. Lo scopo non è solo fornire liquidità: serve anche a stabilizzare i tassi nel corridoio, riprendere il controllo dei tassi a breve, mettere ordine negli spread e allentare ulteriormente allo ZLB. Lo stock APP tocca il picco di &lt;b&gt;3.400 mld €&lt;/b&gt; nel 2022.&lt;/p&gt;
+
+&lt;div class=&quot;fig&quot;&gt;
+&lt;h4 style=&quot;margin-top:0&quot;&gt;Ritmo mensile degli acquisti netti APP (mld €)&lt;/h4&gt;
+&lt;div class=&quot;ctrl&quot;&gt;&lt;label&gt;Scorri i mesi: &lt;output id=&quot;qDate&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;qRange&quot; min=&quot;0&quot; max=&quot;100&quot; value=&quot;100&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+&lt;svg id=&quot;qSvg&quot; viewBox=&quot;0 0 700 230&quot; aria-label=&quot;Acquisti mensili APP&quot;&gt;&lt;/svg&gt;
+&lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Acquisti netti nel mese&lt;b id=&quot;qMon&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Cumulato dal mar. 2015&lt;b id=&quot;qCum&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;figcaption&gt;Costruito con gli importi della slide 58: 60 mld (mar. 2015 – mar. 2016), 80 mld (apr. 2016 – mar. 2017), 60 mld, 30 mld, 15 mld, stop nel 2019, 20 mld da nov. 2019 (più la busta temporanea da 120 mld nel 2020, qui spalmata su mar.-dic. 2020), 40/30/20 mld nell&#x27;aprile-giugno 2022. Seguono solo reinvestimenti, poi reinvestimenti parziali (mar.-giu. 2023, qui stimati in circa −15 al mese) e lo stop ai reinvestimenti da luglio 2023. Le barre in rosso del 2023-25 sono una &lt;b&gt;stima media&lt;/b&gt; (circa −27 mld al mese) ricavata dallo stock di &lt;b&gt;2.581 mld&lt;/b&gt; a fine ottobre 2025 (slide 60). Non sono dati mensili ufficiali. Il cumulato arriva a circa 3.385 mld a metà 2022, in linea con il picco di 3.400 mld citato.&lt;/figcaption&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Floor system ed excess liquidity&lt;/h3&gt;
+&lt;p&gt;Dopo l&#x27;avvio dell&#x27;APP nel 2015 il tasso di mercato si stabilizza sul pavimento: il framework diventa di fatto un &lt;b&gt;floor system&lt;/b&gt;. Le &lt;b&gt;TLTRO&lt;/b&gt; aggiungono altra liquidità. Erano proporzionali ai prestiti delle banche a famiglie e imprese e avevano costi bassissimi: la TLTRO-II del 2016 era prezzata al DFR, allora &lt;b&gt;negativo&lt;/b&gt;. Le riserve in eccesso superano i 4.000 mld nel 2021-22.&lt;/p&gt;
+
+&lt;h3&gt;QE: come funziona davvero&lt;/h3&gt;
+&lt;div class=&quot;grid2&quot;&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Davvero “non convenzionale”?&lt;/h4&gt;&lt;p&gt;Le slide relativizzano. Comprare e vendere titoli di Stato fa parte da sempre degli strumenti delle banche centrali moderne. L&#x27;unica novità è la &lt;b&gt;dimensione&lt;/b&gt; degli acquisti annunciati. La BCE ha iniziato &lt;b&gt;molto dopo&lt;/b&gt; Fed e BoE.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Canali di trasmissione (spiegazione aggiuntiva)&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Portfolio rebalancing&lt;/b&gt;: chi vende titoli alla BCE riceve liquidità e la investe in altre attività, i cui rendimenti scendono.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Signalling&lt;/b&gt;: segnala tassi bassi a lungo.&lt;/li&gt;&lt;li&gt;Rendimenti più bassi lungo tutta la curva, euro più debole, credito più facile.&lt;/li&gt;&lt;/ul&gt;&lt;p class=&quot;cap&quot;&gt;Questi canali non sono nelle slide: sono il quadro standard della letteratura.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;QE e paura delle perdite: la capital key&lt;/h3&gt;
+&lt;p&gt;C&#x27;era il timore che i contribuenti tedeschi dovessero pagare le eventuali perdite della BCE su titoli italiani. La soluzione:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;ogni NCB acquista una quota pari alla propria &lt;b&gt;equity share&lt;/b&gt;, detta anche &lt;b&gt;capital key&lt;/b&gt;, che riflette popolazione e peso nel PIL dell&#x27;area euro;&lt;/li&gt;
+&lt;li&gt;la NCB tiene circa l&#x27;&lt;b&gt;80%&lt;/b&gt; nel proprio bilancio e ne sopporta il rischio. La Banca d&#x27;Italia, ad esempio, compra BTP;&lt;/li&gt;
+&lt;li&gt;gli interessi vanno dal Tesoro alla NCB e tornano al Tesoro come utili. Gli interessi sul &lt;b&gt;20%&lt;/b&gt; detenuto dalla BCE sono redistribuiti ai paesi secondo la capital key.&lt;/li&gt;&lt;/ul&gt;
+&lt;div class=&quot;fig&quot;&gt;
+&lt;h4 style=&quot;margin-top:0&quot;&gt;Calcolatore della ripartizione (schema semplificato delle slide)&lt;/h4&gt;
+&lt;div class=&quot;ctrl&quot;&gt;&lt;label&gt;Acquisti mensili totali di titoli pubblici: &lt;output id=&quot;kToto&quot;&gt;&lt;/output&gt; mld&lt;input type=&quot;range&quot; id=&quot;kTot&quot; min=&quot;10&quot; max=&quot;80&quot; step=&quot;5&quot; value=&quot;60&quot;&gt;&lt;/label&gt;
+&lt;label&gt;Capital key del paese: &lt;output id=&quot;kKeyo&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;kKey&quot; min=&quot;1&quot; max=&quot;30&quot; step=&quot;0.5&quot; value=&quot;17&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+&lt;svg viewBox=&quot;0 0 640 60&quot; aria-label=&quot;Ripartizione 80/20&quot;&gt;&lt;rect id=&quot;kBarN&quot; x=&quot;40&quot; y=&quot;10&quot; width=&quot;448&quot; height=&quot;34&quot; rx=&quot;4&quot; class=&quot;fl-sage&quot;/&gt;&lt;rect id=&quot;kBarE&quot; x=&quot;488&quot; y=&quot;10&quot; width=&quot;112&quot; height=&quot;34&quot; rx=&quot;4&quot; class=&quot;fl-ochre&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;32&quot; font-size=&quot;12&quot; style=&quot;fill:var(--paper)&quot;&gt;NCB, rischio nazionale (80%)&lt;/text&gt;&lt;text x=&quot;496&quot; y=&quot;32&quot; font-size=&quot;12&quot; style=&quot;fill:var(--paper)&quot;&gt;BCE (20%)&lt;/text&gt;&lt;/svg&gt;
+&lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Titoli del paese comprati&lt;b id=&quot;kC&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Nel bilancio NCB&lt;b id=&quot;kN&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Nel bilancio BCE (condiviso)&lt;b id=&quot;kE&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p class=&quot;cap&quot;&gt;Il valore 17% è solo un esempio di partenza: le quote reali sono pubblicate dalla BCE e cambiano nel tempo. Nella realtà il PSPP prevedeva anche una quota di titoli sovranazionali; qui seguiamo la semplificazione 80/20 delle slide.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Il bilancio della BCE&lt;/h3&gt;
+&lt;p&gt;Nelle OMO la BCE fornisce liquidità accettando attività come collateral, e con APP/PEPP le compra. Il &lt;b&gt;bilancio dell&#x27;Eurosistema&lt;/b&gt; si espande enormemente. Il grafico Yardeni (slide 63) mostra un attivo di circa &lt;b&gt;9,8 trilioni di dollari&lt;/b&gt; nel 2022 e circa 7,6 a novembre 2023. All&#x27;inizio della crisi Fed e BoE si sono espanse di più. Dal 2012 la BCE ha ridotto il bilancio mentre Fed e BoE continuavano ad allargarlo, segno di un atteggiamento &lt;b&gt;più conservativo&lt;/b&gt;. Il bilancio della BCE è tornato a crescere con il QE del 2015 e con la pandemia.&lt;/p&gt;
+
+&lt;h3&gt;Altri strumenti&lt;/h3&gt;
+&lt;div class=&quot;grid2&quot;&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Forward guidance&lt;/h4&gt;&lt;p&gt;La BCE &lt;b&gt;comunica in anticipo&lt;/b&gt; le sue intenzioni future, ad esempio che i tassi resteranno “at their present or lower levels until it has seen the inflation outlook robustly converge to a level sufficiently close to, but below, 2%…”. Agisce sulle aspettative e quindi sui tassi a lunga.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Negative interest rate&lt;/h4&gt;&lt;p&gt;Il DFR, cioè il tasso che le banche ricevono depositando alla BCE, è stato &lt;b&gt;negativo da giugno 2014 a luglio 2022&lt;/b&gt;, con un minimo di −0,50%. Tenere liquidità ferma alla BCE costa, quindi le banche sono spinte a prestarla.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;QE davanti ai giudici&lt;/h3&gt;
+&lt;div class=&quot;timeline&quot;&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;11 dic. 2018&lt;/b&gt; · La Corte di giustizia UE (caso &lt;i&gt;Weiss&lt;/i&gt;) stabilisce che il PSPP &lt;b&gt;non viola il divieto di finanziamento monetario&lt;/b&gt;. Non equivale ad acquisti sul primario e non riduce lo stimolo degli Stati a una politica di bilancio sana.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;13 dic. 2018&lt;/b&gt; · Draghi in conferenza stampa: il QE è ormai &lt;b&gt;parte permanente del toolbox&lt;/b&gt;, “sanctioned by the European Court of Justice ruling”. La BCE ha ora gli stessi strumenti delle altre grandi banche centrali.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;5 mag. 2020&lt;/b&gt; · La Corte costituzionale tedesca emette una nuova sentenza &lt;b&gt;critica&lt;/b&gt; sul PSPP (vedi “Per approfondire”).&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 5&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;Perché allo ZLB servono strumenti diversi dai tassi?&lt;/summary&gt;&lt;div&gt;I tassi non possono scendere molto sotto zero. Se l&#x27;inflazione resta troppo bassa occorre agire su tassi a lunga, aspettative e quantità di liquidità con acquisti di attività (QE), forward guidance e TLTRO.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Quali sono i quattro sotto-programmi dell&#x27;APP?&lt;/summary&gt;&lt;div&gt;PSPP, CBPP3, CSPP, ABSPP.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Con acquisti mensili di 60 mld e una capital key del 15%, quanto finisce nel bilancio della NCB?&lt;/summary&gt;&lt;div&gt;60 × 0,15 = 9 mld di titoli del paese, di cui 80% = &lt;b&gt;7,2 mld&lt;/b&gt; alla NCB e 1,8 mld alla BCE.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Perché le slide dicono che il QE non è poi così “non convenzionale”?&lt;/summary&gt;&lt;div&gt;Le operazioni di mercato aperto in titoli di Stato fanno parte da sempre degli strumenti delle banche centrali. La novità è solo la scala.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ 6 PANDEMIA ============ --&gt;
+&lt;section id=&quot;pandemia&quot; class=&quot;part s-ochre&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 6&lt;/div&gt;&lt;h2&gt;Pandemia: PEPP, TLTRO III e il TPI&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;p&gt;Le misure di contenimento del COVID-19 hanno prodotto due shock insieme. Il &lt;b&gt;supply shock&lt;/b&gt; (shock d&#x27;offerta) sono le interruzioni delle catene del valore globali, con rischio di effetto domino. Il &lt;b&gt;demand shock&lt;/b&gt; (shock di domanda) è il crollo di attività, ricavi, consumi (disoccupazione) e investimenti (incertezza). Ne segue che i flussi di cassa delle imprese si riducono e diventa difficile pagare dipendenti, fornitori e creditori. Il 2020 è un anno di &lt;b&gt;recessione molto severa&lt;/b&gt;.&lt;/p&gt;
+&lt;div class=&quot;fig&quot;&gt;
+&lt;h4 style=&quot;margin-top:0&quot;&gt;Modello AD-AS: combina i due shock&lt;/h4&gt;
+&lt;div class=&quot;ctrl&quot;&gt;&lt;label&gt;Supply shock (AS sale a sinistra): &lt;output id=&quot;aSo&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;aS&quot; min=&quot;0&quot; max=&quot;6&quot; step=&quot;1&quot; value=&quot;3&quot;&gt;&lt;/label&gt;
+&lt;label&gt;Demand shock (AD scende a sinistra): &lt;output id=&quot;aDo&quot;&gt;&lt;/output&gt;&lt;input type=&quot;range&quot; id=&quot;aD&quot; min=&quot;0&quot; max=&quot;6&quot; step=&quot;1&quot; value=&quot;4&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+&lt;svg id=&quot;aSvg&quot; viewBox=&quot;0 0 640 300&quot; aria-label=&quot;Domanda e offerta aggregata&quot;&gt;&lt;/svg&gt;
+&lt;div class=&quot;readout&quot;&gt;&lt;div&gt;Variazione di Y&lt;b id=&quot;aY&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Variazione di P&lt;b id=&quot;aP&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p id=&quot;aMsg&quot; class=&quot;cap&quot;&gt;&lt;/p&gt;
+&lt;p class=&quot;cap&quot;&gt;Riproduce il grafico della slide 69: la freccia gialla corta indica la perdita dovuta al solo shock d&#x27;offerta, quella rossa lunga la perdita con entrambi gli shock. Le curve lineari sono illustrative.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;Effetti su banche e portafogli&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Le quotazioni delle banche crollano, mentre CDS e rendimenti dei bond bancari salgono. Il rischio è una stretta creditizia &lt;b&gt;prociclica&lt;/b&gt;, cioè che amplifica il ciclo.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;In un&#x27;unione monetaria la paura genera fuga verso la sicurezza (&lt;em class=&quot;t&quot;&gt;flight-to-safety&lt;/em&gt;), con spostamenti tra i mercati sovrani&lt;/b&gt;, ad esempio dai BTP ai Bund.&lt;/li&gt;
+&lt;li&gt;I rendimenti sovrani sono il benchmark per prezzare le attività e fissare i tassi sui prestiti. La volatilità degli spread &lt;b&gt;non giustificata dai fondamentali&lt;/b&gt; inceppa la trasmissione: è lo stesso problema del 2010-12.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;blockquote&gt;“Extraordinary times require extraordinary action. There are no limits to our commitment to the euro. We are determined to use the full potential of our tools, within our mandate.”&lt;cite&gt;Christine Lagarde, 18 marzo 2020 (slide 71)&lt;/cite&gt;&lt;/blockquote&gt;
+&lt;div class=&quot;grid3&quot;&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;b&gt;1 · Politica monetaria&lt;/b&gt;&lt;br&gt;autorità monetarie (BCE)&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;b&gt;2 · Allentamento dei requisiti micro e macroprudenziali&lt;/b&gt;&lt;br&gt;autorità di vigilanza&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;b&gt;3 · Sostegno diretto&lt;/b&gt;&lt;br&gt;governi e istituzioni UE (autorità fiscali)&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;La risposta monetaria, passo per passo&lt;/h3&gt;
+&lt;div class=&quot;stepper card&quot; data-stepper&gt;
+&lt;div class=&quot;step on&quot;&gt;&lt;b&gt;12 marzo 2020 · programmi mirati e non mirati.&lt;/b&gt; La &lt;b&gt;TLTRO III&lt;/b&gt; viene ricalibrata, con tasso più favorevole tra giugno 2020 e giugno 2021 e un importo massimo più alto. All&#x27;asta di giugno 2020 le banche chiedono &lt;b&gt;1.308 mld €&lt;/b&gt;, la più grande operazione singola di sempre. In attesa della TLTRO si aggiungono LTRO non mirate. L&#x27;APP riceve una busta temporanea di &lt;b&gt;120 mld&lt;/b&gt;.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;18 marzo 2020 · PEPP.&lt;/b&gt; Nasce il &lt;em class=&quot;t&quot;&gt;Pandemic Emergency Purchase Programme&lt;/em&gt;, un programma temporaneo di acquisti di titoli pubblici e privati. La busta è di &lt;b&gt;750 mld&lt;/b&gt;, poi +600 (giugno 2020) e +500 (dicembre 2020), per un totale di &lt;b&gt;1.850 mld&lt;/b&gt;. Comprende tutte le attività ammissibili nell&#x27;APP. Il CSPP viene esteso alla commercial paper di qualità sufficiente.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;30 aprile 2020 · PELTRO.&lt;/b&gt; Sette &lt;em class=&quot;t&quot;&gt;pandemic emergency longer-term refinancing operations&lt;/em&gt; non mirate, con funzione di rete di sicurezza (backstop). Si svolgono in FRFA a un tasso &lt;b&gt;25 bp sotto la media del MRO&lt;/b&gt;. Con MRO a 0% il tasso è negativo: &lt;b&gt;la BCE paga le banche per prendere a prestito&lt;/b&gt;, sperando che prestino a loro volta.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;16 dicembre 2021 · uscita.&lt;/b&gt; Il Governing Council decide di fermare gli acquisti netti PEPP a fine &lt;b&gt;marzo 2022&lt;/b&gt;. Il grafico della slide 74 mostra i titoli detenuti a fini di politica monetaria: da 2.632 mld (2019) a 3.694 (2020, di cui PEPP 754) e 4.713 (2021, di cui PEPP 1.581), pari a +27,6% nel 2021.&lt;/div&gt;
+&lt;div class=&quot;stepnav&quot;&gt;&lt;button data-prev&gt;← indietro&lt;/button&gt;&lt;div class=&quot;dots&quot;&gt;&lt;/div&gt;&lt;button data-next&gt;avanti →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class=&quot;note&quot;&gt;Nota: la slide 75 data la terza espansione PEPP (+500) a “December 2021”. Secondo la pagina ufficiale BCE gli aumenti sono di giugno 2020 (+600) e &lt;b&gt;dicembre 2020&lt;/b&gt; (+500) &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt; (&lt;a href=&quot;https://www.ecb.europa.eu/mopo/implement/pepp/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB – PEPP&lt;/a&gt;).&lt;/p&gt;
+
+&lt;h3&gt;Transmission Protection Instrument (TPI), luglio 2022&lt;/h3&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;p&gt;Il TPI è un nuovo strumento con cui l&#x27;Eurosistema può acquistare sul secondario titoli di paesi i cui costi di finanziamento peggiorano &lt;b&gt;senza giustificazione nei fondamentali&lt;/b&gt;. Serve a contrastare i rischi per la trasmissione della politica monetaria. Gli acquisti sono proporzionati alla gravità dei rischi e &lt;b&gt;non sono limitati ex ante&lt;/b&gt;, ma dipendono dal rispetto di criteri.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;grid2&quot;&gt;
+&lt;details open&gt;&lt;summary&gt;1 · Rispetto delle regole fiscali UE&lt;/summary&gt;&lt;div&gt;Lo Stato non deve essere in procedura per deficit eccessivo, oppure non deve essere giudicato inadempiente rispetto a una raccomandazione del Consiglio UE.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;2 · Nessuno squilibrio macro grave&lt;/summary&gt;&lt;div&gt;Lo Stato non deve essere in &lt;i&gt;Excessive Imbalance Procedure&lt;/i&gt; (EIP), oppure non deve aver mancato le azioni correttive raccomandate.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;3 · Sostenibilità fiscale&lt;/summary&gt;&lt;div&gt;Il debito deve avere una traiettoria sostenibile. Si usano le analisi di Commissione, ESM, FMI e altri, insieme a quelle interne della BCE.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;4 · Politiche macro sane&lt;/summary&gt;&lt;div&gt;Lo Stato deve rispettare gli impegni dei piani di ripresa e resilienza (RRF) e le raccomandazioni specifiche per paese del Semestre europeo.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;div class=&quot;vs&quot;&gt;&lt;div&gt;&lt;h4&gt;OMT (2012)&lt;/h4&gt;Richiede un programma &lt;b&gt;EFSF/ESM&lt;/b&gt; con condizionalità esplicita e titoli fino a 3 anni. Mai usato.&lt;/div&gt;&lt;div&gt;&lt;h4&gt;TPI (2022)&lt;/h4&gt;Si basa su &lt;b&gt;criteri di idoneità&lt;/b&gt; legati al quadro fiscale UE, senza programma. Titoli da 1 a 10 anni &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;. Nato mentre la BCE alzava i tassi (+50 bp lo stesso giorno).&lt;/div&gt;&lt;/div&gt;
+&lt;p class=&quot;cap&quot;&gt;Dettagli TPI dal comunicato BCE del 21 luglio 2022 (&lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220721~973e6e7273.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ECB press release&lt;/a&gt;) &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;.&lt;/p&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 6&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;Perché la pandemia era uno shock sia di domanda sia di offerta, e cosa implica per i prezzi?&lt;/summary&gt;&lt;div&gt;Si sono interrotte le catene del valore (AS a sinistra) ed è crollata la spesa (AD a sinistra). L&#x27;output scende sicuramente, mentre l&#x27;effetto sui prezzi è ambiguo perché i due shock spingono P in direzioni opposte.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Quanto valeva in totale la busta PEPP?&lt;/summary&gt;&lt;div&gt;750 + 600 + 500 = &lt;b&gt;1.850 mld €&lt;/b&gt;.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Che cosa significa che “la BCE paga le banche per prendere a prestito”?&lt;/summary&gt;&lt;div&gt;Le PELTRO e le TLTRO III avevano tassi negativi (es. 25 bp sotto un MRO allo 0%). Chi prende fondi restituisce meno di quanto ha ricevuto.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Che differenza c&#x27;è tra OMT e TPI riguardo alla condizionalità?&lt;/summary&gt;&lt;div&gt;Le OMT richiedono un programma EFSF/ESM con condizioni. Il TPI richiede il rispetto di criteri generali: regole fiscali, assenza di squilibri, sostenibilità del debito, impegni RRF e Semestre.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ 7 VIGILANZA ============ --&gt;
+&lt;section id=&quot;vigilanza&quot; class=&quot;part s-slate&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 7&lt;/div&gt;&lt;h2&gt;Vigilanza bancaria e banking union&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;p&gt;La crisi del 2008 ha spinto a una revisione radicale di regolazione e vigilanza in UE e nell&#x27;Eurozona. Si passa da un sistema &lt;b&gt;prevalentemente nazionale&lt;/b&gt; a un &lt;b&gt;quadro centralizzato&lt;/b&gt;, l&#x27;&lt;em class=&quot;t&quot;&gt;European System of Financial Supervision&lt;/em&gt;. Il nuovo quadro di regole vale per &lt;b&gt;tutti i paesi UE&lt;/b&gt;, non solo per l&#x27;Eurozona.&lt;/p&gt;
+
+&lt;h3&gt;Perché il vecchio sistema non funzionava&lt;/h3&gt;
+&lt;div class=&quot;vs&quot;&gt;
+&lt;div&gt;&lt;h4&gt;Home country prudential control&lt;/h4&gt;Una banca è vigilata dal paese in cui ha sede. UniCredit, ad esempio, è vigilata dall&#x27;Italia anche per le filiali all&#x27;estero.&lt;/div&gt;
+&lt;div&gt;&lt;h4&gt;Host country responsibility&lt;/h4&gt;La stabilità finanziaria è responsabilità del paese in cui le banche operano.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;stepper card&quot; data-stepper&gt;
+&lt;div class=&quot;step on&quot;&gt;&lt;b&gt;Il conflitto.&lt;/b&gt; Con banche sempre più internazionali e grandi partecipazioni incrociate, i due principi entrano in conflitto in un mercato integrato.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Asimmetria informativa.&lt;/b&gt; Le autorità nazionali devono garantire la stabilità ma le informazioni sulle banche estere attive nel loro territorio le hanno altri supervisori, che “le custodiscono gelosamente”. Sono quindi male informate.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Le banche ne approfittano.&lt;/b&gt; Senza una vigilanza efficace espandono i bilanci e prendono &lt;b&gt;rischi eccessivi&lt;/b&gt;. I bilanci delle grandi banche europee crescono in modo esplosivo.&lt;/div&gt;
+&lt;div class=&quot;step&quot;&gt;&lt;b&gt;Conclusione delle slide.&lt;/b&gt; Il sistema di vigilanza dell&#x27;Eurozona è fallito e ha contribuito alla crisi bancaria del 2007-08.&lt;/div&gt;
+&lt;div class=&quot;stepnav&quot;&gt;&lt;button data-prev&gt;← indietro&lt;/button&gt;&lt;div class=&quot;dots&quot;&gt;&lt;/div&gt;&lt;button data-next&gt;avanti →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3&gt;La banking union: tre pilastri&lt;/h3&gt;
+&lt;div class=&quot;fig&quot;&gt;&lt;svg viewBox=&quot;0 0 700 280&quot; aria-label=&quot;Tre pilastri della banking union&quot;&gt;
+&lt;polygon points=&quot;350,12 670,82 30,82&quot; class=&quot;f-slate&quot;/&gt;&lt;text x=&quot;350&quot; y=&quot;62&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot; font-size=&quot;16&quot;&gt;Banking union&lt;/text&gt;
+&lt;rect x=&quot;60&quot; y=&quot;92&quot; width=&quot;170&quot; height=&quot;140&quot; rx=&quot;6&quot; class=&quot;f-sage&quot;/&gt;&lt;text x=&quot;145&quot; y=&quot;120&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot;&gt;SSM&lt;/text&gt;&lt;text x=&quot;145&quot; y=&quot;142&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;vigilanza unica&lt;/text&gt;&lt;text x=&quot;145&quot; y=&quot;160&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;BCE dal 2014&lt;/text&gt;&lt;text x=&quot;145&quot; y=&quot;200&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; class=&quot;t-acc&quot; font-weight=&quot;600&quot;&gt;✔ attivo&lt;/text&gt;
+&lt;rect x=&quot;265&quot; y=&quot;92&quot; width=&quot;170&quot; height=&quot;140&quot; rx=&quot;6&quot; class=&quot;f-ochre&quot;/&gt;&lt;text x=&quot;350&quot; y=&quot;120&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot;&gt;SRM&lt;/text&gt;&lt;text x=&quot;350&quot; y=&quot;142&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;risoluzione ordinata&lt;/text&gt;&lt;text x=&quot;350&quot; y=&quot;160&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;Single Resolution Fund&lt;/text&gt;&lt;text x=&quot;350&quot; y=&quot;200&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; class=&quot;t-acc&quot; font-weight=&quot;600&quot;&gt;✔ attivo&lt;/text&gt;
+&lt;rect x=&quot;470&quot; y=&quot;92&quot; width=&quot;170&quot; height=&quot;140&quot; rx=&quot;6&quot; class=&quot;f-brick&quot; stroke-dasharray=&quot;6 4&quot;/&gt;&lt;text x=&quot;555&quot; y=&quot;120&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot;&gt;EDIS&lt;/text&gt;&lt;text x=&quot;555&quot; y=&quot;142&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;garanzia depositi&lt;/text&gt;&lt;text x=&quot;555&quot; y=&quot;160&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;europea&lt;/text&gt;&lt;text x=&quot;555&quot; y=&quot;200&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot; class=&quot;t-acc&quot; font-weight=&quot;600&quot;&gt;✖ in stallo&lt;/text&gt;
+&lt;rect x=&quot;30&quot; y=&quot;240&quot; width=&quot;640&quot; height=&quot;32&quot; rx=&quot;4&quot; class=&quot;f-acc&quot;/&gt;&lt;text x=&quot;350&quot; y=&quot;261&quot; text-anchor=&quot;middle&quot; font-size=&quot;12&quot;&gt;Single rulebook UE-27: CRD/CRR (capitale) · BRRD (risanamento e risoluzione) · DGSD (depositi fino a 100.000 €)&lt;/text&gt;
+&lt;/svg&gt;&lt;/div&gt;
+
+&lt;div class=&quot;tabs&quot; data-tabs&gt;
+&lt;div class=&quot;tablist&quot; role=&quot;tablist&quot;&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;true&quot;&gt;SSM&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;SRM&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;Regole comuni&lt;/button&gt;&lt;button role=&quot;tab&quot; aria-selected=&quot;false&quot;&gt;EDIS&lt;/button&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot;&gt;&lt;ul&gt;
+&lt;li&gt;Il &lt;em class=&quot;t&quot;&gt;Single Supervisory Mechanism&lt;/em&gt; rende la &lt;b&gt;BCE supervisore comune&lt;/b&gt; dalla fine del 2014. I paesi non euro possono aderire.&lt;/li&gt;
+&lt;li&gt;Dentro la BCE c&#x27;è un &lt;b&gt;Supervisory Board&lt;/b&gt;, che le slide chiamano Board of Supervisors, composto dai rappresentanti dei 20 paesi dell&#x27;Eurozona e da 4 della BCE.&lt;/li&gt;
+&lt;li&gt;Il Board vigila sulle banche &lt;b&gt;sistemiche&lt;/b&gt;, cioè con attivo superiore a 30 mld € o al 20% del PIL nazionale. A ottobre 2023 erano circa 109.&lt;/li&gt;
+&lt;li&gt;I suoi poteri sono molto intrusivi: revisione dei bilanci, multe, ricapitalizzazioni, chiusura delle banche.&lt;/li&gt;
+&lt;li&gt;Le circa 6.000 banche più piccole restano ai supervisori nazionali, ma la BCE può dare istruzioni se questi non agiscono.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;ul&gt;
+&lt;li&gt;Il &lt;em class=&quot;t&quot;&gt;Single Resolution Mechanism&lt;/em&gt; garantisce la &lt;b&gt;risoluzione ordinata&lt;/b&gt; delle banche in crisi senza usare soldi dei contribuenti. La risoluzione è la gestione del dissesto alternativa al fallimento disordinato.&lt;/li&gt;
+&lt;li&gt;È un passo per spezzare il &lt;b&gt;deadly embrace&lt;/b&gt; tra Stati e banche (parte 4).&lt;/li&gt;
+&lt;li&gt;Prevede regole comuni e reti di sicurezza (&lt;em class=&quot;t&quot;&gt;safety nets&lt;/em&gt;) finanziate dalle banche: il &lt;b&gt;Single Resolution Fund&lt;/b&gt; (80 mld €) e i &lt;b&gt;Deposit Guarantee Schemes&lt;/b&gt; (55 mld €).&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Capital Requirements Directive e Regulation (CRD/CRR)&lt;/b&gt;: regole per &lt;b&gt;prevenire&lt;/b&gt; le crisi.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Bank Recovery and Resolution Directive (BRRD)&lt;/b&gt;: quadro comune per &lt;b&gt;gestire il risanamento&lt;/b&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Deposit Guarantee Schemes Directive (DGSD)&lt;/b&gt;: depositi garantiti fino a &lt;b&gt;100.000 € per depositante e per banca&lt;/b&gt;, sempre e ovunque nell&#x27;UE.&lt;/li&gt;
+&lt;li&gt;Ma i DGS nazionali possono essere vulnerabili a grandi shock locali.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div class=&quot;tabpanel&quot; hidden&gt;&lt;ul&gt;
+&lt;li&gt;L&#x27;&lt;em class=&quot;t&quot;&gt;European Deposit Insurance Scheme&lt;/em&gt; distribuirebbe il costo di rimborsare i depositanti di un paese &lt;b&gt;su tutta l&#x27;UE&lt;/b&gt;, come avviene negli USA.&lt;/li&gt;
+&lt;li&gt;Richiede però che i paesi siano disposti a &lt;b&gt;trasferire risorse&lt;/b&gt; a un paese colpito da una crisi bancaria. È lo stesso tema di condivisione dei rischi visto per il QE.&lt;/li&gt;
+&lt;li&gt;Stato: “Debates… Still on hold.” La proposta della Commissione risale a novembre 2015 &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;.&lt;/li&gt;
+&lt;li&gt;Le slide segnalano due articoli del Financial Times sul legame tra SRF, ESM, doom loop, TPI e banche italiane (link nella sezione finale).&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 7&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;Perché i principi home/host entrano in conflitto?&lt;/summary&gt;&lt;div&gt;Chi vigila (il paese d&#x27;origine) non è chi risponde della stabilità (il paese ospite). Le informazioni restano al primo, quindi il secondo è male informato.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Quali banche vigila direttamente la BCE?&lt;/summary&gt;&lt;div&gt;Le banche sistemiche: attivo superiore a 30 mld € o al 20% del PIL nazionale (circa 109 nel 2023).&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Qual è il pilastro mancante della banking union e perché è controverso?&lt;/summary&gt;&lt;div&gt;L&#x27;EDIS. Comporta la condivisione dei costi tra paesi, cioè trasferimenti verso un paese in crisi bancaria.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Che cosa garantisce la DGSD?&lt;/summary&gt;&lt;div&gt;Depositi fino a 100.000 € per depositante e per banca, in tutta l&#x27;UE.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ 8 STRATEGIA ============ --&gt;
+&lt;section id=&quot;strategia&quot; class=&quot;part s-brick&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot;&gt;Parte 8&lt;/div&gt;&lt;h2&gt;Bilancio finale: strategia, obiettivi, responsabilità&lt;/h2&gt;&lt;div class=&quot;band&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;timeline&quot;&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;Obiettivo&lt;/b&gt; · All&#x27;inizio l&#x27;inflazione doveva essere sotto il 2%, poi “sotto ma vicina al 2%”. Nota aggiuntiva, non presente nelle slide: dalla revisione strategica del 2021 l&#x27;obiettivo è un 2% simmetrico.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;Fino al 2008&lt;/b&gt; · Obiettivo raggiunto.&lt;/div&gt;
+&lt;div class=&quot;tl&quot;&gt;&lt;b class=&quot;d&quot;&gt;Dal 2010&lt;/b&gt; · Con la crisi sovrana l&#x27;inflazione continua a scendere e tenerla vicino al 2% diventa difficile.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid2&quot;&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;M3 non è servito&lt;/h4&gt;&lt;p&gt;&lt;b&gt;M3&lt;/b&gt; è l&#x27;aggregato monetario ampio: circolante, depositi e strumenti a breve. La BCE ne annunciava un valore di riferimento per la crescita, il cosiddetto “secondo pilastro”. Eppure la sua grande espansione prima del 2008 &lt;b&gt;non annunciava inflazione&lt;/b&gt;. Annunciava invece il gonfiarsi dei bilanci bancari e le &lt;b&gt;bolle&lt;/b&gt; nei mercati delle attività.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Le colpe&lt;/h4&gt;&lt;p&gt;La mancanza di vigilanza centralizzata spiega la gravità della crisi bancaria. Ma la BCE ha &lt;b&gt;una parte di responsabilità&lt;/b&gt;: troppo concentrata sull&#x27;inflazione, non ha frenato l&#x27;espansione del credito.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;card tint&quot;&gt;&lt;h4 style=&quot;margin-top:0&quot;&gt;Questioni aperte&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;&lt;b&gt;Dibattito&lt;/b&gt;: la stabilità finanziaria dovrebbe diventare un obiettivo esplicito della BCE, alla pari con la stabilità dei prezzi?&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Accountability&lt;/b&gt;: con i nuovi poteri di vigilanza serve più controllo democratico. Una forte indipendenza, che resta un bene, non è bilanciata da procedure altrettanto forti di verifica dei risultati.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Banking union incompleta&lt;/b&gt;: occorre rafforzare la risoluzione comune e creare l&#x27;assicurazione comune sui depositi.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+
+&lt;div class=&quot;quiz&quot;&gt;
+&lt;h4&gt;Autoverifica · Parte 8&lt;/h4&gt;
+&lt;details&gt;&lt;summary&gt;Perché si dice che M3 “non ha avuto un ruolo utile”?&lt;/summary&gt;&lt;div&gt;La sua crescita prima del 2008 non è stata seguita da inflazione dei prezzi al consumo. Rifletteva l&#x27;espansione dei bilanci bancari e le bolle degli asset.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Quale argomento lega la parte 7 alla proposta di dare alla BCE un obiettivo di stabilità finanziaria?&lt;/summary&gt;&lt;div&gt;La crisi è nata da credito e bilanci bancari fuori controllo, che né la vigilanza nazionale né la politica monetaria focalizzata sull&#x27;inflazione hanno fermato.&lt;/div&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;Domanda di sintesi: in che senso il TPI “eredita” le OMT?&lt;/summary&gt;&lt;div&gt;Entrambi combattono spread non giustificati dai fondamentali che inceppano la trasmissione, con acquisti sul secondario senza limite ex ante. Cambia la condizionalità: un programma ESM per le OMT, criteri di idoneità per il TPI.&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;!-- ============ APPROFONDIRE ============ --&gt;
+&lt;section id=&quot;approfondire&quot; class=&quot;part refs&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;partnum&quot; style=&quot;color:var(--accent)&quot;&gt;Risorse&lt;/div&gt;&lt;h2&gt;Per approfondire&lt;/h2&gt;&lt;div class=&quot;band&quot; style=&quot;background:var(--accent)&quot;&gt;&lt;/div&gt;
+&lt;p class=&quot;gloss&quot;&gt;Tutte le schede che seguono sono &lt;span class=&quot;ext&quot;&gt;fonte esterna&lt;/span&gt;: autori, studi, norme e siti citati nelle slide, verificati con ricerche web. Per ognuna sono indicati la slide di provenienza, il contenuto e il motivo per cui conta. I link aprono una nuova scheda.&lt;/p&gt;
+
+&lt;h3 style=&quot;color:var(--accent)&quot;&gt;Studi e paper&lt;/h3&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Gotti, G. e Papadia, F. (2024), “The European Central Bank&#x27;s operational framework and what it is missing”&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;Bruegel Working Paper 17/2024, luglio 2024 · citato a slide 16 e fonte di molte slide “(Brugel, 2024)” · &lt;a href=&quot;https://www.bruegel.org/working-paper/european-central-banks-operational-framework-and-what-it-missing&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;bruegel.org&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Analizza la revisione del framework BCE di marzo 2024. Gli autori la ritengono prematura perché non c&#x27;erano ancora abbastanza informazioni per definire il quadro futuro. Insistono sulla necessità di poter aumentare con flessibilità l&#x27;offerta di liquidità, anche in vista dell&#x27;euro digitale. &lt;b&gt;Perché conta:&lt;/b&gt; è la fonte del racconto corridor → floor e dei grafici sui tassi e sull&#x27;excess liquidity.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Larkin, J., Frayne, E. e McKiernan, A.-M. (2024), “The Evolution of the Eurosystem Operational Framework and how Recent Changes May Impact Banks in Ireland”&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;Central Bank of Ireland, Quarterly Bulletin Q4 2024, pp. 100-124 · slide 16 · &lt;a href=&quot;https://ssrn.com/abstract=6321698&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;SSRN (link delle slide)&lt;/a&gt; · &lt;a href=&quot;https://www.centralbank.ie/docs/default-source/publications/quarterly-bulletins/quarterly-bulletin-signed-articles/the-evolution-eurosystem-operational-framework-and-how-recent-changes-may-impact-banks-in-ireland.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;PDF Central Bank of Ireland&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Spiega che cos&#x27;è un operational framework e ricostruisce il passaggio da un corridoio con riserve scarse a un floor de facto con riserve abbondanti. Descrive il nuovo framework come un floor “morbido” guidato dalla domanda. &lt;b&gt;Perché conta:&lt;/b&gt; è una lettura chiara e didattica che completa la parte 2.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Rostagno, M. et al. (2019), “A tale of two decades: the ECB&#x27;s monetary policy at 20”&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;ECB Working Paper n. 2346, dicembre 2019 · fonte dei grafici di slide 35, 38, 41 · &lt;a href=&quot;https://econpapers.repec.org/RePEc:ecb:ecbwps:20192346&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;scheda RePEc&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Ricostruisce come la BCE ha definito e applicato la propria strategia nei primi vent&#x27;anni. Distingue un primo regime con shock inflazionistici e un secondo, dopo Lehman, con shock disinflazionistici. Esamina APP, tassi negativi e forward guidance. &lt;b&gt;Perché conta:&lt;/b&gt; è la storia “ufficiale” della BCE e la fonte dei dati su doom loop, redenomination risk e “whatever it takes”.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;De Santis, R. A. (2015), “A measure of redenomination risk”&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;ECB Working Paper n. 1785, aprile 2015 · poi “Redenomination Risk”, &lt;i&gt;Journal of Money, Credit and Banking&lt;/i&gt; 51(8), 2019 · slide 37 · &lt;a href=&quot;https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1785.en.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;PDF ECB&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Introduce la misura basata sui quanto CDS, cioè la differenza tra CDS in dollari e in euro di Italia, Spagna e Francia rispetto alla Germania. Mostra che il rischio era sistemico per l&#x27;area euro. &lt;b&gt;Perché conta:&lt;/b&gt; è la formula della parte 4. Esistono critiche: secondo alcuni la misura cattura la svalutazione attesa in caso di default più che la ridenominazione in senso stretto.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Falagiarda, M. e Reitz, S. (2015), “Announcements of ECB unconventional programs: Implications for the sovereign spreads of stressed euro area countries”&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;&lt;i&gt;Journal of International Money and Finance&lt;/i&gt;, 53, pp. 276-295 · slide 29 · &lt;a href=&quot;https://ideas.repec.org/a/eee/jimfin/v53y2015icp276-295.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;scheda IDEAS/RePEc&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Event study sugli annunci BCE del 2008-2012 e sugli spread di Grecia, Irlanda, Italia, Portogallo e Spagna rispetto alla Germania. Gli annunci riducono gli spread ovunque tranne in Grecia. Le notizie SMP incidono su tutti e cinque i paesi, gli annunci OMT soprattutto su Italia e Spagna. &lt;b&gt;Perché conta:&lt;/b&gt; dà una misura empirica dell&#x27;efficacia di SMP e OMT.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;De Grauwe, P. (e Ji, Y.), &lt;i&gt;Economics of Monetary Union&lt;/i&gt;&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;Oxford University Press, 14ª ed. 2022 · la citazione “De Grauwe and Ji (2022)” della slide 44 e probabilmente la Table 9.4 (slide 7) · &lt;a href=&quot;https://learninglink.oup.com/access/degrauwe14e-student-resources&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;risorse OUP per studenti&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;È il manuale di riferimento sull&#x27;unione monetaria: costi e benefici della moneta unica, BCE, politica monetaria e fiscale. Questa edizione include il COVID-19. De Grauwe e Ji hanno scritto molto sulla fragilità dei debiti in un&#x27;unione monetaria e sul ruolo di lender of last resort della BCE. &lt;b&gt;Perché conta:&lt;/b&gt; le slide seguono da vicino la sua impostazione. Nota: la ricerca non ha trovato un articolo del 2022 a firma De Grauwe e Ji con quel testo, quindi la citazione è probabilmente presa dal manuale. Verifica sul programma del corso.&lt;/p&gt;&lt;/div&gt;
+
+&lt;h3 style=&quot;color:var(--accent)&quot;&gt;Discorsi e documenti BCE&lt;/h3&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Draghi, M., discorso alla Global Investment Conference, Londra, 26 luglio 2012&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 37, 40 · &lt;a href=&quot;https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;testo integrale ECB&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Il passaggio “whatever it takes to preserve the euro… And believe me, it will be enough” fu pronunciato nella sessione di domande e risposte. Una settimana dopo arrivò l&#x27;annuncio delle OMT. &lt;b&gt;Perché conta:&lt;/b&gt; è l&#x27;esempio di scuola di una politica che funziona grazie alla credibilità, senza spendere un euro.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;BCE, comunicato sul PEPP (18 marzo 2020) e pagina PEPP&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 71, 75 · &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2020/html/ecb.pr200318_1~3949d6f266.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;comunicato&lt;/a&gt; · &lt;a href=&quot;https://www.ecb.europa.eu/mopo/implement/pepp/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;pagina PEPP&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Il comunicato istituisce il PEPP con 750 mld. La pagina ufficiale riporta gli aumenti a 1.850 mld (giugno e dicembre 2020), la fine degli acquisti netti a marzo 2022 e la fine dei reinvestimenti nel 2024. &lt;b&gt;Perché conta:&lt;/b&gt; chiarisce le date da usare all&#x27;esame.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;BCE, pagina “Asset purchase programmes” (APP)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 54, 59-60 · &lt;a href=&quot;https://www.ecb.europa.eu/mopo/implement/app/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ecb.europa.eu&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Riporta storia, composizione (PSPP, CSPP, CBPP3, ABSPP) e stock aggiornato dei titoli APP, che si riduce dopo lo stop ai reinvestimenti di luglio 2023. &lt;b&gt;Perché conta:&lt;/b&gt; contiene i grafici delle slide 59-60 aggiornati. Le slide linkano per errore la pagina OMT.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;BCE, Transmission Protection Instrument (comunicato del 21 luglio 2022)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 76-77 · &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220721~973e6e7273.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;comunicato ECB&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Contiene i criteri di idoneità, i titoli pubblici con durata residua da 1 a 10 anni, la regola “not restricted ex ante” e le condizioni di chiusura: miglioramento durevole della trasmissione, oppure tensioni dovute ai fondamentali del paese. &lt;b&gt;Perché conta:&lt;/b&gt; è il testo esatto da confrontare con le OMT.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;BCE, modifiche all&#x27;operational framework (13 marzo 2024)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;collegato a slide 16-20 · &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr240313~807e240020.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;comunicato ECB&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;La BCE continua a guidare la politica monetaria tramite il &lt;b&gt;DFR&lt;/b&gt;. Lo spread MRO-DFR scende da 50 a &lt;b&gt;15 bp&lt;/b&gt; da settembre 2024, lo spread MLF-MRO resta a 25 bp e una revisione dei parametri è prevista nel 2026. &lt;b&gt;Perché conta:&lt;/b&gt; spiega perché nel 2024-25 i tassi sono 2,00 / 2,15 / 2,40, con un corridoio stretto attorno al pavimento.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;BCE, tabella “Key ECB interest rates”&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 20 (le slide linkano data.ecb.europa.eu) · &lt;a href=&quot;https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ecb.europa.eu&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;È la serie storica ufficiale dei tre tassi, usata per il grafico interattivo della parte 2. &lt;b&gt;Perché conta:&lt;/b&gt; è il dato da controllare per i valori più recenti, successivi alle slide.&lt;/p&gt;&lt;/div&gt;
+
+&lt;h3 style=&quot;color:var(--accent)&quot;&gt;Norme e sentenze&lt;/h3&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Art. 123 TFUE e art. 18 dello Statuto SEBC/BCE (Protocollo n. 4)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 45-47 · &lt;a href=&quot;https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_123/oj&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;art. 123 TFUE su EUR-Lex&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;L&#x27;art. 123 vieta scoperti e crediti agli enti pubblici e l&#x27;acquisto diretto dei loro titoli di debito. Il divieto è ripreso dall&#x27;art. 21 dello Statuto. L&#x27;art. 18 dello Statuto autorizza le operazioni di mercato aperto e di credito, con prestiti basati su collateral adeguato. &lt;b&gt;Perché conta:&lt;/b&gt; tutto il dibattito legale su SMP, OMT e QE ruota attorno al confine tra i due articoli.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Corte di giustizia UE, causa C-62/14 &lt;i&gt;Gauweiler&lt;/i&gt; (16 giugno 2015)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 45 · &lt;a href=&quot;https://www.bailii.org/eu/cases/EUECJ/2015/C6214.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;testo della sentenza (BAILII)&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Le OMT, per obiettivi e strumenti, sono politica monetaria e rientrano nei poteri del SEBC. Gli acquisti sul secondario non violano il divieto di finanziamento monetario. &lt;b&gt;Perché conta:&lt;/b&gt; è la prima legittimazione giudiziaria degli acquisti di titoli di Stato da parte della BCE.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Corte di giustizia UE, causa C-493/17 &lt;i&gt;Weiss&lt;/i&gt; (11 dicembre 2018)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 64 · &lt;a href=&quot;https://curia.europa.eu/jcms/upload/docs/application/pdf/2018-12/cp180192en.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;comunicato stampa n. 192/18 (link delle slide)&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Il PSPP non eccede il mandato BCE e non viola il divieto di finanziamento monetario. &lt;b&gt;Perché conta:&lt;/b&gt; Draghi la cita come la sanzione definitiva del QE come strumento permanente (slide 65).&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Bundesverfassungsgericht, sentenza PSPP del 5 maggio 2020 (2 BvR 859/15 e altri)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 64 · &lt;a href=&quot;https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/EN/2020/bvg20-032.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;comunicato n. 32/2020 (EN)&lt;/a&gt; · &lt;a href=&quot;https://www.ecb.europa.eu/press/pr/date/2020/html/ecb.pr200505~00a09107a9.en.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;reazione BCE&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;La Corte tedesca accoglie i ricorsi. Giudica “non comprensibile” il controllo di proporzionalità della Corte UE, che considera quindi &lt;i&gt;ultra vires&lt;/i&gt; (oltre i poteri). Afferma che perseguire l&#x27;obiettivo monetario ignorandone gli effetti economici viola la proporzionalità. La Bundesbank non può partecipare ad atti ultra vires. &lt;b&gt;Perché conta:&lt;/b&gt; è il conflitto più acuto tra una corte nazionale e la Corte UE sulla politica monetaria.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Banking union: SSM, SRM, EDIS e regole comuni (CRD/CRR, BRRD, DGSD)&lt;/h4&gt;
+&lt;div class=&quot;meta&quot;&gt;slide 81-86 · &lt;a href=&quot;https://finance.ec.europa.eu/banking/banking-union/what-banking-union_en&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Commissione europea – What is the banking union&lt;/a&gt; · &lt;a href=&quot;https://www.europarl.europa.eu/factsheets/en/sheet/88/banking-union&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Parlamento europeo – scheda tematica&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Accordo politico sull&#x27;SSM a marzo 2013 e sull&#x27;SRM a marzo 2014. Proposta EDIS della Commissione del &lt;b&gt;24 novembre 2015&lt;/b&gt;, con un percorso in tre fasi verso l&#x27;assicurazione piena. Le posizioni divergenti di Parlamento e Consiglio la tengono bloccata. &lt;b&gt;Perché conta:&lt;/b&gt; aggiorna lo stato del “terzo pilastro” che le slide descrivono “still on hold”.&lt;/p&gt;&lt;/div&gt;
+
+&lt;h3 style=&quot;color:var(--accent)&quot;&gt;Altre risorse citate nelle slide&lt;/h3&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Yardeni Research, “Major central banks: total assets”&lt;/h4&gt;&lt;div class=&quot;meta&quot;&gt;slide 63 · &lt;a href=&quot;https://www.yardeni.com/pub/peacockfedecbassets.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;link delle slide&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Grafico su dati Haver Analytics dell&#x27;attivo di Fed, BCE, BoJ e PBoC in trilioni di dollari. Serve a confrontare l&#x27;espansione dei bilanci delle banche centrali.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;Financial Times: due articoli su SRF, ESM, doom loop, TPI e banche italiane&lt;/h4&gt;&lt;div class=&quot;meta&quot;&gt;slide 86 · &lt;a href=&quot;https://www.ft.com/content/20170209-5ade-4ffe-a75c-09e4b2e168a1&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;articolo&lt;/a&gt; · &lt;a href=&quot;https://www.ft.com/content/2ed1c8cf-8eab-43f6-91da-18cd846f866b&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;replica&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Articoli a pagamento, non verificati in questa ricerca. Sono consigliati dal docente come lettura sul dibattito EDIS e condivisione dei rischi.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;&lt;h4&gt;European Monetary Institute (1997) e Google Trends&lt;/h4&gt;&lt;div class=&quot;meta&quot;&gt;slide 7 e 39&lt;/div&gt;&lt;p&gt;L&#x27;EMI, predecessore della BCE, è la fonte dell&#x27;esempio di tender (Table 9.4). Il grafico Google Trends 2004-2020 (“Euro collapse”, “Death of euro”) è tratto da materiali di Annalisa Cristini, EEP 2020-21. Non servono ulteriori ricerche.&lt;/p&gt;&lt;/div&gt;
+
+&lt;p class=&quot;note&quot;&gt;Collegamenti con il resto del corso: le slide richiamano una lezione precedente sulla &lt;b&gt;strategia BCE&lt;/b&gt; (obiettivo 2%, M3) nel “Recap” finale. Non ho potuto aprire gli altri file della cartella &lt;code&gt;corso/&lt;/code&gt; perché non avevo modo di elencarne il contenuto. Ogni riferimento ad altre lezioni va quindi verificato sul programma.&lt;/p&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;p&gt;Riassunto scritto da Claude a partire dalle slide: controlla sempre sul materiale.&lt;/p&gt;
+&lt;/div&gt;&lt;/footer&gt;
+
+&lt;script&gt;
+(function(){
+&quot;use strict&quot;;
+var NS=&quot;http://www.w3.org/2000/svg&quot;;
+function el(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e;}
+function fmt(x,d){return x.toFixed(d==null?2:d).replace(&quot;.&quot;,&quot;,&quot;);}
+function $(id){return document.getElementById(id);}
+
+/* tabs */
+document.querySelectorAll(&quot;[data-tabs]&quot;).forEach(function(box){
+  var btns=box.querySelectorAll(&quot;.tablist button&quot;),panels=box.querySelectorAll(&quot;:scope &gt; .tabpanel&quot;);
+  btns.forEach(function(b,i){b.addEventListener(&quot;click&quot;,function(){
+    btns.forEach(function(x,j){x.setAttribute(&quot;aria-selected&quot;,i===j?&quot;true&quot;:&quot;false&quot;);});
+    panels.forEach(function(p,j){p.hidden=(i!==j);});
+  });});
+});
+
+/* steppers */
+document.querySelectorAll(&quot;[data-stepper]&quot;).forEach(function(box){
+  var steps=box.querySelectorAll(&quot;.step&quot;),i=0,dots=box.querySelector(&quot;.dots&quot;),prev=box.querySelector(&quot;[data-prev]&quot;),next=box.querySelector(&quot;[data-next]&quot;);
+  var target=box.getAttribute(&quot;data-hl&quot;)?$(box.getAttribute(&quot;data-hl&quot;)):null;
+  steps.forEach(function(){dots.appendChild(document.createElement(&quot;i&quot;));});
+  function show(){steps.forEach(function(s,j){s.classList.toggle(&quot;on&quot;,j===i);});
+    dots.querySelectorAll(&quot;i&quot;).forEach(function(d,j){d.classList.toggle(&quot;on&quot;,j===i);});
+    prev.disabled=i===0;next.disabled=i===steps.length-1;
+    if(target){target.querySelectorAll(&quot;[data-s]&quot;).forEach(function(n){n.classList.toggle(&quot;on&quot;,n.getAttribute(&quot;data-s&quot;).split(&quot;,&quot;).indexOf(String(i))&gt;=0);});}
+  }
+  prev.addEventListener(&quot;click&quot;,function(){if(i&gt;0){i--;show();}});
+  next.addEventListener(&quot;click&quot;,function(){if(i&lt;steps.length-1){i++;show();}});
+  show();
+});
+
+/* tender */
+(function(){
+  var svg=$(&quot;tSvg&quot;);if(!svg)return;var bids=[30,40,50,60,70],R=$(&quot;tRange&quot;),F=$(&quot;tFull&quot;);
+  function draw(){
+    var full=F.checked,tot=full?250:+R.value,ratio=Math.min(1,tot/250);R.disabled=full;
+    $(&quot;tAllot&quot;).textContent=full?&quot;250 (tutto)&quot;:tot;$(&quot;tRatio&quot;).textContent=Math.round(ratio*100)+&quot;%&quot;;$(&quot;tB5&quot;).textContent=fmt(70*ratio,1).replace(&quot;,0&quot;,&quot;&quot;);
+    svg.innerHTML=&quot;&quot;;var base=200,sc=2.3;
+    el(&quot;line&quot;,{x1:40,y1:base,x2:620,y2:base,class:&quot;st-m&quot;},svg);
+    bids.forEach(function(b,i){var x=70+i*112;
+      el(&quot;rect&quot;,{x:x,y:base-b*sc,width:40,height:b*sc,rx:4,class:&quot;fl-rule&quot;},svg);
+      var a=b*ratio;el(&quot;rect&quot;,{x:x+44,y:base-a*sc,width:40,height:a*sc,rx:4,class:&quot;fl-sage&quot;},svg);
+      el(&quot;text&quot;,{x:x+20,y:base-b*sc-6,&quot;text-anchor&quot;:&quot;middle&quot;,&quot;font-size&quot;:12},svg,b);
+      el(&quot;text&quot;,{x:x+64,y:base-a*sc-6,&quot;text-anchor&quot;:&quot;middle&quot;,&quot;font-size&quot;:12,&quot;font-weight&quot;:600},svg,fmt(a,1).replace(&quot;,0&quot;,&quot;&quot;));
+      el(&quot;text&quot;,{x:x+42,y:base+18,&quot;text-anchor&quot;:&quot;middle&quot;,&quot;font-size&quot;:12},svg,&quot;Banca &quot;+(i+1));
+    });
+    el(&quot;rect&quot;,{x:440,y:8,width:12,height:12,class:&quot;fl-rule&quot;},svg);el(&quot;text&quot;,{x:456,y:18,&quot;font-size&quot;:12},svg,&quot;bid&quot;);
+    el(&quot;rect&quot;,{x:500,y:8,width:12,height:12,class:&quot;fl-sage&quot;},svg);el(&quot;text&quot;,{x:516,y:18,&quot;font-size&quot;:12},svg,&quot;allotment&quot;);
+  }
+  R.addEventListener(&quot;input&quot;,draw);F.addEventListener(&quot;change&quot;,draw);draw();
+})();
+
+/* corridor */
+(function(){
+  var svg=$(&quot;cSvg&quot;);if(!svg)return;var R=$(&quot;cRange&quot;);
+  var DF=2,MRO=3,MLF=4,X0=60,X1=620,Y=function(r){return 230-(r-1.5)*70;};
+  function rate(L){return DF+(MRO-DF)*Math.exp(-L/350);}
+  function draw(){
+    var L=+R.value,r=rate(L);$(&quot;cOut&quot;).textContent=L;$(&quot;cRate&quot;).textContent=fmt(r)+&quot;%&quot;;
+    $(&quot;cReg&quot;).textContent=L&lt;150?&quot;corridor&quot;:(r-DF&lt;0.08?&quot;floor system&quot;:&quot;transizione&quot;);
+    svg.innerHTML=&quot;&quot;;
+    el(&quot;rect&quot;,{x:X0,y:Y(MLF),width:X1-X0,height:Y(DF)-Y(MLF),class:&quot;fl-cbg&quot;},svg);
+    [[MLF,&quot;MLF 4% · tetto&quot;,&quot;st-brick&quot;],[MRO,&quot;MRO 3% · centro&quot;,&quot;st-slate&quot;],[DF,&quot;DFR 2% · pavimento&quot;,&quot;st-sage&quot;]].forEach(function(a){
+      el(&quot;line&quot;,{x1:X0,y1:Y(a[0]),x2:X1,y2:Y(a[0]),class:a[2],&quot;stroke-width&quot;:2.5,&quot;stroke-dasharray&quot;:a[0]===MRO?&quot;6 4&quot;:&quot;&quot;},svg);
+      el(&quot;text&quot;,{x:X0+4,y:Y(a[0])-6,&quot;font-size&quot;:12},svg,a[1]);});
+    var pts=[];for(var l=0;l&lt;=4500;l+=50){pts.push((X0+(l/4500)*(X1-X0))+&quot;,&quot;+Y(rate(l)));}
+    el(&quot;polyline&quot;,{points:pts.join(&quot; &quot;),fill:&quot;none&quot;,class:&quot;st-acc&quot;,&quot;stroke-width&quot;:1.5,&quot;stroke-dasharray&quot;:&quot;2 3&quot;},svg);
+    var cx=X0+(L/4500)*(X1-X0);el(&quot;line&quot;,{x1:cx,y1:Y(4.3),x2:cx,y2:Y(1.6),class:&quot;st-m&quot;},svg);
+    el(&quot;circle&quot;,{cx:cx,cy:Y(r),r:8,class:&quot;fl-acc&quot;},svg);
+    el(&quot;text&quot;,{x:Math.min(cx+12,X1-120),y:Y(r)+22,&quot;font-size&quot;:12,&quot;font-weight&quot;:600,class:&quot;t-acc&quot;},svg,&quot;tasso overnight &quot;+fmt(r)+&quot;%&quot;);
+    el(&quot;text&quot;,{x:X0,y:252,&quot;font-size&quot;:11,class:&quot;t-m&quot;},svg,&quot;liquidità scarsa&quot;);
+    el(&quot;text&quot;,{x:X1,y:252,&quot;font-size&quot;:11,&quot;text-anchor&quot;:&quot;end&quot;,class:&quot;t-m&quot;},svg,&quot;liquidità abbondante →&quot;);
+  }
+  R.addEventListener(&quot;input&quot;,draw);draw();
+})();
+
+/* rates chart */
+(function(){
+  var svg=$(&quot;rSvg&quot;);if(!svg)return;var R=$(&quot;rRange&quot;);
+  var D=[[1999,2,3,4.5],[1999.27,1.5,2.5,3.5],[1999.85,2,3,4],[2000.09,2.25,3.25,4.25],[2000.25,2.5,3.5,4.5],[2000.33,2.75,3.75,4.75],[2000.44,3.25,4.25,5.25],[2000.67,3.5,4.5,5.5],[2000.77,3.75,4.75,5.75],[2001.36,3.5,4.5,5.5],[2001.67,3.25,4.25,5.25],[2001.71,2.75,3.75,4.75],[2001.86,2.25,3.25,4.25],[2002.93,1.75,2.75,3.75],[2003.18,1.5,2.5,3.5],[2003.43,1,2,3],[2005.93,1.25,2.25,3.25],[2006.18,1.5,2.5,3.5],[2006.44,1.75,2.75,3.75],[2006.61,2,3,4],[2006.78,2.25,3.25,4.25],[2006.95,2.5,3.5,4.5],[2007.19,2.75,3.75,4.75],[2007.45,3,4,5],[2008.53,3.25,4.25,5.25],[2008.77,2.75,3.75,4.75],[2008.79,3.25,3.75,4.25],[2008.86,2.75,3.25,3.75],[2008.94,2,2.5,3],[2009.05,1,2,3],[2009.19,0.5,1.5,2.5],[2009.27,0.25,1.25,2.25],[2009.36,0.25,1,1.75],[2011.28,0.5,1.25,2],[2011.53,0.75,1.5,2.25],[2011.84,0.5,1.25,2],[2011.95,0.25,1,1.75],[2012.53,0,0.75,1.5],[2013.36,0,0.5,1],[2013.86,0,0.25,0.75],[2014.44,-0.1,0.15,0.4],[2014.7,-0.2,0.05,0.3],[2015.94,-0.3,0.05,0.3],[2016.21,-0.4,0,0.25],[2019.71,-0.5,0,0.25],[2022.57,0,0.5,0.75],[2022.71,0.75,1.25,1.5],[2022.87,1.5,2,2.25],[2022.97,2,2.5,2.75],[2023.1,2.5,3,3.25],[2023.22,3,3.5,3.75],[2023.35,3.25,3.75,4],[2023.47,3.5,4,4.25],[2023.6,3.75,4.25,4.5],[2023.72,4,4.5,4.75],[2024.47,3.75,4.25,4.5],[2024.71,3.5,3.65,3.9],[2024.8,3.25,3.4,3.65],[2024.97,3,3.15,3.4],[2025.1,2.75,2.9,3.15],[2025.23,2.5,2.65,2.9],[2025.3,2.25,2.4,2.65],[2025.44,2,2.15,2.4]];
+  var T0=1999,T1=2026,X0=46,X1=690,yMin=-0.8,yMax=6.1,Y0=270,Y1=12;
+  function X(t){return X0+(t-T0)/(T1-T0)*(X1-X0);}function Yy(r){return Y0-(r-yMin)/(yMax-yMin)*(Y0-Y1);}
+  function at(t){var v=D[0];for(var i=0;i&lt;D.length;i++){if(D[i][0]&lt;=t)v=D[i];}return v;}
+  function path(k){var s=&quot;M&quot;+X(D[0][0])+&quot; &quot;+Yy(D[0][k]);for(var i=1;i&lt;D.length;i++){s+=&quot; H&quot;+X(D[i][0])+&quot; V&quot;+Yy(D[i][k]);}return s+&quot; H&quot;+X(2025.95);}
+  var g=el(&quot;g&quot;,{},svg);
+  el(&quot;rect&quot;,{x:X(2008.7),y:Y1,width:X(2025.95)-X(2008.7),height:Y0-Y1,class:&quot;fl-cbg&quot;,opacity:.6},g);
+  el(&quot;text&quot;,{x:X(2008.9),y:Y1+14,&quot;font-size&quot;:11,class:&quot;t-m&quot;},g,&quot;dopo la GFC&quot;);
+  for(var r=-0.5;r&lt;=6;r+=1){el(&quot;line&quot;,{x1:X0,y1:Yy(r),x2:X1,y2:Yy(r),class:&quot;st-rule&quot;},g);el(&quot;text&quot;,{x:X0-6,y:Yy(r)+4,&quot;font-size&quot;:10,&quot;text-anchor&quot;:&quot;end&quot;,class:&quot;t-m&quot;},g,fmt(r,1));}
+  el(&quot;line&quot;,{x1:X0,y1:Yy(0),x2:X1,y2:Yy(0),class:&quot;st-m&quot;},g);
+  for(var y=2000;y&lt;=2025;y+=5){el(&quot;text&quot;,{x:X(y),y:Y0+16,&quot;font-size&quot;:10,&quot;text-anchor&quot;:&quot;middle&quot;,class:&quot;t-m&quot;},g,y);}
+  el(&quot;path&quot;,{d:path(3),fill:&quot;none&quot;,class:&quot;st-brick&quot;,&quot;stroke-width&quot;:2},g);
+  el(&quot;path&quot;,{d:path(2),fill:&quot;none&quot;,class:&quot;st-slate&quot;,&quot;stroke-width&quot;:2.4},g);
+  el(&quot;path&quot;,{d:path(1),fill:&quot;none&quot;,class:&quot;st-sage&quot;,&quot;stroke-width&quot;:2},g);
+  [[&quot;MLF&quot;,&quot;fl-brick&quot;],[&quot;MRO&quot;,&quot;fl-slate&quot;],[&quot;DFR&quot;,&quot;fl-sage&quot;]].forEach(function(a,i){el(&quot;rect&quot;,{x:X0+10+i*70,y:Y1+4,width:10,height:10,class:a[1]},g);el(&quot;text&quot;,{x:X0+24+i*70,y:Y1+13,&quot;font-size&quot;:11},g,a[0]);});
+  var cur=el(&quot;g&quot;,{},svg);
+  function draw(){var t=+R.value,v=at(t);cur.innerHTML=&quot;&quot;;
+    el(&quot;line&quot;,{x1:X(t),y1:Y1,x2:X(t),y2:Y0,class:&quot;st-acc&quot;,&quot;stroke-width&quot;:1.5},cur);
+    [1,2,3].forEach(function(k){el(&quot;circle&quot;,{cx:X(t),cy:Yy(v[k]),r:4.5,class:&quot;fl-acc&quot;},cur);});
+    var yr=Math.floor(t),m=Math.min(11,Math.floor((t-yr)*12));
+    $(&quot;rDate&quot;).textContent=[&quot;gen&quot;,&quot;feb&quot;,&quot;mar&quot;,&quot;apr&quot;,&quot;mag&quot;,&quot;giu&quot;,&quot;lug&quot;,&quot;ago&quot;,&quot;set&quot;,&quot;ott&quot;,&quot;nov&quot;,&quot;dic&quot;][m]+&quot; &quot;+yr;
+    $(&quot;rMLF&quot;).textContent=fmt(v[3])+&quot;%&quot;;$(&quot;rMRO&quot;).textContent=fmt(v[2])+&quot;%&quot;;$(&quot;rDFR&quot;).textContent=fmt(v[1])+&quot;%&quot;;
+    $(&quot;rW&quot;).textContent=Math.round((v[3]-v[1])*100)+&quot; bp&quot;;}
+  R.addEventListener(&quot;input&quot;,draw);draw();
+})();
+
+/* redenomination */
+(function(){
+  var ids=[&quot;rdIs&quot;,&quot;rdIe&quot;,&quot;rdGs&quot;,&quot;rdGe&quot;];if(!$(&quot;rdIs&quot;))return;
+  function calc(){var v=ids.map(function(i){return +$(i).value;});
+    ids.forEach(function(i,k){$(i+&quot;o&quot;).textContent=v[k];});
+    var usd=v[0]-v[2],eur=v[1]-v[3],r=usd-eur;
+    $(&quot;rdUsd&quot;).textContent=usd+&quot; bp&quot;;$(&quot;rdEur&quot;).textContent=eur+&quot; bp&quot;;$(&quot;rdRes&quot;).textContent=r+&quot; bp&quot;;
+    $(&quot;rdMsg&quot;).textContent=r&gt;0?&quot;Positivo: il mercato prezza un rischio di ridenominazione (protezione in $ più cara di quella in €).&quot;:(r===0?&quot;Zero: nessun premio per il break-up dell&#x27;euro.&quot;:&quot;Negativo: caso anomalo, non atteso per IT/ES.&quot;);}
+  ids.forEach(function(i){$(i).addEventListener(&quot;input&quot;,calc);});calc();
+})();
+
+/* QE monthly purchases */
+(function(){
+  var svg=$(&quot;qSvg&quot;);if(!svg)return;var R=$(&quot;qRange&quot;);
+  var seg=[[2015.17,13,60],[2016.25,12,80],[2017.25,9,60],[2018,9,30],[2018.75,3,15],[2019,10,0],[2019.83,4,20],[2020.17,10,32],[2021,15,20],[2022.25,1,40],[2022.33,1,30],[2022.42,1,20],[2022.5,8,0],[2023.17,4,-15],[2023.5,28,-26.6]];
+  var M=[];seg.forEach(function(s){for(var i=0;i&lt;s[1];i++)M.push({t:s[0]+i/12,v:s[2]});});
+  var n=M.length,X0=40,X1=690,Yz=150,sc=1.4;R.max=n-1;R.value=n-1;
+  for(var v=-40;v&lt;=80;v+=20){el(&quot;line&quot;,{x1:X0,y1:Yz-v*sc,x2:X1,y2:Yz-v*sc,class:&quot;st-rule&quot;},svg);el(&quot;text&quot;,{x:X0-5,y:Yz-v*sc+4,&quot;font-size&quot;:10,&quot;text-anchor&quot;:&quot;end&quot;,class:&quot;t-m&quot;},svg,v);}
+  var bw=(X1-X0)/n;var bars=[];
+  M.forEach(function(m,i){var h=Math.abs(m.v)*sc;bars.push(el(&quot;rect&quot;,{x:X0+i*bw,y:m.v&gt;=0?Yz-h:Yz,width:Math.max(1,bw-1),height:h,class:m.v&gt;=0?&quot;fl-sage&quot;:&quot;fl-brick&quot;},svg));});
+  el(&quot;line&quot;,{x1:X0,y1:Yz,x2:X1,y2:Yz,class:&quot;st-ink&quot;},svg);
+  [2015,2017,2019,2021,2023,2025].forEach(function(y){var i=Math.round((y-2015.17)*12);el(&quot;text&quot;,{x:X0+Math.max(0,i)*bw,y:220,&quot;font-size&quot;:10,class:&quot;t-m&quot;},svg,y);});
+  function draw(){var k=+R.value,cum=0;for(var i=0;i&lt;=k;i++)cum+=M[i].v;
+    bars.forEach(function(b,i){b.setAttribute(&quot;opacity&quot;,i&lt;=k?1:.15);});
+    var t=M[k].t,yr=Math.floor(t+1e-6),mo=Math.round((t-yr)*12)%12;
+    $(&quot;qDate&quot;).textContent=[&quot;gen&quot;,&quot;feb&quot;,&quot;mar&quot;,&quot;apr&quot;,&quot;mag&quot;,&quot;giu&quot;,&quot;lug&quot;,&quot;ago&quot;,&quot;set&quot;,&quot;ott&quot;,&quot;nov&quot;,&quot;dic&quot;][mo]+&quot; &quot;+yr;
+    $(&quot;qMon&quot;).textContent=fmt(M[k].v,0)+&quot; mld&quot;;$(&quot;qCum&quot;).textContent=Math.round(cum)+&quot; mld&quot;;}
+  R.addEventListener(&quot;input&quot;,draw);draw();
+})();
+
+/* capital key */
+(function(){
+  if(!$(&quot;kTot&quot;))return;
+  function calc(){var T=+$(&quot;kTot&quot;).value,k=+$(&quot;kKey&quot;).value/100;$(&quot;kToto&quot;).textContent=T;$(&quot;kKeyo&quot;).textContent=fmt(k*100,1)+&quot;%&quot;;
+    var c=T*k;$(&quot;kC&quot;).textContent=fmt(c,1)+&quot; mld&quot;;$(&quot;kN&quot;).textContent=fmt(c*0.8,1)+&quot; mld&quot;;$(&quot;kE&quot;).textContent=fmt(c*0.2,1)+&quot; mld&quot;;
+    var w=560;$(&quot;kBarN&quot;).setAttribute(&quot;width&quot;,w*0.8);$(&quot;kBarE&quot;).setAttribute(&quot;x&quot;,40+w*0.8);$(&quot;kBarE&quot;).setAttribute(&quot;width&quot;,w*0.2);}
+  [&quot;kTot&quot;,&quot;kKey&quot;].forEach(function(i){$(i).addEventListener(&quot;input&quot;,calc);});calc();
+})();
+
+/* AD-AS */
+(function(){
+  var svg=$(&quot;aSvg&quot;);if(!svg)return;
+  var X0=50,X1=600,Y0=280,Y1=20;
+  function draw(){var s=+$(&quot;aS&quot;).value,d=+$(&quot;aD&quot;).value;$(&quot;aSo&quot;).textContent=s;$(&quot;aDo&quot;).textContent=d;
+    svg.innerHTML=&quot;&quot;;
+    el(&quot;line&quot;,{x1:X0,y1:Y0,x2:X1,y2:Y0,class:&quot;st-ink&quot;},svg);el(&quot;line&quot;,{x1:X0,y1:Y0,x2:X0,y2:Y1,class:&quot;st-ink&quot;},svg);
+    el(&quot;text&quot;,{x:X1-10,y:Y0+18,&quot;font-size&quot;:13},svg,&quot;Y (output)&quot;);el(&quot;text&quot;,{x:X0-34,y:Y1+10,&quot;font-size&quot;:13},svg,&quot;P&quot;);
+    // AD: P = 10 - 0.8Y + dShift ; AS: P = 1 + 0.6Y + sShift ; Y in 0..10, P in 0..10
+    function px(Y){return X0+Y/10*(X1-X0);}function py(P){return Y0-P/10*(Y0-Y1);}
+    function line(a,b,cls,dash){el(&quot;line&quot;,{x1:px(0.5),y1:py(a+b*0.5),x2:px(9.5),y2:py(a+b*9.5),class:cls,&quot;stroke-width&quot;:2.4,&quot;stroke-dasharray&quot;:dash||&quot;&quot;},svg);}
+    var adA=10,adB=-0.8,asA=1,asB=0.6;
+    var Ye0=(adA-asA)/(asB-adB),Pe0=asA+asB*Ye0;
+    var adA1=adA-d*0.4,asA1=asA+s*0.3;
+    var Ye1=(adA1-asA1)/(asB-adB),Pe1=asA1+asB*Ye1;
+    line(adA,adB,&quot;st-slate&quot;);line(asA,asB,&quot;st-sage&quot;);
+    if(d&gt;0)line(adA1,adB,&quot;st-brick&quot;,&quot;6 4&quot;);if(s&gt;0)line(asA1,asB,&quot;st-brick&quot;,&quot;6 4&quot;);
+    el(&quot;text&quot;,{x:px(9.2),y:py(asA+asB*9.2)-8,&quot;font-size&quot;:12},svg,&quot;AS&quot;);el(&quot;text&quot;,{x:px(9.2),y:py(adA+adB*9.2)-8,&quot;font-size&quot;:12},svg,&quot;AD&quot;);
+    if(s&gt;0)el(&quot;text&quot;,{x:px(8.2),y:py(asA1+asB*8.2)-8,&quot;font-size&quot;:12,class:&quot;t-acc&quot;},svg,&quot;AS&#x27;&quot;);
+    if(d&gt;0)el(&quot;text&quot;,{x:px(8.6),y:py(adA1+adB*8.6)+16,&quot;font-size&quot;:12,class:&quot;t-acc&quot;},svg,&quot;AD&#x27;&quot;);
+    el(&quot;line&quot;,{x1:px(Ye0),y1:py(Pe0),x2:px(Ye0),y2:Y0,class:&quot;st-m&quot;,&quot;stroke-dasharray&quot;:&quot;3 3&quot;},svg);
+    el(&quot;circle&quot;,{cx:px(Ye0),cy:py(Pe0),r:5,class:&quot;fl-slate&quot;},svg);
+    if(s&gt;0||d&gt;0){el(&quot;line&quot;,{x1:px(Ye1),y1:py(Pe1),x2:px(Ye1),y2:Y0,class:&quot;st-m&quot;,&quot;stroke-dasharray&quot;:&quot;3 3&quot;},svg);el(&quot;circle&quot;,{cx:px(Ye1),cy:py(Pe1),r:6,class:&quot;fl-acc&quot;},svg);
+      el(&quot;line&quot;,{x1:px(Ye0),y1:Y0-12,x2:px(Ye1)+6,y2:Y0-12,class:&quot;st-acc&quot;,&quot;stroke-width&quot;:3,&quot;marker-end&quot;:&quot;&quot;},svg);}
+    $(&quot;aY&quot;).textContent=fmt((Ye1-Ye0)/Ye0*100,1)+&quot;%&quot;;$(&quot;aP&quot;).textContent=(Pe1-Pe0&gt;=0?&quot;+&quot;:&quot;&quot;)+fmt((Pe1-Pe0)/Pe0*100,1)+&quot;%&quot;;
+    $(&quot;aMsg&quot;).textContent=(s&gt;0&amp;&amp;d&gt;0)?&quot;Entrambi gli shock riducono Y. L&#x27;effetto sui prezzi è ambiguo: lo shock di offerta li alza, quello di domanda li abbassa.&quot;:(s&gt;0?&quot;Shock di offerta: Y cala e P sale (stagflazione).&quot;:(d&gt;0?&quot;Shock di domanda: Y e P calano insieme (rischio deflazione).&quot;:&quot;Equilibrio iniziale.&quot;));
+  }
+  [&quot;aS&quot;,&quot;aD&quot;].forEach(function(i){$(i).addEventListener(&quot;input&quot;,draw);});draw();
+})();
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></body></html>
